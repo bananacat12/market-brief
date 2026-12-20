@@ -9,10 +9,12 @@ from xml.etree import ElementTree
 import json
 import re
 from summarize import summarize_articles
+from tickers import load_registry, tag_articles
 
 
 SITE = Path(__file__).parent / "site"
 STATE = SITE / "bulletin.json"
+TICKERS_STATE = SITE / "tickers.json"
 SUMMARY_CACHE = SITE.parent / "summary-cache.json"
 LOCAL_TIME = timezone(timedelta(hours=7))
 FEEDS = (
@@ -177,11 +179,17 @@ def main():
     for items in selected.values():
         cached.update((item["url"], item) for item in items)
     SUMMARY_CACHE.write_text(json.dumps(cached, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    articles = {market: [{key: item[key] for key in ("title", "url", "publisher", "market", "published_at", "summary") if key in item}
-                         for item in items] for market, items in selected.items()}
+    registry = load_registry()
+    public_articles = {
+        market: [{key: item[key] for key in ("title", "url", "publisher", "market", "published_at", "summary") if key in item}
+                 for item in items]
+        for market, items in selected.items()
+    }
+    articles = tag_articles(public_articles, registry)
     state = {"updated_at": now.isoformat(), "unavailable": unavailable, "articles": articles}
     render(state)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    TICKERS_STATE.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Built bulletin:", " ".join(f"{key}={len(items)}" for key, items in selected.items()))
 
 

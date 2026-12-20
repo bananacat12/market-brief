@@ -25,7 +25,20 @@
       </div>
     </section>
 
-    <div class="markets">
+    <section class="search-panel" aria-label="Tìm bản tin theo mã cổ phiếu">
+      <form id="ticker-search-form" class="search-form" role="search" autocomplete="off">
+        <label class="search-label" for="ticker-search-input">Tìm theo mã hoặc tên doanh nghiệp</label>
+        <div class="search-row">
+          <input id="ticker-search-input" class="search-input" type="search" placeholder="Ví dụ: FPT, NVDA, Nvidia, Dược Cửu Long" aria-describedby="search-hint">
+          <button type="submit" class="search-button">Tìm</button>
+          <button type="button" id="ticker-search-clear" class="search-clear" hidden>Xóa bộ lọc</button>
+        </div>
+        <p id="search-hint" class="search-hint">Hỗ trợ mã và tên có dấu hoặc không dấu cho nhóm 10 mã VN (HOSE) và 10 mã Mỹ (NASDAQ).</p>
+      </form>
+      <div id="search-results" class="search-results" aria-live="polite" hidden></div>
+      <noscript><p class="notice">JavaScript đang tắt. Bạn vẫn đọc được toàn bộ bản tin bên dưới; bật JavaScript để lọc tin theo mã.</p></noscript>
+    </section>
+    <div class="markets" id="bulletin-markets">
       <section class="market" id="viet-nam" aria-labelledby="viet-nam-title">
         <header class="market-header"><h2 id="viet-nam-title">Việt Nam</h2><span>16 tin</span></header>
         <ul class="stories">
@@ -157,5 +170,6 @@
     <p>Nguồn tin <a href="https://vneconomy.vn/rss.html">VnEconomy</a> · <a href="https://vnexpress.net/rss/kinh-doanh.rss">VnExpress</a></p>
     <p>Quét tin mỗi 10 phút</p>
   </footer>
+  <script src="app.js" defer></script>
 </body>
 </html>

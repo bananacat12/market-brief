@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/index.html site/bulletin.json summary-cache.json
+          git add site/index.html site/bulletin.json site/tickers.json summary-cache.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh market bulletin'
             git push origin HEAD:main
