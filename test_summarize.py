@@ -1,6 +1,8 @@
 import unittest
+from datetime import datetime, timedelta, timezone
+from unittest.mock import patch
 
-from summarize import source_match
+from summarize import SUMMARY_REVISION, source_match, summarize_articles
 
 
 class SourceMatchTests(unittest.TestCase):
@@ -31,3 +33,44 @@ class SourceMatchTests(unittest.TestCase):
         evidence = "S&P 500 chốt phiên giảm 1,38% sau biến động ở nhóm công nghệ."
         self.assertEqual(source_match("Bản tin nguồn", evidence, [evidence]), evidence)
         self.assertIsNone(source_match("Bản tin nguồn", evidence.replace("1,38", "1,83"), [evidence]))
+
+
+class IncrementalSummaryTests(unittest.TestCase):
+    now = datetime(2026, 12, 20, tzinfo=timezone.utc)
+    article = {
+        "url": "https://vneconomy.vn/news.htm",
+        "title": "Thị trường chứng khoán",
+        "published_at": now.isoformat(),
+    }
+    excerpt = SourceMatchTests.source
+
+    @patch("summarize.fetch_article")
+    @patch("summarize.load_model")
+    def test_reuses_saved_summary_including_after_rss_reordering(self, load, fetch):
+        saved = dict(self.article, summary=self.excerpt, summary_revision=SUMMARY_REVISION,
+                     summary_checked_at=self.now.isoformat())
+        item = dict(self.article)
+        summarize_articles({"vn": [item]}, {item["url"]: saved}, self.now + timedelta(minutes=10))
+        self.assertEqual(item["summary"], self.excerpt)
+        fetch.assert_not_called()
+        load.assert_not_called()
+
+    @patch("summarize.load_model")
+    @patch("summarize.fetch_article", return_value=["VN-Index tăng 0,18% trong phiên giao dịch."])
+    def test_removed_excerpt_falls_back_without_running_bartpho_again(self, fetch, load):
+        saved = dict(self.article, summary=self.excerpt, summary_revision=SUMMARY_REVISION)
+        summarize_articles({"vn": [saved]}, {saved["url"]: saved}, self.now)
+        self.assertIsNone(saved["summary"])
+        self.assertEqual(saved["summary_revision"], SUMMARY_REVISION)
+        fetch.assert_called_once()
+        load.assert_not_called()
+
+    @patch("summarize.fetch_article", return_value=None)
+    @patch("summarize.load_model")
+    @patch.dict("os.environ", {"HF_TOKEN": "dummy", "BARTPHO_BUNDLE_KEY": "dummy"})
+    def test_unreachable_new_article_retries_later_without_loading_model(self, load, fetch):
+        item = dict(self.article)
+        summarize_articles({"vn": [item]}, {}, self.now)
+        summarize_articles({"vn": [item]}, {item["url"]: item}, self.now + timedelta(minutes=10))
+        fetch.assert_called_once()
+        load.assert_not_called()

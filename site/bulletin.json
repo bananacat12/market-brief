@@ -1,15 +1,21 @@
 {
-  "updated_at": "2026-12-20T05:39:27+00:00",
+  "updated_at": "2026-12-20T07:32:31+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam",
+        "url": "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-20T07:10:38+00:00"
+      },
       {
         "title": "VN-Index dự báo kiểm định đáy 1625 điểm trong tuần tới",
         "url": "https://vneconomy.vn/vn-index-du-bao-kiem-dinh-day-1625-diem-trong-tuan-toi.htm",
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-20T03:27:13+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Ở chiều ngược lại, HNX-Index tăng 3,36 điểm, đóng cửa tại 239,75 điểm."
       },
       {
@@ -25,7 +31,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-19T01:32:18+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Các sản phẩm đầu tư ngày càng đa dạng, hệ thống tổ chức và vận hành thị trường từng bước được hoàn thiện."
       },
       {
@@ -34,7 +39,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-19T00:00:00+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Việt Nam cần làm gì để biến thỏa thuận này thành lợi thế lâu dài trong thu hút FDI?"
       },
       {
@@ -43,7 +47,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-18T13:37:39+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Mặc dù VN-Index kết phiên cuối tuần chỉ giảm nhẹ 0,32% (-5,3 điểm), độ rộng thị trường vẫn cho thấy sắc đỏ vượt trội."
       },
       {
@@ -52,7 +55,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-18T09:38:39+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Tuy vẫn còn nhiều điểm sáng, nhưng tổng thể thanh khoản, biến động giá vẫn phản ánh lực cản bắt đầu nặng dần lên."
       },
       {
@@ -61,7 +63,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-18T08:48:47+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Mặc dù VN-Index kết phiên cuối tuần chỉ giảm nhẹ 0,32% (-5,3 điểm) nhưng độ rộng vẫn cho thấy sắc đỏ vượt trội."
       },
       {
@@ -69,7 +70,8 @@
         "url": "https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html",
         "publisher": "VnExpress",
         "market": "vn",
-        "published_at": "2026-12-18T08:34:43+00:00"
+        "published_at": "2026-12-18T08:34:43+00:00",
+        "summary": "Thực hiện xong các lệnh giao dịch giá mở cửa, mã DCL lập tức tăng 6,9% lên mức cao nhất phiên 10.500 đồng."
       },
       {
         "title": "VN-Index tiếp tục giảm, vùng hỗ trợ 1630-1640 cần lưu ý",
@@ -77,7 +79,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-18T00:31:15+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Kết phiên ngày 17/12, VN-Index giảm 8,97 điểm, đóng cửa tại 1648,63 điểm."
       },
       {
@@ -85,7 +86,8 @@
         "url": "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html",
         "publisher": "VnExpress",
         "market": "vn",
-        "published_at": "2026-12-17T23:00:00+00:00"
+        "published_at": "2026-12-17T23:00:00+00:00",
+        "summary": "Thực tế, PNJ và YEG nằm trong nhóm cổ phiếu giảm mạnh nhất năm nay."
       },
       {
         "title": "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
@@ -93,7 +95,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-17T14:55:09+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Thị trường chứng khoán tiếp tục chịu áp lực trong phiên 17/12 khi VN-Index giảm 8,97 điểm, tương đương 0,54%, xuống dưới tham chiếu."
       },
       {
@@ -102,7 +103,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-17T12:34:03+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Do đó, hiệu ứng tài sản trở thành nguồn áp lực giá quan trọng hơn."
       },
       {
@@ -111,7 +111,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-17T08:33:09+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Nhóm VN30 có số mã đỏ nhiều gấp 4,4 lần số xanh, trong đó 9 mã giảm quá 1% giá trị."
       },
       {
@@ -120,7 +119,6 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-17T07:35:09+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Thứ nhất, trong ngắn hạn, nhu cầu tiêu thụ điện vẫn tăng cao, trong khi năng lực cung ứng từ thủy điện suy giảm."
       },
       {
@@ -129,15 +127,7 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-17T05:02:37+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Các cổ phiếu này lấy đi xấp xỉ 6 điểm của VN-Index, phần lớn trong tổng giảm 7,5 điểm (-0,45%) của chỉ số này."
-      },
-      {
-        "title": "'Thị trường carbon đang tập dượt như chứng khoán giai đoạn đầu'",
-        "url": "https://vnexpress.net/thi-truong-carbon-dang-tap-duot-nhu-chung-khoan-giai-doan-dau-5156969.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-16T17:00:00+00:00"
       }
     ],
     "us": [
@@ -147,7 +137,6 @@
         "publisher": "VnEconomy",
         "market": "us",
         "published_at": "2026-12-19T02:08:18+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Dow Jones tăng 1,2% cả tuần, S&P 500 tăng 3,3% và Nasdaq tăng 5,5%."
       },
       {
@@ -156,7 +145,6 @@
         "publisher": "VnEconomy",
         "market": "us",
         "published_at": "2026-12-19T01:32:35+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Tổng giá trị cổ phiếu Nvidia mà nhóm 9 nghị sĩ này kê khai nằm trong khoảng từ 1,5 triệu đến 7 triệu USD."
       },
       {
@@ -165,7 +153,6 @@
         "publisher": "VnEconomy",
         "market": "us",
         "published_at": "2026-12-18T01:23:43+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Chỉ số Dow Jones tăng 1.057,37 điểm, tương đương tăng 2,21%, đạt 48.973,79 điểm."
       },
       {
@@ -173,7 +160,8 @@
         "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
         "publisher": "VnExpress",
         "market": "us",
-        "published_at": "2026-12-18T01:01:14+00:00"
+        "published_at": "2026-12-18T01:01:14+00:00",
+        "summary": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%."
       },
       {
         "title": "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng",
@@ -181,7 +169,6 @@
         "publisher": "VnEconomy",
         "market": "us",
         "published_at": "2026-12-17T03:40:05+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Phiên ngày thứ Năm (16/12), cổ phiếu Nvidia phục hồi 3,4%, đạt mức hơn 123 USD/cổ phiếu."
       },
       {
@@ -190,7 +177,6 @@
         "publisher": "VnEconomy",
         "market": "us",
         "published_at": "2026-12-17T01:24:27+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Chỉ số Dow Jones tăng 202,91 điểm, tương đương tăng 0,43%, đạt 47.916,42 điểm."
       },
       {
@@ -199,7 +185,6 @@
         "publisher": "VnEconomy",
         "market": "us",
         "published_at": "2026-12-16T03:19:02+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Dow Jones giảm 3,5% so với tuần trước, S&P 500 giảm 3,2% và Nasdaq giảm 2,5%."
       },
       {
@@ -208,7 +193,6 @@
         "publisher": "VnEconomy",
         "market": "us",
         "published_at": "2026-12-16T01:42:54+00:00",
-        "summary_revision": "bartpho-lora-evidence-v2",
         "summary": "Cổ phiếu Nvidia giảm hơn 3%, chạm mức thấp nhất mới trong năm và gây áp lực lên chỉ số Dow Jones."
       }
     ]

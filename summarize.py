@@ -2,10 +2,13 @@
 
 from base64 import b64decode
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta
 from io import BytesIO
 import os
 from pathlib import Path
 import re
+import subprocess
+import sys
 from tempfile import TemporaryDirectory
 from unicodedata import normalize
 from urllib.parse import urlsplit
@@ -13,6 +16,7 @@ from zipfile import ZipFile
 
 
 SUMMARY_REVISION = "bartpho-lora-evidence-v2"
+RECHECK_INTERVAL = timedelta(hours=6)
 MAX_EXCERPT_WORDS = 25
 MAX_SENTENCE_CANDIDATES = 12
 ADAPTER_BUNDLE = Path(__file__).parent / "model" / "bartpho.enc"
@@ -175,61 +179,87 @@ def generate(torch, tokenizer, model, paragraphs, title):
         return candidates[valid_scores.argmax().item()]
 
 
-def summarize_articles(markets, previous):
-    """Revalidate displayed excerpts and try fresh items only when model credentials are available."""
-    prior_by_url = {article["url"]: article for article in previous}
-    pending = {market: [] for market in markets}
+def install_cpu_inference():
+    env = os.environ.copy()
+    env.pop("HF_TOKEN", None)
+    env.pop("BARTPHO_BUNDLE_KEY", None)
+    pip = [sys.executable, "-m", "pip", "install"]
+    subprocess.run([*pip, "--index-url", "https://download.pytorch.org/whl/cpu", "torch==2.10.0"],
+                   env=env, check=True, timeout=180)
+    requirements = Path(__file__).with_name("requirements-inference.txt")
+    subprocess.run([*pip, "-r", str(requirements)], env=env, check=True, timeout=180)
+
+
+def summarize_articles(markets, prior_by_url, now):
+    """Run inference once per article URL and periodically validate its saved evidence."""
+    pending = []
     retained = []
-    for market, articles in markets.items():
-        unprocessed = []
+    for articles in markets.values():
         for article in articles:
-            prior = prior_by_url.get(article["url"], {})
-            if (prior.get("summary_revision") == SUMMARY_REVISION and prior.get("title") == article["title"]
-                    and prior.get("published_at") == article["published_at"]):
-                article["summary_revision"] = SUMMARY_REVISION
-                article["summary"] = prior.get("summary")
-                if article["summary"]:
-                    retained.append((market, article))
+            prior = dict(prior_by_url.get(article["url"], {}))
+            for key in ("summary", "summary_revision", "summary_checked_at", "summary_to_recheck", "summary_retry_at"):
+                article.pop(key, None)
+            if prior.get("summary_revision"):
+                article["summary_revision"] = prior["summary_revision"]
+                if prior["title"] != article["title"] or prior["published_at"] != article["published_at"]:
+                    continue
+                for key in ("summary", "summary_checked_at", "summary_to_recheck"):
+                    if key in prior:
+                        article[key] = prior[key]
+                candidate = prior.get("summary") or prior.get("summary_to_recheck")
+                checked_at = prior.get("summary_checked_at")
+                if candidate and (not checked_at or now - datetime.fromisoformat(checked_at) >= RECHECK_INTERVAL):
+                    retained.append((article, candidate))
+                continue
+            retry_at = prior.get("summary_retry_at")
+            if retry_at and now < datetime.fromisoformat(retry_at):
+                article["summary_retry_at"] = retry_at
             else:
-                article.pop("summary_revision", None)
-                article.pop("summary", None)
-                unprocessed.append(article)
-        pending[market].extend(unprocessed)
+                pending.append(article)
 
     if retained:
         with ThreadPoolExecutor(max_workers=6) as pool:
-            fetched = pool.map(fetch_article, (article for _, article in retained))
-            for (market, article), paragraphs in zip(retained, fetched, strict=True):
-                if not paragraphs or article["summary"] not in sentences(paragraphs):
-                    article.pop("summary", None)
-                    article.pop("summary_revision", None)
-                    pending[market].append(article)
+            fetched = pool.map(fetch_article, (article for article, _ in retained))
+            for (article, candidate), paragraphs in zip(retained, fetched, strict=True):
+                article["summary_checked_at"] = now.isoformat()
+                article.pop("summary_to_recheck", None)
+                article["summary"] = None
+                if paragraphs and source_match(article["title"], candidate, sentences(paragraphs)) == candidate:
+                    article["summary"] = candidate
+                elif not paragraphs:
+                    article["summary_to_recheck"] = candidate
 
     token, key = os.environ.get("HF_TOKEN"), os.environ.get("BARTPHO_BUNDLE_KEY")
-    if not any(pending.values()) or not token or not key:
-        if any(pending.values()) and (not token or not key):
-            print("BARTpho credentials unavailable; fresh articles use headline links.")
+    if not pending:
+        print("No unprocessed articles; BARTpho skipped.")
+        return
+    if not token or not key:
+        print("BARTpho credentials unavailable; fresh articles use headline links.")
         return
     work = []
     with ThreadPoolExecutor(max_workers=6) as pool:
-        for articles in pending.values():
-            available = [(article, paragraphs) for article, paragraphs in
-                         zip(articles, pool.map(fetch_article, articles), strict=True) if paragraphs]
-            work.extend(available)
+        for article, paragraphs in zip(pending, pool.map(fetch_article, pending), strict=True):
+            if paragraphs:
+                work.append((article, paragraphs))
+            else:
+                article["summary_retry_at"] = (now + RECHECK_INTERVAL).isoformat()
     if not work:
-        print("No usable article body this run; publishing headline links.")
+        print("No usable body for unprocessed articles; BARTpho skipped.")
         return
+    if os.environ.get("MARKET_BRIEF_INSTALL_INFERENCE") == "1":
+        install_cpu_inference()
     with TemporaryDirectory() as tmp:
         root = Path(tmp)
         unpack_adapter(root, key)
         torch, tokenizer, model = load_model(root, token)
         accepted = 0
         for article, paragraphs in work:
+            article["summary_revision"] = SUMMARY_REVISION
+            article["summary_checked_at"] = now.isoformat()
             try:
                 article["summary"] = generate(torch, tokenizer, model, paragraphs, article["title"])
             except (RuntimeError, ValueError) as error:
                 print(f'Inference failed ({type(error).__name__}): {article["url"]}')
                 continue
-            article["summary_revision"] = SUMMARY_REVISION
             accepted += bool(article["summary"])
         print(f"BARTpho completed: {accepted} verified summaries out of {len(work)} candidates.")

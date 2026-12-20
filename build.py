@@ -13,6 +13,7 @@ from summarize import summarize_articles
 
 SITE = Path(__file__).parent / "site"
 STATE = SITE / "bulletin.json"
+SUMMARY_CACHE = SITE.parent / "summary-cache.json"
 LOCAL_TIME = timezone(timedelta(hours=7))
 FEEDS = (
     ("VnEconomy", "https://vneconomy.vn/chung-khoan.rss", "stocks"),
@@ -160,15 +161,25 @@ def main():
         raise SystemExit("All feeds unavailable; previous publication stays live.")
     current = [item for _, articles in fetched if articles is not None for item in articles]
     previous = [item for stories in prior["articles"].values() for item in stories]
+    cached = json.loads(SUMMARY_CACHE.read_text(encoding="utf-8")) if SUMMARY_CACHE.exists() else {}
+    for item in previous:
+        cached.setdefault(item["url"], item)
+    cutoff = now - timedelta(days=8)
+    cached = {url: item for url, item in cached.items() if datetime.fromisoformat(item["published_at"]) >= cutoff}
     selected = select_articles(current + previous, now)
     if not any(selected.values()):
         raise SystemExit("No articles matched; previous publication stays live.")
     try:
-        summarize_articles(selected, previous)
+        summarize_articles(selected, cached, now)
     except Exception as error:
         # Hub and inference failures must never prevent the feed from publishing.
         print(f"BARTpho unavailable ({type(error).__name__}); publishing verified excerpts and title links.")
-    state = {"updated_at": now.isoformat(), "unavailable": unavailable, "articles": selected}
+    for items in selected.values():
+        cached.update((item["url"], item) for item in items)
+    SUMMARY_CACHE.write_text(json.dumps(cached, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    articles = {market: [{key: item[key] for key in ("title", "url", "publisher", "market", "published_at", "summary") if key in item}
+                         for item in items] for market, items in selected.items()}
+    state = {"updated_at": now.isoformat(), "unavailable": unavailable, "articles": articles}
     render(state)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Built bulletin:", " ".join(f"{key}={len(items)}" for key, items in selected.items()))
