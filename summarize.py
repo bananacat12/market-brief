@@ -111,7 +111,7 @@ def article_paragraphs(url):
 def fetch_article(article):
     try:
         return article_paragraphs(article["url"])
-    except (KeyError, ValueError, OSError):
+    except (ImportError, KeyError, ValueError, OSError):
         print(f'Article could not be fetched: {article["url"]}')
         return None
 
