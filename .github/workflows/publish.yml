@@ -14,15 +14,42 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 20
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v5
         with:
           ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Test source matching
+        run: python -m unittest
+      - name: Install CPU inference dependencies
+        id: inference
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          PIP_DEFAULT_TIMEOUT: "25"
+          PIP_RETRIES: "2"
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo 'Hugging Face secret not configured; skipping model installation.'
+            exit 0
+          fi
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.10.0
+          python -m pip install -r requirements-inference.txt
       - name: Refresh sources
-        run: python3 build.py
+        env:
+          HF_TOKEN: ${{ steps.inference.outcome == 'success' && secrets.HF_TOKEN || '' }}
+          BARTPHO_BUNDLE_KEY: ${{ secrets.BARTPHO_BUNDLE_KEY }}
+          HF_HUB_DISABLE_TELEMETRY: "1"
+          HF_HUB_ETAG_TIMEOUT: "12"
+          HF_HUB_DOWNLOAD_TIMEOUT: "45"
+          HF_HUB_DISABLE_XET: "1"
+        run: python build.py
       - name: Save snapshot
         run: |
           git config user.name 'github-actions[bot]'

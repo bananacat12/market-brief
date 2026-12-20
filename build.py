@@ -8,6 +8,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 import json
 import re
+from summarize import summarize_articles
 
 
 SITE = Path(__file__).parent / "site"
@@ -114,10 +115,13 @@ def render_group(name, short, articles):
     cards = []
     for item in articles:
         stamp = datetime.fromisoformat(item["published_at"]).astimezone(LOCAL_TIME)
+        summary = (
+            f'\n            <p class="verified-summary">{escape(item["summary"])}</p>' if item.get("summary") else ""
+        )
         cards.append(f"""
           <li class="story">
             <p class="byline"><span>{escape(item["publisher"])}</span><time datetime="{stamp.isoformat()}">{stamp:%d/%m · %H:%M}</time></p>
-            <a href="{escape(item["url"], quote=True)}" rel="noopener noreferrer" target="_blank">{escape(item["title"])}<span aria-hidden="true">↗</span></a>
+            <a href="{escape(item["url"], quote=True)}" rel="noopener noreferrer" target="_blank">{escape(item["title"])}<span aria-hidden="true">↗</span></a>{summary}
           </li>""")
     body = (
         '<ul class="stories">' + "".join(cards) + '</ul>'
@@ -157,6 +161,11 @@ def main():
     selected = select_articles(current + previous, now)
     if not any(selected.values()):
         raise SystemExit("No articles matched; previous publication stays live.")
+    try:
+        summarize_articles(selected, previous)
+    except Exception as error:
+        # Hub and inference failures must never prevent the feed from publishing.
+        print(f"BARTpho unavailable ({type(error).__name__}); publishing verified excerpts and title links.")
     state = {"updated_at": now.isoformat(), "unavailable": unavailable, "articles": selected}
     render(state)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
