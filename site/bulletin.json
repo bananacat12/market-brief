@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:04:04+00:00",
+  "updated_at": "2026-12-20T13:44:02+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -80,7 +80,7 @@
         "publisher": "VnExpress",
         "market": "vn",
         "published_at": "2026-12-18T08:34:43+00:00",
-        "summary": "Thực hiện xong các lệnh giao dịch giá mở cửa, mã DCL lập tức tăng 6,9% lên mức cao nhất phiên 10.500 đồng.",
+        "summary": null,
         "tickers": [
           "vn:DCL"
         ]
@@ -100,10 +100,8 @@
         "publisher": "VnExpress",
         "market": "vn",
         "published_at": "2026-12-17T23:00:00+00:00",
-        "summary": "Thực tế, PNJ và YEG nằm trong nhóm cổ phiếu giảm mạnh nhất năm nay.",
-        "tickers": [
-          "vn:PNJ"
-        ]
+        "summary": null,
+        "tickers": []
       },
       {
         "title": "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
@@ -187,7 +185,7 @@
         "publisher": "VnExpress",
         "market": "us",
         "published_at": "2026-12-18T01:01:14+00:00",
-        "summary": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
+        "summary": null,
         "tickers": []
       },
       {
