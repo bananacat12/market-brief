@@ -25,6 +25,18 @@
       </div>
     </section>
 {{STATUS}}
+    <section id="assistant-panel" class="assistant-panel" aria-label="Hỏi đáp nhanh theo mã cổ phiếu">
+      <form id="assistant-form" class="assistant-form" autocomplete="off">
+        <label class="search-label" for="assistant-input">Hỏi nhanh theo mã hoặc doanh nghiệp</label>
+        <div class="search-row">
+          <input id="assistant-input" class="search-input" type="text" placeholder="Ví dụ: NVDA có tin gì mới? hoặc Dược Cửu Long có tin gì trong 3 ngày qua?" aria-describedby="assistant-hint">
+          <button type="submit" class="search-button">Hỏi</button>
+          <button type="button" id="assistant-clear" class="search-clear" hidden>Xóa câu trả lời</button>
+        </div>
+        <p id="assistant-hint" class="search-hint">Tra cứu tối đa 3 tin mới nhất đã gắn mã trong bản tin hiện có (tối đa 7 ngày). Không dự báo giá hay khuyến nghị mua/bán.</p>
+      </form>
+      <div id="assistant-output" class="assistant-output" aria-live="polite" hidden></div>
+    </section>
     <section class="search-panel" aria-label="Tìm bản tin theo mã cổ phiếu">
       <form id="ticker-search-form" class="search-form" role="search" autocomplete="off">
         <label class="search-label" for="ticker-search-input">Tìm theo mã hoặc tên doanh nghiệp</label>
@@ -36,7 +48,7 @@
         <p id="search-hint" class="search-hint">Hỗ trợ mã và tên có dấu hoặc không dấu cho nhóm 10 mã VN (HOSE) và 10 mã Mỹ (NASDAQ).</p>
       </form>
       <div id="search-results" class="search-results" aria-live="polite" hidden></div>
-      <noscript><p class="notice">JavaScript đang tắt. Bạn vẫn đọc được toàn bộ bản tin bên dưới; bật JavaScript để lọc tin theo mã.</p></noscript>
+      <noscript><p class="notice">JavaScript đang tắt. Bạn vẫn đọc được toàn bộ bản tin bên dưới; bật JavaScript để hỏi đáp và lọc tin theo mã.</p></noscript>
     </section>
     <div class="markets" id="bulletin-markets">{{MARKETS}}</div>
   </main>

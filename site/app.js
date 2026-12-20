@@ -1,20 +1,12 @@
-(function () {
+(function (root) {
   "use strict";
 
-  const form = document.getElementById("ticker-search-form");
-  const input = document.getElementById("ticker-search-input");
-  const clearBtn = document.getElementById("ticker-search-clear");
-  const resultsEl = document.getElementById("search-results");
-  const marketsEl = document.getElementById("bulletin-markets");
-
-  if (!form || !input || !clearBtn || !resultsEl || !marketsEl) {
-    return;
-  }
-
-  let registry = [];
-  let allArticles = [];
-  let loadError = null;
-  let dataLoaded = false;
+  const HOUR_MS = 3600 * 1000;
+  const DAY_MS = 24 * HOUR_MS;
+  const ICT_OFFSET_MS = 7 * HOUR_MS;
+  const MAX_WINDOW_DAYS = 7;
+  const MAX_ASSISTANT_ITEMS = 3;
+  const COVERAGE_GRACE_MS = 60 * 1000;
 
   const ictFormatter = new Intl.DateTimeFormat("vi-VN", {
     timeZone: "Asia/Ho_Chi_Minh",
@@ -24,6 +16,18 @@
     minute: "2-digit",
     hour12: false,
   });
+
+  const ictFullFormatter = new Intl.DateTimeFormat("vi-VN", {
+    timeZone: "Asia/Ho_Chi_Minh",
+    day: "2-digit",
+    month: "2-digit",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  });
+
+  const WORD_CHAR_RE = /[\p{L}\p{N}_]/u;
 
   function foldText(value) {
     return String(value || "")
@@ -36,16 +40,968 @@
       .trim();
   }
 
+  function parseValidTimestamp(value) {
+    if (value instanceof Date) {
+      const ms = value.getTime();
+      return Number.isFinite(ms) ? ms : null;
+    }
+    if (typeof value === "number") {
+      return Number.isFinite(value) ? value : null;
+    }
+    if (typeof value !== "string" || !value.trim()) {
+      return null;
+    }
+    const ms = Date.parse(value.trim());
+    return Number.isFinite(ms) ? ms : null;
+  }
+
   function formatStamp(iso) {
-    const date = new Date(iso);
-    if (Number.isNaN(date.getTime())) {
+    const ms = parseValidTimestamp(iso);
+    if (ms === null) {
       return "";
     }
     const parts = Object.fromEntries(
-      ictFormatter.formatToParts(date).map((p) => [p.type, p.value])
+      ictFormatter.formatToParts(new Date(ms)).map((p) => [p.type, p.value])
     );
     return `${parts.day}/${parts.month} · ${parts.hour}:${parts.minute}`;
   }
+
+  function formatStampFull(value) {
+    const ms = parseValidTimestamp(value);
+    if (ms === null) {
+      return "";
+    }
+    const parts = Object.fromEntries(
+      ictFullFormatter.formatToParts(new Date(ms)).map((p) => [p.type, p.value])
+    );
+    return `${parts.day}/${parts.month}/${parts.year} · ${parts.hour}:${parts.minute}`;
+  }
+
+  function sanitizeHttpUrl(raw) {
+    if (typeof raw !== "string" || !raw.trim()) {
+      return null;
+    }
+    try {
+      const parsed = new URL(raw.trim());
+      if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
+        return null;
+      }
+      return parsed.href;
+    } catch (_err) {
+      return null;
+    }
+  }
+
+  function startOfIctDayMs(ts) {
+    const shifted = ts + ICT_OFFSET_MS;
+    const dayStart = Math.floor(shifted / DAY_MS) * DAY_MS;
+    return dayStart - ICT_OFFSET_MS;
+  }
+
+  function isWordBoundaryAt(text, start, end) {
+    const before = start > 0 ? text[start - 1] : "";
+    const after = end < text.length ? text[end] : "";
+    return (!before || !WORD_CHAR_RE.test(before)) && (!after || !WORD_CHAR_RE.test(after));
+  }
+
+  function findExactPhraseSpans(text, phrase) {
+    const spans = [];
+    if (!text || !phrase) {
+      return spans;
+    }
+    let idx = 0;
+    while (idx <= text.length - phrase.length) {
+      const found = text.indexOf(phrase, idx);
+      if (found === -1) {
+        break;
+      }
+      const end = found + phrase.length;
+      if (isWordBoundaryAt(text, found, end)) {
+        spans.push({ start: found, end, text: text.slice(found, end) });
+      }
+      idx = found + 1;
+    }
+    return spans;
+  }
+
+  function hasWordPhrase(folded, phrase) {
+    return findExactPhraseSpans(folded, phrase).length > 0;
+  }
+
+  function formatSnapshotLine(snapshotMs) {
+    if (snapshotMs === null) {
+      return "Mốc cập nhật bản tin: không xác định (dữ liệu snapshot thiếu hoặc không hợp lệ).";
+    }
+    return `Mốc cập nhật bản tin: ${formatStampFull(snapshotMs)} (ICT).`;
+  }
+
+  function rangesOverlap(a, b) {
+    return a.start < b.end && b.start < a.end;
+  }
+
+  function collectTimeMatches(folded) {
+    const matches = [];
+    const rules = [
+      // Unsupported absolute dates (e.g. "ngay 18/12", "18/12/2026", "2026-12-18")
+      {
+        kind: "invalid",
+        re: /\b\d{4}-\d{1,2}-\d{1,2}\b/g,
+        reason: "absolute_date",
+        message:
+          "Trợ lý chưa hỗ trợ tra cứu theo ngày tuyệt đối. Vui lòng hỏi lại với “hôm nay”, “hôm qua” hoặc “1–7 ngày qua”.",
+      },
+      {
+        kind: "invalid",
+        re: /\b(?:ngay\s+)?\d{1,2}\s*[/-]\s*\d{1,2}(?:\s*[/-]\s*\d{2,4})?\b/g,
+        reason: "absolute_date",
+        message:
+          "Trợ lý chưa hỗ trợ tra cứu theo ngày tuyệt đối. Vui lòng hỏi lại với “hôm nay”, “hôm qua” hoặc “1–7 ngày qua”.",
+      },
+      {
+        kind: "invalid",
+        re: /\bthang\s+\d{1,2}(?:\s*[/-]\s*\d{2,4})?\b/g,
+        reason: "absolute_date",
+        message:
+          "Trợ lý chưa hỗ trợ tra cứu theo tháng cụ thể. Vui lòng hỏi lại với “hôm nay”, “hôm qua” hoặc “1–7 ngày qua”.",
+      },
+      {
+        kind: "invalid",
+        re: /\bnam\s+\d{4}\b/g,
+        reason: "absolute_date",
+        message:
+          "Trợ lý chưa hỗ trợ tra cứu theo năm cụ thể. Vui lòng hỏi lại với “hôm nay”, “hôm qua” hoặc “1–7 ngày qua”.",
+      },
+      // Decimal / negative numbers with time units (e.g. "1,5 ngay", "-2 ngay")
+      {
+        kind: "invalid",
+        re: /(?:^|[^\p{L}\p{N}_])(-?\d+[.,]\d+|-\d+)\s*(?:gio|h|ngay|tuan|thang|nam)(?=$|[^\p{L}\p{N}_])/gu,
+        reason: "non_integer_window",
+        message:
+          "Khoảng thời gian cần là số nguyên dương (ví dụ: “24 giờ qua” hoặc “3 ngày qua”). Vui lòng hỏi lại.",
+      },
+      // Zero numbers with time units (e.g. "0 ngay", "0 gio")
+      {
+        kind: "invalid",
+        re: /\b0+\s*(?:gio|h|ngay|tuan|thang|nam)\b/g,
+        reason: "zero_window",
+        message:
+          "Khoảng thời gian phải lớn hơn 0 (ví dụ: “hôm nay”, “24 giờ qua” hoặc “3 ngày qua”). Vui lòng hỏi lại.",
+      },
+      // Calendar weeks (explicitly unsupported per section 8.1)
+      {
+        kind: "invalid",
+        re: /\btuan\s+(?:nay|qua|truoc|roi|sau|toi)\b/g,
+        reason: "calendar_week",
+        message:
+          "Trợ lý chưa hỗ trợ khoảng tuần lịch (“tuần này”, “tuần qua”, “tuần trước”). Vui lòng nhập “7 ngày qua”.",
+      },
+      // Other unsupported relative words
+      {
+        kind: "invalid",
+        re: /\b(?:hom\s+kia|ngay\s+mai|thang\s+(?:truoc|roi|sau|toi)|nam\s+(?:truoc|roi|sau|toi))\b/g,
+        reason: "unsupported_relative",
+        message:
+          "Trợ lý chưa hỗ trợ khoảng thời gian này. Vui lòng hỏi lại với “hôm nay”, “hôm qua”, “N giờ qua” hoặc “1–7 ngày qua”.",
+      },
+      // Valid relative windows
+      { kind: "today", re: /\bhom\s+nay\b/g },
+      { kind: "yesterday", re: /\bhom\s+qua\b/g },
+      { kind: "hours", re: /\b(\d+)\s*(?:gio|h)(?:\s+(?:qua|gan\s+day|gan\s+nhat|vua\s+qua))?\b/g },
+      { kind: "days", re: /\b(\d+)\s*ngay(?:\s+(?:qua|gan\s+day|gan\s+nhat|vua\s+qua))?\b/g },
+      { kind: "weeks", re: /\b(\d+)\s*tuan(?:\s+(?:qua|gan\s+day|gan\s+nhat|vua\s+qua))?\b/g },
+      { kind: "months", re: /\b(\d+)\s*thang(?:\s+(?:qua|gan\s+day|gan\s+nhat|vua\s+qua))?\b/g },
+      { kind: "month_word", re: /\bthang\s+(?:nay|qua)\b/g },
+      { kind: "years", re: /\b(\d+)\s*nam(?:\s+(?:qua|gan\s+day|gan\s+nhat|vua\s+qua))?\b/g },
+      { kind: "year_word", re: /\bnam\s+(?:nay|qua)\b/g },
+    ];
+
+    const accepted = [];
+    for (const rule of rules) {
+      let m;
+      rule.re.lastIndex = 0;
+      while ((m = rule.re.exec(folded)) !== null) {
+        const raw = m[0];
+        const leadingSpace = raw.length - raw.trimStart().length;
+        const start = m.index + leadingSpace;
+        const text = raw.trim();
+        const end = start + text.length;
+        const candidate = {
+          start,
+          end,
+          text,
+          kind: rule.kind,
+          value: m[1] ? Number.parseInt(m[1], 10) : null,
+          reason: rule.reason || null,
+          message: rule.message || null,
+        };
+        if (accepted.some((existing) => rangesOverlap(existing, candidate))) {
+          continue;
+        }
+        accepted.push(candidate);
+        matches.push(candidate);
+      }
+    }
+    return matches.sort((a, b) => a.start - b.start);
+  }
+
+  function parseTimeWindow(rawQuery, nowDate, snapshotUpdatedAt) {
+    const folded = foldText(rawQuery);
+    const nowMs = parseValidTimestamp(nowDate) ?? Date.now();
+    const snapshotMs = parseValidTimestamp(snapshotUpdatedAt);
+    const snapshotKnown = snapshotMs !== null;
+
+    const matches = collectTimeMatches(folded);
+    if (matches.length > 1) {
+      return {
+        status: "invalid_time",
+        reason: "conflicting_windows",
+        message:
+          "Câu hỏi có nhiều khoảng thời gian khác nhau. Vui lòng chọn một khoảng duy nhất (ví dụ: “hôm nay”, “hôm qua” hoặc “3 ngày qua”).",
+        snapshotMs,
+        snapshotKnown,
+        snapshotLine: formatSnapshotLine(snapshotMs),
+      };
+    }
+
+    if (matches.length === 1 && matches[0].kind === "invalid") {
+      return {
+        status: "invalid_time",
+        reason: matches[0].reason,
+        message: matches[0].message,
+        snapshotMs,
+        snapshotKnown,
+        snapshotLine: formatSnapshotLine(snapshotMs),
+      };
+    }
+
+    let requestedStartMs;
+    let requestedEndMs;
+    let label;
+    let requestedLabel = null;
+    let requestedOutOfRange = false;
+    let isDefault = false;
+    let matchedPhrase = "";
+
+    const todayStartMs = startOfIctDayMs(nowMs);
+    if (matches.length === 0) {
+      requestedStartMs = nowMs - MAX_WINDOW_DAYS * DAY_MS;
+      requestedEndMs = nowMs;
+      label = "7 ngày gần nhất";
+      isDefault = true;
+    } else {
+      const match = matches[0];
+      matchedPhrase = match.text;
+      if (match.kind === "today") {
+        requestedStartMs = todayStartMs;
+        requestedEndMs = nowMs;
+        label = "hôm nay (theo giờ Việt Nam)";
+      } else if (match.kind === "yesterday") {
+        requestedStartMs = todayStartMs - DAY_MS;
+        requestedEndMs = todayStartMs - 1;
+        label = "hôm qua (theo giờ Việt Nam)";
+      } else if (match.kind === "hours") {
+        const n = match.value;
+        requestedStartMs = nowMs - n * HOUR_MS;
+        requestedEndMs = nowMs;
+        requestedLabel = `${n} giờ qua`;
+        requestedOutOfRange = n > MAX_WINDOW_DAYS * 24;
+        label = requestedOutOfRange ? "7 ngày gần nhất" : requestedLabel;
+      } else if (match.kind === "days") {
+        const n = match.value;
+        requestedStartMs = nowMs - n * DAY_MS;
+        requestedEndMs = nowMs;
+        requestedLabel = `${n} ngày qua`;
+        requestedOutOfRange = n > MAX_WINDOW_DAYS;
+        label = requestedOutOfRange ? "7 ngày gần nhất" : requestedLabel;
+      } else if (match.kind === "weeks") {
+        const n = match.value;
+        requestedStartMs = nowMs - n * 7 * DAY_MS;
+        requestedEndMs = nowMs;
+        requestedLabel = `${n} tuần qua`;
+        requestedOutOfRange = n > 1;
+        label = requestedOutOfRange ? "7 ngày gần nhất" : "7 ngày gần nhất";
+      } else if (match.kind === "months") {
+        const n = match.value;
+        requestedStartMs = nowMs - n * 30 * DAY_MS;
+        requestedEndMs = nowMs;
+        requestedLabel = `${n} tháng qua`;
+        requestedOutOfRange = true;
+        label = "7 ngày gần nhất";
+      } else if (match.kind === "month_word") {
+        requestedStartMs = nowMs - 30 * DAY_MS;
+        requestedEndMs = nowMs;
+        requestedLabel = match.text === "thang nay" ? "tháng này" : "tháng qua";
+        requestedOutOfRange = true;
+        label = "7 ngày gần nhất";
+      } else if (match.kind === "years") {
+        const n = match.value;
+        requestedStartMs = nowMs - n * 365 * DAY_MS;
+        requestedEndMs = nowMs;
+        requestedLabel = `${n} năm qua`;
+        requestedOutOfRange = true;
+        label = "7 ngày gần nhất";
+      } else {
+        requestedStartMs = nowMs - 365 * DAY_MS;
+        requestedEndMs = nowMs;
+        requestedLabel = match.text === "nam nay" ? "năm nay" : "năm qua";
+        requestedOutOfRange = true;
+        label = "7 ngày gần nhất";
+      }
+    }
+
+    let effectiveStartMs;
+    let effectiveEndMs;
+    let noOverlap = false;
+    let missingStart = false;
+    let missingEnd = false;
+    let clamped = false;
+    const coverageParts = [];
+
+    if (snapshotKnown) {
+      const dataStartMs = snapshotMs - MAX_WINDOW_DAYS * DAY_MS;
+      const dataEndMs = Math.min(snapshotMs, nowMs);
+      effectiveStartMs = Math.max(requestedStartMs, dataStartMs);
+      effectiveEndMs = Math.min(requestedEndMs, dataEndMs);
+      noOverlap = effectiveStartMs > effectiveEndMs;
+      missingStart = requestedStartMs < dataStartMs;
+      missingEnd = requestedEndMs > dataEndMs + COVERAGE_GRACE_MS || (noOverlap && snapshotMs < requestedStartMs);
+      clamped = Boolean(requestedOutOfRange || missingStart || missingEnd);
+
+      if (noOverlap) {
+        if (snapshotMs < requestedStartMs) {
+          coverageParts.push(
+            `Bản tin cập nhật lúc ${formatStampFull(snapshotMs)} (ICT), chưa có dữ liệu cho khoảng “${requestedLabel || label}”.`
+          );
+        } else {
+          coverageParts.push(
+            `Bản tin chỉ lưu dữ liệu từ ${formatStampFull(dataStartMs)} đến ${formatStampFull(dataEndMs)} (ICT), không giao với khoảng bạn hỏi.`
+          );
+        }
+      } else {
+        if (requestedOutOfRange) {
+          coverageParts.push(
+            `Bản tin hiện có chỉ bao phủ tối đa 7 ngày gần nhất (không đủ cho yêu cầu “${requestedLabel}”).`
+          );
+        } else if (missingStart) {
+          coverageParts.push(
+            `Dữ liệu hiện có bắt đầu từ ${formatStampFull(dataStartMs)} (ICT), chưa phủ phần đầu của khoảng “${requestedLabel || label}”.`
+          );
+        }
+        if (missingEnd) {
+          coverageParts.push(
+            `Bản tin dừng ở ${formatStampFull(dataEndMs)} (ICT), chưa phủ phần sau đến ${formatStampFull(requestedEndMs)} (ICT).`
+          );
+        }
+      }
+    } else {
+      effectiveStartMs = requestedStartMs;
+      effectiveEndMs = Math.min(requestedEndMs, nowMs);
+      noOverlap = effectiveStartMs > effectiveEndMs;
+      clamped = Boolean(requestedOutOfRange);
+      coverageParts.push(
+        "Không xác định được mốc cập nhật của bản tin; không thể đảm bảo độ phủ dữ liệu cho khoảng thời gian bạn hỏi."
+      );
+      if (requestedOutOfRange) {
+        coverageParts.push(
+          `Lưu ý: bản tin thường chỉ bao phủ tối đa 7 ngày gần nhất (yêu cầu “${requestedLabel}” vượt phạm vi).`
+        );
+      }
+    }
+
+    return {
+      status: "ok",
+      label,
+      requestedLabel: requestedLabel || label,
+      isDefault,
+      matchedPhrase,
+      requestedStartMs,
+      requestedEndMs,
+      effectiveStartMs,
+      effectiveEndMs,
+      nowMs,
+      snapshotMs,
+      snapshotKnown,
+      snapshotLine: formatSnapshotLine(snapshotMs),
+      noOverlap,
+      missingStart,
+      missingEnd,
+      requestedOutOfRange,
+      clamped,
+      coverageNote: coverageParts.join(" "),
+    };
+  }
+
+  const OUT_OF_SCOPE_PHRASES = [
+    // Trading advice / action
+    "co nen mua",
+    "nen mua",
+    "co nen ban",
+    "nen ban",
+    "mua duoc khong",
+    "ban duoc khong",
+    "co nen giu",
+    "nen giu",
+    "giu tiep khong",
+    "co nen chot loi",
+    "nen chot loi",
+    "khi nao chot loi",
+    "co nen cat lo",
+    "nen cat lo",
+    "khi nao cat lo",
+    "khuyen nghi",
+    "nen dau tu",
+    "co nen dau tu",
+    // Price forecast / valuation
+    "du bao gia",
+    "muc tieu gia",
+    "target price",
+    "gia co tang",
+    "se tang",
+    "se giam",
+    "len bao nhieu",
+    "xuong bao nhieu",
+    "dinh gia",
+    // Live price / financial metrics outside bulletin
+    "gia hien tai",
+    "gia bao nhieu",
+    "bao nhieu mot co",
+    "bieu do gia",
+    "lich su gia",
+    "p/e",
+    "pe",
+    "eps",
+    "von hoa bao nhieu",
+    // Legal QA (explicit legal intent; news like "tin hợp đồng" stays valid)
+    "tu van phap ly",
+    "luat su",
+    "dieu luat",
+    "vi pham phap luat",
+    "tranh chap hop dong",
+    "soan hop dong",
+    "phap ly",
+    "luat chung khoan",
+    "hop dong co hieu luc",
+    "hieu luc hop dong",
+    // Off-topic
+    "thoi tiet",
+    "bong da",
+    "nau an",
+    "lich am",
+  ];
+
+  const PRICE_LOOKUP_PATTERNS = [
+    /(?:^|[^\p{L}\p{N}_])gia(?:\s+(?:co\s+phieu|cp|ma|hien\s+tai|dong\s+cua|mo\s+cua))?\s+[\p{L}\p{N}_:.-]+(?:\s+[\p{L}\p{N}_:.-]+){0,5}\s+(?:la\s+)?(?:bao\s+nhieu|may(?:\s+(?:dong|usd|do|tien))?|the\s+nao)(?=$|[^\p{L}\p{N}_])/u,
+    /(?:^|[^\p{L}\p{N}_])(?:cho\s+(?:toi|minh|em)\s+)?(?:xem|hoi|tra|cap\s+nhat|check|biet)\s+gia(?:\s+(?:co\s+phieu|cp|ma))?(?=$|[^\p{L}\p{N}_])/u,
+    /(?:^|[^\p{L}\p{N}_])bao\s+nhieu\s+(?:tien\s+)?(?:mot|1)\s+(?:co(?:\s+phieu)?|cp)(?=$|[^\p{L}\p{N}_])/u,
+  ];
+
+  const PRICE_LOOKUP_PHRASES = [
+    "gia hien tai",
+    "gia bao nhieu",
+    "bao nhieu mot co",
+    "bieu do gia",
+    "lich su gia",
+  ];
+
+  function isPriceLookupQuery(rawQuery) {
+    const folded = foldText(rawQuery);
+    if (!folded) {
+      return false;
+    }
+    if (PRICE_LOOKUP_PHRASES.some((phrase) => hasWordPhrase(folded, phrase))) {
+      return true;
+    }
+    return PRICE_LOOKUP_PATTERNS.some((re) => re.test(folded));
+  }
+
+  function classifyOutOfScope(rawQuery) {
+    const folded = foldText(rawQuery);
+    if (!folded) {
+      return false;
+    }
+    if (isPriceLookupQuery(rawQuery)) {
+      return true;
+    }
+    return OUT_OF_SCOPE_PHRASES.some((phrase) => hasWordPhrase(folded, phrase));
+  }
+
+  const GREETING_PHRASES = [
+    "xin chao",
+    "chao",
+    "chao ban",
+    "hello",
+    "hi",
+    "hey",
+    "cam on",
+    "thanks",
+    "help",
+    "huong dan",
+  ];
+
+  const FILLER_PHRASES = [
+    "cho toi hoi",
+    "cho em hoi",
+    "cho minh hoi",
+    "cho hoi",
+    "co tin tuc gi moi",
+    "co tin gi moi",
+    "co tin gi",
+    "tin tuc moi nhat",
+    "tin moi nhat",
+    "tin tuc",
+    "tin gi",
+    "co tin",
+    "moi nhat",
+    "gan day",
+    "co phieu",
+    "chung khoan",
+    "hop dong",
+    "chot loi",
+    "hoi ve",
+    "tom tat",
+    "cap nhat",
+    "co gi",
+    "khong",
+    "trong",
+    "cua",
+    "moi",
+    "nhe",
+    "vay",
+    "va",
+    "ve",
+    "ma",
+    "co",
+    "la",
+    "gi",
+    "a",
+  ];
+
+  function stripFillerForCandidate(text) {
+    let cleaned = String(text || "")
+      .replace(/[?!.,:;()"'[\]{}]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+    const folded = foldText(cleaned);
+    if (!folded) {
+      return "";
+    }
+    let result = ` ${folded} `;
+    for (const phrase of FILLER_PHRASES) {
+      const re = new RegExp(`(?<![\\p{L}\\p{N}_])${phrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}\\p{N}_])`, "gu");
+      result = result.replace(re, " ");
+    }
+    result = result.replace(/\s+/g, " ").trim();
+    if (!result) {
+      return "";
+    }
+    // Preserve original uppercase ticker look if single token matches
+    const originalTokens = cleaned.split(" ").filter(Boolean);
+    const matchOrig = originalTokens.find((tok) => foldText(tok) === result);
+    return matchOrig || result;
+  }
+
+  function tickerPhrases(ticker) {
+    const entries = [];
+    const seen = new Set();
+    const ambiguousSet = new Set(
+      (Array.isArray(ticker.ambiguous_aliases) ? ticker.ambiguous_aliases : [])
+        .map(foldText)
+        .filter(Boolean)
+    );
+    const push = (value, kind, priority, forceAmbiguous) => {
+      const f = foldText(value);
+      if (!f) {
+        return;
+      }
+      const dedupeKey = `${kind}:${f}`;
+      if (seen.has(dedupeKey)) {
+        return;
+      }
+      seen.add(dedupeKey);
+      const isAmbiguous = Boolean(forceAmbiguous || (kind === "alias" && ambiguousSet.has(f)));
+      entries.push({ phrase: f, kind, priority, ambiguous: isAmbiguous });
+    };
+    push(ticker.key, "key", 3, false);
+    push(ticker.symbol, "symbol", 2, false);
+    push(ticker.name, "alias", 1, false);
+    push(ticker.full_name, "alias", 1, false);
+    if (Array.isArray(ticker.aliases)) {
+      for (const a of ticker.aliases) {
+        push(a, "alias", 1, false);
+      }
+    }
+    if (Array.isArray(ticker.ambiguous_aliases)) {
+      for (const a of ticker.ambiguous_aliases) {
+        push(a, "alias", 1, true);
+      }
+    }
+    return entries;
+  }
+
+  function resolveAssistantTickers(rawQuery, registry, timeWindow) {
+    const safeRegistry = Array.isArray(registry) ? registry : [];
+    let queryText = String(rawQuery || "");
+    let folded = foldText(queryText);
+
+    if (timeWindow && timeWindow.matchedPhrase) {
+      const re = new RegExp(
+        `(?<![\\p{L}\\p{N}_])${timeWindow.matchedPhrase.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}\\p{N}_])`,
+        "gu"
+      );
+      folded = folded.replace(re, " ").replace(/\s+/g, " ").trim();
+      const rawStripped = queryText.replace(/[?!.,:;()"'[\]{}]+/g, " ").replace(/\s+/g, " ").trim();
+      const rawFolded = foldText(rawStripped);
+      if (rawFolded.includes(timeWindow.matchedPhrase)) {
+        queryText = rawStripped;
+      }
+    }
+
+    // Check explicit vn:XYZ / us:XYZ keys first
+    const keyRe = /(?:^|[^\p{L}\p{N}_])((?:vn|us):[a-z0-9]{1,8})(?=$|[^\p{L}\p{N}_])/giu;
+    let keyMatch;
+    const unknownKeys = [];
+    while ((keyMatch = keyRe.exec(folded)) !== null) {
+      const candidateKey = keyMatch[1].toLowerCase();
+      const exists = safeRegistry.some((t) => foldText(t.key) === candidateKey);
+      if (!exists) {
+        unknownKeys.push(candidateKey.toUpperCase().replace(/^(VN|US):/, (_, p) => `${p.toLowerCase()}:`));
+      }
+    }
+
+    // Collect all exact word-boundary phrase spans across registry
+    const spans = [];
+    for (const ticker of safeRegistry) {
+      for (const entry of tickerPhrases(ticker)) {
+        for (const s of findExactPhraseSpans(folded, entry.phrase)) {
+          spans.push({
+            start: s.start,
+            end: s.end,
+            length: s.end - s.start,
+            ticker,
+            kind: entry.kind,
+            priority: entry.priority,
+            text: s.text,
+          });
+        }
+      }
+    }
+
+    // Overlap resolution: longest phrase wins ONLY when overlapping the same span;
+    // identical (start, end) spans keep ALL candidates (e.g. vn:ABC and us:ABC);
+    // non-overlapping spans keep ALL entities (e.g. "NVDA và DCL").
+    spans.sort((a, b) => {
+      if (b.length !== a.length) return b.length - a.length;
+      if (b.priority !== a.priority) return b.priority - a.priority;
+      return a.start - b.start;
+    });
+
+    const kept = [];
+    for (const span of spans) {
+      const sameExactSpan = kept.some((k) => k.start === span.start && k.end === span.end);
+      if (sameExactSpan) {
+        kept.push(span);
+        continue;
+      }
+      const overlaps = kept.some((k) => rangesOverlap(k, span));
+      if (!overlaps) {
+        kept.push(span);
+      }
+    }
+
+    const byKey = new Map();
+    for (const span of kept) {
+      if (!byKey.has(span.ticker.key)) {
+        byKey.set(span.ticker.key, span.ticker);
+      }
+    }
+    const matchedTickers = Array.from(byKey.values());
+
+    if (matchedTickers.length === 1 && unknownKeys.length === 0) {
+      return { status: "matched", ticker: matchedTickers[0] };
+    }
+    if (matchedTickers.length > 1) {
+      return {
+        status: "ambiguous",
+        candidates: matchedTickers,
+        candidateLabel: rawQuery.trim(),
+      };
+    }
+    if (unknownKeys.length > 0) {
+      return { status: "unsupported_ticker", candidate: unknownKeys[0] };
+    }
+
+    const candidate = stripFillerForCandidate(queryText);
+    const strippedFolded = foldText(candidate);
+    if (!candidate || GREETING_PHRASES.includes(strippedFolded) || GREETING_PHRASES.includes(folded)) {
+      return { status: "out_of_scope", reason: "no_entity" };
+    }
+    return { status: "unsupported_ticker", candidate };
+  }
+
+  const AMBIGUOUS_PREFIX_CONTEXT_RE =
+    /(?:^|[^\p{L}\p{N}_])(?:co phieu|ma co phieu|ma chung khoan|ma|cp|cong ty|tap doan|doanh nghiep|hang|co dong|chung khoan|ceo)\s+$/u;
+  const AMBIGUOUS_SUFFIX_CONTEXT_RE =
+    /^\s+(?:inc|corp|corporation|company|group|stock|shares|com)(?=$|[^\p{L}\p{N}_])/u;
+
+  function hasAdjacentCompanyContext(foldedSummary, start, end) {
+    const before = foldedSummary.slice(0, start);
+    const after = foldedSummary.slice(end);
+    return AMBIGUOUS_PREFIX_CONTEXT_RE.test(before) || AMBIGUOUS_SUFFIX_CONTEXT_RE.test(after);
+  }
+
+  function summaryHasClearEvidenceForTicker(item, ticker, _registry) {
+    if (!item || typeof item.summary !== "string") {
+      return false;
+    }
+    const summary = item.summary.trim();
+    if (!summary) {
+      return false;
+    }
+    const foldedSummary = foldText(summary);
+    const phrases = tickerPhrases(ticker);
+    return phrases.some((entry) => {
+      const spans = findExactPhraseSpans(foldedSummary, entry.phrase);
+      if (spans.length === 0) {
+        return false;
+      }
+      if (!entry.ambiguous) {
+        return true;
+      }
+      return spans.some((span) => hasAdjacentCompanyContext(foldedSummary, span.start, span.end));
+    });
+  }
+
+  function selectAssistantArticles(allArticles, ticker, timeWindow, registry) {
+    if (!timeWindow || timeWindow.noOverlap) {
+      return { totalMatched: 0, items: [] };
+    }
+    const list = Array.isArray(allArticles) ? allArticles : [];
+    const seenUrls = new Set();
+    const matched = [];
+
+    for (const item of list) {
+      if (!item || !Array.isArray(item.tickers) || !item.tickers.includes(ticker.key)) {
+        continue;
+      }
+      const safeUrl = sanitizeHttpUrl(item.url);
+      if (!safeUrl || seenUrls.has(safeUrl)) {
+        continue;
+      }
+      const publishedMs = parseValidTimestamp(item.published_at);
+      if (publishedMs === null) {
+        continue;
+      }
+      if (publishedMs > timeWindow.nowMs) {
+        continue;
+      }
+      if (publishedMs < timeWindow.effectiveStartMs || publishedMs > timeWindow.effectiveEndMs) {
+        continue;
+      }
+      seenUrls.add(safeUrl);
+      const showSummary = summaryHasClearEvidenceForTicker(item, ticker, registry);
+      matched.push({
+        title: String(item.title || "").trim() || safeUrl,
+        publisher: String(item.publisher || "").trim() || "Không rõ nguồn",
+        published_at: item.published_at,
+        publishedMs,
+        safeUrl,
+        summary: showSummary ? item.summary.trim() : null,
+        showSummary,
+      });
+    }
+
+    matched.sort((a, b) => b.publishedMs - a.publishedMs);
+    return {
+      totalMatched: matched.length,
+      items: matched.slice(0, MAX_ASSISTANT_ITEMS),
+    };
+  }
+
+  function buildAssistantAnswer(rawQuery, context) {
+    const query = String(rawQuery || "").trim();
+    const registry = context && Array.isArray(context.registry) ? context.registry : [];
+    const allArticles = context && Array.isArray(context.allArticles) ? context.allArticles : [];
+    const snapshotUpdatedAt = context ? context.snapshotUpdatedAt : null;
+    const nowDate = context && context.nowDate !== undefined ? context.nowDate : new Date();
+    const selectedTickerKey = context ? context.selectedTickerKey : null;
+    const forcedTimeWindow = context ? context.forcedTimeWindow : null;
+
+    if (!query && !selectedTickerKey) {
+      return { status: "empty" };
+    }
+
+    const disclaimer =
+      "Thông tin trích trực tiếp từ các bài đã gắn mã trong bản tin hiện có (giờ Việt Nam). Không dự báo giá hay khuyến nghị mua/bán.";
+
+    const timeWindow =
+      forcedTimeWindow && forcedTimeWindow.status === "ok"
+        ? forcedTimeWindow
+        : parseTimeWindow(query, nowDate, snapshotUpdatedAt);
+
+    if (selectedTickerKey) {
+      const picked = registry.find((t) => t.key === selectedTickerKey);
+      if (!picked) {
+        return {
+          status: "unsupported_ticker",
+          title: "Chưa hỗ trợ mã/doanh nghiệp",
+          snapshotLine: timeWindow.snapshotLine,
+          coverageNote: timeWindow.coverageNote || "",
+          message: `“${selectedTickerKey}” chưa có trong danh mục hỗ trợ (10 mã VN trên HOSE và 10 mã Mỹ trên NASDAQ).`,
+          disclaimer,
+        };
+      }
+      return buildTickerAnswer(picked, timeWindow, allArticles, registry, disclaimer);
+    }
+
+    if (classifyOutOfScope(query)) {
+      const isPrice = isPriceLookupQuery(query);
+      return {
+        status: "out_of_scope",
+        title: isPrice ? "Chưa hỗ trợ tra giá cổ phiếu" : "Ngoài phạm vi hỗ trợ",
+        snapshotLine: formatSnapshotLine(parseValidTimestamp(snapshotUpdatedAt)),
+        coverageNote: "",
+        message: isPrice
+          ? "Trợ lý chưa hỗ trợ tra giá cổ phiếu, chỉ tra cứu tin đã gắn mã trong bản tin hiện có (tối đa 7 ngày gần nhất). Thử hỏi: “NVDA có tin gì mới?” hoặc “Dược Cửu Long có tin gì trong 3 ngày qua?”."
+          : "Trợ lý chỉ tra cứu tin đã gắn mã trong danh mục VN/Mỹ (tối đa 7 ngày gần nhất) từ bản tin hiện có. Chưa hỗ trợ dự báo giá, khuyến nghị mua/bán, dữ liệu giá hay Legal QA. Thử hỏi: “NVDA có tin gì mới?” hoặc “Dược Cửu Long có tin gì trong 3 ngày qua?”.",
+        disclaimer,
+      };
+    }
+
+    if (timeWindow.status === "invalid_time") {
+      return {
+        status: "invalid_time",
+        title: "Khoảng thời gian chưa hỗ trợ",
+        snapshotLine: timeWindow.snapshotLine,
+        coverageNote: "",
+        message: timeWindow.message,
+        disclaimer,
+      };
+    }
+
+    const resolved = resolveAssistantTickers(query, registry, timeWindow);
+    if (resolved.status === "out_of_scope") {
+      return {
+        status: "out_of_scope",
+        title: "Hướng dẫn hỏi đáp",
+        snapshotLine: timeWindow.snapshotLine,
+        coverageNote: "",
+        message:
+          "Trợ lý chỉ tra cứu tin đã gắn mã trong danh mục VN/Mỹ (tối đa 7 ngày gần nhất) từ bản tin hiện có. Thử hỏi: “NVDA có tin gì mới?” hoặc “Dược Cửu Long có tin gì trong 3 ngày qua?”.",
+        disclaimer,
+      };
+    }
+
+    if (resolved.status === "unsupported_ticker") {
+      return {
+        status: "unsupported_ticker",
+        title: "Chưa hỗ trợ mã/doanh nghiệp",
+        snapshotLine: timeWindow.snapshotLine,
+        coverageNote: "",
+        message: `“${resolved.candidate}” chưa có trong danh mục hỗ trợ (10 mã VN trên HOSE và 10 mã Mỹ trên NASDAQ).`,
+        disclaimer,
+      };
+    }
+
+    if (resolved.status === "ambiguous") {
+      return {
+        status: "ambiguous",
+        title: `Chọn một mã để xem tin`,
+        meta: `${resolved.candidates.length} lựa chọn`,
+        snapshotLine: timeWindow.snapshotLine,
+        coverageNote: timeWindow.coverageNote || "",
+        message: `Phát hiện nhiều mã khớp hoặc nhiều thực thể trong câu hỏi. Vui lòng chọn đúng mã bên dưới để xem tin (${timeWindow.requestedLabel}):`,
+        candidates: resolved.candidates,
+        timeWindow,
+        disclaimer,
+      };
+    }
+
+    return buildTickerAnswer(resolved.ticker, timeWindow, allArticles, registry, disclaimer);
+  }
+
+  function buildTickerAnswer(ticker, timeWindow, allArticles, registry, disclaimer) {
+    const selected = selectAssistantArticles(allArticles, ticker, timeWindow, registry);
+    const title = `${ticker.symbol} · ${ticker.name} (${ticker.exchange}) — ${timeWindow.label}`;
+
+    if (selected.totalMatched === 0) {
+      return {
+        status: "valid_no_news",
+        title,
+        meta: "0 tin phù hợp",
+        snapshotLine: timeWindow.snapshotLine,
+        coverageNote: timeWindow.coverageNote || "",
+        message: `Chưa có tin gắn mã ${ticker.symbol} (${ticker.exchange}) trong ${timeWindow.label} từ bản tin hiện có.`,
+        ticker,
+        timeWindow,
+        items: [],
+        totalMatched: 0,
+        disclaimer,
+      };
+    }
+
+    const meta =
+      selected.totalMatched > MAX_ASSISTANT_ITEMS
+        ? `Hiển thị ${selected.items.length}/${selected.totalMatched} tin mới nhất`
+        : `${selected.items.length} tin phù hợp`;
+
+    return {
+      status: "answered",
+      title,
+      meta,
+      snapshotLine: timeWindow.snapshotLine,
+      coverageNote: timeWindow.coverageNote || "",
+      ticker,
+      timeWindow,
+      items: selected.items,
+      totalMatched: selected.totalMatched,
+      disclaimer,
+    };
+  }
+
+  const exportedApi = {
+    foldText,
+    parseValidTimestamp,
+    formatStamp,
+    formatStampFull,
+    sanitizeHttpUrl,
+    startOfIctDayMs,
+    parseTimeWindow,
+    classifyOutOfScope,
+    resolveAssistantTickers,
+    summaryHasClearEvidenceForTicker,
+    selectAssistantArticles,
+    buildAssistantAnswer,
+  };
+
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = exportedApi;
+  }
+
+  if (typeof document === "undefined") {
+    return;
+  }
+
+  const form = document.getElementById("ticker-search-form");
+  const input = document.getElementById("ticker-search-input");
+  const clearBtn = document.getElementById("ticker-search-clear");
+  const resultsEl = document.getElementById("search-results");
+  const marketsEl = document.getElementById("bulletin-markets");
+
+  const assistantForm = document.getElementById("assistant-form");
+  const assistantInput = document.getElementById("assistant-input");
+  const assistantClearBtn = document.getElementById("assistant-clear");
+  const assistantOutputEl = document.getElementById("assistant-output");
+
+  if (!form || !input || !clearBtn || !resultsEl || !marketsEl) {
+    return;
+  }
+
+  let registry = [];
+  let allArticles = [];
+  let bulletinUpdatedAt = null;
+  let loadError = null;
+  let dataLoaded = false;
+  let pendingAssistantQuery = null;
 
   function el(tag, className, text) {
     const node = document.createElement(tag);
@@ -82,6 +1038,169 @@
     resultsEl.hidden = false;
     marketsEl.hidden = false;
     clearBtn.hidden = input.value.trim().length === 0;
+  }
+
+  function renderAssistantLoadError() {
+    if (!assistantOutputEl || !assistantClearBtn || !assistantInput) {
+      return;
+    }
+    clearNode(assistantOutputEl);
+    assistantOutputEl.appendChild(
+      el(
+        "p",
+        "search-error",
+        "Không thể tải dữ liệu hỏi đáp (bulletin.json hoặc tickers.json). Bạn vẫn có thể đọc bản tin đầy đủ bên dưới."
+      )
+    );
+    assistantOutputEl.hidden = false;
+    assistantClearBtn.hidden = assistantInput.value.trim().length === 0;
+  }
+
+  function clearAssistantOutput() {
+    if (!assistantOutputEl || !assistantClearBtn || !assistantInput) {
+      return;
+    }
+    clearNode(assistantOutputEl);
+    assistantOutputEl.hidden = true;
+    assistantClearBtn.hidden = assistantInput.value.trim().length === 0;
+  }
+
+  function renderAssistantWaiting() {
+    if (!assistantOutputEl || !assistantClearBtn) {
+      return;
+    }
+    clearNode(assistantOutputEl);
+    assistantOutputEl.appendChild(
+      el(
+        "p",
+        "assistant-message",
+        "Đang tải dữ liệu bản tin... Câu hỏi của bạn sẽ được xử lý ngay khi dữ liệu sẵn sàng."
+      )
+    );
+    assistantOutputEl.hidden = false;
+    assistantClearBtn.hidden = false;
+  }
+
+  function renderAssistantAnswer(answer, originalQuery) {
+    if (!assistantOutputEl || !assistantClearBtn) {
+      return;
+    }
+    if (!answer || answer.status === "empty") {
+      clearAssistantOutput();
+      return;
+    }
+    clearNode(assistantOutputEl);
+    assistantOutputEl.hidden = false;
+    assistantClearBtn.hidden = false;
+
+    const header = el("header", "assistant-header");
+    header.appendChild(el("h2", null, answer.title || "Kết quả tra cứu"));
+    if (answer.meta) {
+      header.appendChild(el("span", "assistant-meta", answer.meta));
+    }
+    assistantOutputEl.appendChild(header);
+
+    if (answer.snapshotLine) {
+      assistantOutputEl.appendChild(el("p", "assistant-snapshot", answer.snapshotLine));
+    }
+    if (answer.coverageNote) {
+      assistantOutputEl.appendChild(el("p", "assistant-note", answer.coverageNote));
+    }
+    if (answer.message) {
+      assistantOutputEl.appendChild(el("p", "assistant-message", answer.message));
+    }
+
+    if (answer.status === "ambiguous" && Array.isArray(answer.candidates)) {
+      const choices = el("ul", "ticker-choices");
+      for (const ticker of answer.candidates) {
+        const li = document.createElement("li");
+        const btn = el("button", "ticker-choice");
+        btn.type = "button";
+        btn.appendChild(el("strong", null, ticker.symbol));
+        btn.appendChild(document.createTextNode(` · ${ticker.name} · ${ticker.exchange}`));
+        btn.addEventListener("click", function () {
+          const followUp = buildAssistantAnswer(originalQuery, {
+            registry,
+            allArticles,
+            snapshotUpdatedAt: bulletinUpdatedAt,
+            nowDate: new Date(),
+            selectedTickerKey: ticker.key,
+            forcedTimeWindow: answer.timeWindow,
+          });
+          renderAssistantAnswer(followUp, originalQuery);
+        });
+        li.appendChild(btn);
+        choices.appendChild(li);
+      }
+      assistantOutputEl.appendChild(choices);
+    }
+
+    if (answer.status === "answered" && Array.isArray(answer.items)) {
+      const list = el("ul", "assistant-list");
+      for (const item of answer.items) {
+        const li = el("li", "assistant-item");
+        li.appendChild(el("p", "assistant-item-title", item.title));
+
+        if (item.showSummary && item.summary) {
+          const summary = el("p", "assistant-item-summary");
+          summary.appendChild(el("strong", null, "Tóm tắt BARTpho"));
+          summary.appendChild(el("span", null, item.summary));
+          li.appendChild(summary);
+        } else {
+          li.appendChild(
+            el("span", "assistant-item-badge", "Chỉ có tiêu đề — chưa có tóm tắt BARTpho phù hợp rõ ràng")
+          );
+        }
+
+        const sourceRow = el("p", "assistant-source-row");
+        sourceRow.appendChild(el("span", "assistant-source-publisher", item.publisher));
+        const time = document.createElement("time");
+        time.setAttribute("datetime", item.published_at);
+        time.textContent = `${formatStampFull(item.published_at)} ICT`;
+        sourceRow.appendChild(time);
+
+        const link = el("a", "assistant-source-link", "Bài gốc ↗");
+        link.href = item.safeUrl;
+        link.rel = "noopener noreferrer";
+        link.target = "_blank";
+        sourceRow.appendChild(link);
+
+        li.appendChild(sourceRow);
+        list.appendChild(li);
+      }
+      assistantOutputEl.appendChild(list);
+    }
+
+    if (answer.disclaimer) {
+      assistantOutputEl.appendChild(el("p", "assistant-disclaimer", answer.disclaimer));
+    }
+  }
+
+  function runAssistant(rawQuery) {
+    const query = String(rawQuery || "").trim();
+    if (!query) {
+      pendingAssistantQuery = null;
+      clearAssistantOutput();
+      return;
+    }
+    if (loadError) {
+      pendingAssistantQuery = null;
+      renderAssistantLoadError();
+      return;
+    }
+    if (!dataLoaded) {
+      pendingAssistantQuery = query;
+      renderAssistantWaiting();
+      return;
+    }
+    pendingAssistantQuery = null;
+    const answer = buildAssistantAnswer(query, {
+      registry,
+      allArticles,
+      snapshotUpdatedAt: bulletinUpdatedAt,
+      nowDate: new Date(),
+    });
+    renderAssistantAnswer(answer, query);
   }
 
   function searchableFields(ticker) {
@@ -270,6 +1389,7 @@
         throw new Error("Invalid data format");
       }
       registry = tickers;
+      bulletinUpdatedAt = typeof bulletin.updated_at === "string" ? bulletin.updated_at : null;
       const vn = Array.isArray(bulletin.articles.vn) ? bulletin.articles.vn : [];
       const us = Array.isArray(bulletin.articles.us) ? bulletin.articles.us : [];
       allArticles = [...vn, ...us];
@@ -277,10 +1397,19 @@
       if (input.value.trim()) {
         runSearch();
       }
+      if (pendingAssistantQuery !== null) {
+        const queued = pendingAssistantQuery;
+        pendingAssistantQuery = null;
+        runAssistant(queued);
+      }
     })
     .catch((err) => {
       loadError = err;
       renderLoadError();
+      if (pendingAssistantQuery !== null) {
+        pendingAssistantQuery = null;
+        renderAssistantLoadError();
+      }
     });
 
   form.addEventListener("submit", function (event) {
@@ -301,4 +1430,24 @@
     restoreBulletin();
     input.focus();
   });
-})();
+
+  if (assistantForm && assistantInput && assistantClearBtn && assistantOutputEl) {
+    assistantForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      runAssistant(assistantInput.value);
+    });
+
+    assistantInput.addEventListener("input", function () {
+      if (!assistantInput.value.trim() && pendingAssistantQuery === null && assistantOutputEl.hidden) {
+        assistantClearBtn.hidden = true;
+      }
+    });
+
+    assistantClearBtn.addEventListener("click", function () {
+      assistantInput.value = "";
+      pendingAssistantQuery = null;
+      clearAssistantOutput();
+      assistantInput.focus();
+    });
+  }
+})(typeof globalThis !== "undefined" ? globalThis : this);
