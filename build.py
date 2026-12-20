@@ -116,7 +116,9 @@ def render_group(name, short, articles):
     for item in articles:
         stamp = datetime.fromisoformat(item["published_at"]).astimezone(LOCAL_TIME)
         summary = (
-            f'\n            <p class="verified-summary">{escape(item["summary"])}</p>' if item.get("summary") else ""
+            '\n            <p class="verified-summary"><strong>Tóm tắt BARTpho</strong>'
+            f'<span>{escape(item["summary"])}</span></p>'
+            if item.get("summary") else ""
         )
         cards.append(f"""
           <li class="story">

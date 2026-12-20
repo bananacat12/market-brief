@@ -45,7 +45,16 @@ h2 { margin: 0; letter-spacing: -.045em; font-size: clamp(1.9rem, 3.8vw, 3rem); 
 .byline span { color: var(--green); font-weight: 700; }
 .story a { display: block; position: relative; padding-right: 1.5rem; text-decoration: none; font-weight: 650; line-height: 1.45; overflow-wrap: anywhere; }
 .story a span { position: absolute; right: 0; top: 0; color: var(--green); }
-.verified-summary { color: var(--secondary); font-size: .88rem; line-height: 1.55; margin: .45rem 1.5rem 0 0; }
+.verified-summary {
+  background: var(--faded);
+  border-inline-start: 3px solid var(--green);
+  color: var(--secondary);
+  font-size: .88rem;
+  line-height: 1.55;
+  margin: .65rem 0 0;
+  padding: .55rem .75rem .65rem;
+}
+.verified-summary strong { display: block; color: var(--green); font-size: .75rem; margin-bottom: .15rem; }
 .footer { border-top: 1px solid var(--rule); display: flex; justify-content: space-between; flex-wrap: wrap; gap: .65rem 2rem; padding-block: 24px 42px; font-size: .84rem; }
 @media (max-width: 650px) {
   .shell { width: calc(100% - 36px); }
