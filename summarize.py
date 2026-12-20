@@ -13,7 +13,6 @@ from zipfile import ZipFile
 
 
 SUMMARY_REVISION = "bartpho-lora-evidence-v2"
-ARTICLE_LIMIT = 3
 MAX_EXCERPT_WORDS = 25
 MAX_SENTENCE_CANDIDATES = 12
 ADAPTER_BUNDLE = Path(__file__).parent / "model" / "bartpho.enc"
@@ -195,7 +194,7 @@ def summarize_articles(markets, previous):
                 article.pop("summary_revision", None)
                 article.pop("summary", None)
                 unprocessed.append(article)
-        pending[market].extend(unprocessed[:ARTICLE_LIMIT * 2])
+        pending[market].extend(unprocessed)
 
     if retained:
         with ThreadPoolExecutor(max_workers=6) as pool:
@@ -216,7 +215,7 @@ def summarize_articles(markets, previous):
         for articles in pending.values():
             available = [(article, paragraphs) for article, paragraphs in
                          zip(articles, pool.map(fetch_article, articles), strict=True) if paragraphs]
-            work.extend(available[:ARTICLE_LIMIT])
+            work.extend(available)
     if not work:
         print("No usable article body this run; publishing headline links.")
         return
