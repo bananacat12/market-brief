@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:24:29+00:00",
+  "updated_at": "2026-12-20T05:29:05+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -8,7 +8,9 @@
         "url": "https://vneconomy.vn/vn-index-du-bao-kiem-dinh-day-1625-diem-trong-tuan-toi.htm",
         "publisher": "VnEconomy",
         "market": "vn",
-        "published_at": "2026-12-20T03:27:13+00:00"
+        "published_at": "2026-12-20T03:27:13+00:00",
+        "summary": "Ở chiều ngược lại, HNX-Index tăng 3,36 điểm, đóng cửa tại 239,75 điểm.",
+        "summary_revision": "bartpho-lora-evidence-v2"
       },
       {
         "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
@@ -22,14 +24,18 @@
         "url": "https://vneconomy.vn/pho-chu-tich-uy-ban-chung-khoan-du-bao-nam-2027-nhieu-thach-thuc-thu-hut-von-ngoai.htm",
         "publisher": "VnEconomy",
         "market": "vn",
-        "published_at": "2026-12-19T01:32:18+00:00"
+        "published_at": "2026-12-19T01:32:18+00:00",
+        "summary": "Các sản phẩm đầu tư ngày càng đa dạng, hệ thống tổ chức và vận hành thị trường từng bước được hoàn thiện.",
+        "summary_revision": "bartpho-lora-evidence-v2"
       },
       {
         "title": "Thuế quan không phải yếu tố chi phối xuất khẩu, FDI và chứng khoán Việt Nam",
         "url": "https://vneconomy.vn/thue-quan-khong-phai-yeu-to-chi-phoi-xuat-khau-fdi-va-chung-khoan-viet-nam.htm",
         "publisher": "VnEconomy",
         "market": "vn",
-        "published_at": "2026-12-19T00:00:00+00:00"
+        "published_at": "2026-12-19T00:00:00+00:00",
+        "summary": "Việt Nam cần làm gì để biến thỏa thuận này thành lợi thế lâu dài trong thu hút FDI?",
+        "summary_revision": "bartpho-lora-evidence-v2"
       },
       {
         "title": "Khối ngoại bất ngờ mua ròng 142 tỷ đồng phiên cuối tuần",
@@ -122,21 +128,27 @@
         "url": "https://vneconomy.vn/ca-chung-khoan-my-va-gia-dau-cung-tang-manh-tuan-nay-1311033.htm",
         "publisher": "VnEconomy",
         "market": "us",
-        "published_at": "2026-12-19T02:08:18+00:00"
+        "published_at": "2026-12-19T02:08:18+00:00",
+        "summary": "Dow Jones tăng 1,2% cả tuần, S&P 500 tăng 3,3% và Nasdaq tăng 5,5%.",
+        "summary_revision": "bartpho-lora-evidence-v2"
       },
       {
         "title": "Các nghị sĩ Quốc hội Mỹ đang nắm bao nhiêu cổ phiếu Nvidia?",
         "url": "https://vneconomy.vn/cac-nghi-si-quoc-hoi-my-dang-nam-bao-nhieu-co-phieu-nvidia.htm",
         "publisher": "VnEconomy",
         "market": "us",
-        "published_at": "2026-12-19T01:32:35+00:00"
+        "published_at": "2026-12-19T01:32:35+00:00",
+        "summary": "Tổng giá trị cổ phiếu Nvidia mà nhóm 9 nghị sĩ này kê khai nằm trong khoảng từ 1,5 triệu đến 7 triệu USD.",
+        "summary_revision": "bartpho-lora-evidence-v2"
       },
       {
         "title": "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
         "url": "https://vneconomy.vn/chung-khoan-my-tang-bung-no-nho-co-phieu-cong-nghe-duoc-mua-manh-gia-dau-tang-4.htm",
         "publisher": "VnEconomy",
         "market": "us",
-        "published_at": "2026-12-18T01:23:43+00:00"
+        "published_at": "2026-12-18T01:23:43+00:00",
+        "summary": "Chỉ số Dow Jones tăng 1.057,37 điểm, tương đương tăng 2,21%, đạt 48.973,79 điểm.",
+        "summary_revision": "bartpho-lora-evidence-v2"
       },
       {
         "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
