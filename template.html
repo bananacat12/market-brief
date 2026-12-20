@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bản tin chứng khoán Việt Nam và Hoa Kỳ, cập nhật tự động từ nguồn tin tiếng Việt.">
+  <meta name="theme-color" content="#f5f2ea">
+  <title>Bản tin thị trường | Việt Nam &amp; Hoa Kỳ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">◢</span> BẢN TIN THỊ TRƯỜNG</a>
+      <nav aria-label="Thị trường"><a href="#viet-nam">Việt Nam</a><a href="#hoa-ky">Hoa Kỳ</a></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="edition">THỊ TRƯỜNG TÀI CHÍNH</p>
+      <h1 id="page-title">Chứng khoán<br><em>Việt Nam &amp; Hoa Kỳ</em></h1>
+      <div class="summary">
+        <p>Tin thị trường và doanh nghiệp trong bảy ngày gần nhất, kèm liên kết tới bài gốc.</p>
+        <p class="update"><span aria-hidden="true"></span>Cập nhật <time datetime="{{UPDATED_ISO}}">{{UPDATED}}</time> (ICT)</p>
+      </div>
+    </section>
+{{STATUS}}
+    <div class="markets">{{MARKETS}}</div>
+  </main>
+  <footer class="shell footer">
+    <p>Nguồn tin <a href="https://vneconomy.vn/rss.html">VnEconomy</a> · <a href="https://vnexpress.net/rss/kinh-doanh.rss">VnExpress</a></p>
+    <p>Giờ cập nhật dự kiến 07:21 và 18:21 (ICT)</p>
+  </footer>
+</body>
+</html>
