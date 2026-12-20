@@ -103,6 +103,9 @@
     "market": "vn",
     "published_at": "2026-12-20T07:10:38+00:00",
     "publisher": "VnEconomy",
+    "summary": null,
+    "summary_checked_at": "2026-12-20T07:33:05+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam",
     "url": "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm"
   },
@@ -200,6 +203,7 @@
     "market": "vn",
     "published_at": "2026-12-19T17:13:43+00:00",
     "publisher": "VnExpress",
+    "summary_retry_at": "2026-12-20T13:33:05+00:00",
     "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
     "url": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html"
   },

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:32:31+00:00",
+  "updated_at": "2026-12-20T07:33:05+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -8,7 +8,8 @@
         "url": "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm",
         "publisher": "VnEconomy",
         "market": "vn",
-        "published_at": "2026-12-20T07:10:38+00:00"
+        "published_at": "2026-12-20T07:10:38+00:00",
+        "summary": null
       },
       {
         "title": "VN-Index dự báo kiểm định đáy 1625 điểm trong tuần tới",
