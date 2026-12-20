@@ -12,9 +12,10 @@ from urllib.parse import urlsplit
 from zipfile import ZipFile
 
 
-SUMMARY_REVISION = "bartpho-lora-evidence-v1"
+SUMMARY_REVISION = "bartpho-lora-evidence-v2"
 ARTICLE_LIMIT = 3
 MAX_EXCERPT_WORDS = 25
+MAX_SENTENCE_CANDIDATES = 12
 ADAPTER_BUNDLE = Path(__file__).parent / "model" / "bartpho.enc"
 ADAPTER_CONTEXT = b"market-brief adapter v1"
 DATA_SELECTORS = {
@@ -138,25 +139,41 @@ def unpack_adapter(root, key):
 
 
 def generate(torch, tokenizer, model, paragraphs, title):
+    from transformers.modeling_outputs import BaseModelOutput
+
     evidence = []
     for sentence in sentences(paragraphs):
         proposed = " ".join([*evidence, sentence])
         if len(tokenizer.encode(proposed, verbose=False)) > 1024:
             break
         evidence.append(sentence)
-    if not evidence:
+    candidates = list(dict.fromkeys(
+        sentence for sentence in evidence if source_match(title, sentence, evidence)
+    ))[:MAX_SENTENCE_CANDIDATES]
+    if not candidates:
         return None
     inputs = tokenizer(" ".join(evidence), return_tensors="pt", return_token_type_ids=False)
+    targets = tokenizer(text_target=candidates, padding=True, return_tensors="pt", return_token_type_ids=False)
+    labels = targets["input_ids"].masked_fill(targets["attention_mask"] == 0, -100)
+    batch_size = len(candidates)
+
+    # Score source sentences with the fine-tuned decoder. This constrains the
+    # output space to complete sentences with verifiable source context.
     with torch.inference_mode():
-        generated = model.generate(
-            **inputs, num_beams=4, num_return_sequences=2, min_new_tokens=25,
-            max_new_tokens=128, do_sample=False, no_repeat_ngram_size=3,
-        )
-    for candidate in tokenizer.batch_decode(generated, skip_special_tokens=True):
-        selected = source_match(title, candidate, evidence)
-        if selected:
-            return selected
-    return None
+        encoded = model.get_encoder()(**inputs, return_dict=True)
+        encoder_outputs = BaseModelOutput(last_hidden_state=encoded.last_hidden_state.expand(batch_size, -1, -1))
+        logits = model(
+            encoder_outputs=encoder_outputs,
+            attention_mask=inputs["attention_mask"].expand(batch_size, -1),
+            labels=labels, use_cache=False,
+        ).logits
+        log_probs = logits.log_softmax(dim=-1).gather(-1, targets["input_ids"].unsqueeze(-1)).squeeze(-1)
+        mask = targets["attention_mask"].bool()
+        scores = log_probs.masked_fill(~mask, 0).sum(dim=-1) / mask.sum(dim=-1)
+        valid_scores = torch.where(torch.isfinite(scores), scores, float("-inf"))
+        if not torch.isfinite(valid_scores).any():
+            return None
+        return candidates[valid_scores.argmax().item()]
 
 
 def summarize_articles(markets, previous):

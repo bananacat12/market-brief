@@ -31,11 +31,11 @@ jobs:
         continue-on-error: true
         timeout-minutes: 6
         env:
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HAS_HF_TOKEN: ${{ secrets.HF_TOKEN != '' }}
           PIP_DEFAULT_TIMEOUT: "25"
           PIP_RETRIES: "2"
         run: |
-          if [ -z "$HF_TOKEN" ]; then
+          if [ "$HAS_HF_TOKEN" != "true" ]; then
             echo 'Hugging Face secret not configured; skipping model installation.'
             exit 0
           fi
