@@ -170,6 +170,77 @@ h2 { margin: 0; letter-spacing: -.045em; font-size: clamp(1.9rem, 3.8vw, 3rem); 
   padding: .55rem .75rem .65rem;
 }
 .verified-summary strong { display: block; color: var(--green); font-size: .75rem; margin-bottom: .15rem; }
+.legal-panel {
+  padding-top: 22px;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 22px;
+  scroll-margin-top: 1rem;
+}
+.legal-panel-title { font-size: clamp(1.35rem, 2.8vw, 1.9rem); letter-spacing: -.03em; margin: 0; }
+.legal-panel-subtitle { margin: .45rem 0 1rem; color: var(--secondary); font-size: .86rem; line-height: 1.5; }
+.legal-form { padding-bottom: 6px; }
+.legal-controls { display: flex; flex-wrap: wrap; gap: .75rem 1.2rem; margin-top: .65rem; }
+.legal-control { display: flex; flex-direction: column; gap: .25rem; font-size: .78rem; color: var(--secondary); font-weight: 650; }
+.legal-select, .legal-date-input {
+  padding: .45rem .65rem;
+  border: 1px solid var(--rule);
+  background: white;
+  color: var(--ink);
+  font: inherit;
+  font-size: .86rem;
+}
+.legal-select:focus-visible, .legal-date-input:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.legal-output {
+  margin-top: 14px;
+  padding: 16px 18px;
+  background: white;
+  border: 1px solid var(--rule);
+  border-inline-start: 3px solid var(--green);
+}
+.legal-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+  padding-bottom: .65rem;
+  border-bottom: 1px solid var(--rule);
+}
+.legal-header h3 { font-family: "Segoe UI", Arial, sans-serif; font-size: 1.15rem; margin: 0; }
+.legal-meta { color: var(--secondary); font-size: .8rem; }
+.legal-note { margin: .65rem 0 0; padding: .55rem .75rem; background: var(--faded); color: var(--ink); font-size: .86rem; line-height: 1.5; }
+.legal-note-warn { border-inline-start: 3px solid #8a4b08; background: #fbf4e8; }
+.legal-list { list-style: none; margin: .85rem 0 0; padding: 0; }
+.legal-card { padding-block: .85rem; border-bottom: 1px solid var(--rule); }
+.legal-card:last-child { border-bottom: 0; padding-bottom: .2rem; }
+.legal-card-top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .35rem .75rem; }
+.legal-law-no { color: var(--ink); font-size: .92rem; }
+.legal-badge { display: inline-block; padding: .15rem .5rem; font-size: .74rem; font-weight: 700; border: 1px solid var(--rule); }
+.legal-badge-ok { background: var(--faded); color: var(--green); border-color: var(--green); }
+.legal-badge-warn { background: #fbf4e8; color: #7a4105; border-color: #c59656; }
+.legal-heading { margin: .4rem 0 0; font-weight: 650; font-size: .9rem; color: var(--secondary); }
+.legal-verbatim {
+  margin: .5rem 0 0;
+  padding: .65rem .8rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: .9rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.legal-card-meta { margin: .45rem 0 0; color: var(--secondary); font-size: .78rem; }
+.legal-sources { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; margin-top: .45rem; }
+.legal-source-link { color: var(--green); font-size: .8rem; font-weight: 650; text-decoration: none; }
+.legal-source-link:hover { text-decoration: underline; }
+.legal-transition, .legal-verification-note { margin: .35rem 0 0; font-size: .79rem; line-height: 1.45; color: var(--secondary); }
+.legal-disclaimer { margin: .8rem 0 0; padding-top: .6rem; border-top: 1px solid var(--rule); color: var(--secondary); font-size: .76rem; line-height: 1.45; }
+.legal-references { margin-top: 14px; padding-top: 10px; border-top: 1px dashed var(--rule); }
+.legal-refs-title { margin: 0 0 .45rem; font-size: .84rem; color: var(--secondary); font-weight: 700; }
+.legal-refs-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.legal-ref-meta { margin: .15rem 0 0; font-size: .78rem; color: var(--secondary); line-height: 1.4; }
 .footer { border-top: 1px solid var(--rule); display: flex; justify-content: space-between; flex-wrap: wrap; gap: .65rem 2rem; padding-block: 24px 42px; font-size: .84rem; }
 @media (max-width: 650px) {
   .shell { width: calc(100% - 36px); }

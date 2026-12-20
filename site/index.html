@@ -12,7 +12,7 @@
   <header class="masthead">
     <div class="shell masthead-inner">
       <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">◢</span> BẢN TIN THỊ TRƯỜNG</a>
-      <nav aria-label="Thị trường"><a href="#viet-nam">Việt Nam</a><a href="#hoa-ky">Hoa Kỳ</a></nav>
+      <nav aria-label="Thị trường"><a href="#viet-nam">Việt Nam</a><a href="#hoa-ky">Hoa Kỳ</a><a href="#legal-search-panel">Luật CK</a></nav>
     </div>
   </header>
   <main class="shell">
@@ -48,7 +48,36 @@
         <p id="search-hint" class="search-hint">Hỗ trợ mã và tên có dấu hoặc không dấu cho nhóm 10 mã VN (HOSE) và 10 mã Mỹ (NASDAQ).</p>
       </form>
       <div id="search-results" class="search-results" aria-live="polite" hidden></div>
-      <noscript><p class="notice">JavaScript đang tắt. Bạn vẫn đọc được toàn bộ bản tin bên dưới; bật JavaScript để hỏi đáp và lọc tin theo mã.</p></noscript>
+      <noscript><p class="notice">JavaScript đang tắt. Bạn vẫn đọc được toàn bộ bản tin bên dưới; bật JavaScript để hỏi đáp, lọc tin theo mã và tra cứu luật chứng khoán.</p></noscript>
+    </section>
+    <section id="legal-search-panel" class="legal-panel" aria-labelledby="legal-search-title">
+      <div class="legal-panel-intro">
+        <h2 id="legal-search-title" class="legal-panel-title">Tra cứu luật chứng khoán</h2>
+        <p class="legal-panel-subtitle">Bản thử nghiệm local với nhóm nhỏ Điều/Khoản đã rà soát từ Luật 54/2019/QH14 và Điều 10–11 Luật 56/2024/QH15 (phạm vi ngày kiểm chứng: 01/01/2021 – 20/12/2026).</p>
+      </div>
+      <form id="legal-search-form" class="legal-form" role="search" autocomplete="off">
+        <label class="search-label" for="legal-search-input">Tìm theo từ khóa (có dấu/không dấu) hoặc số Điều/Khoản</label>
+        <div class="search-row">
+          <input id="legal-search-input" class="search-input" type="search" placeholder="Ví dụ: Điều 10 khoản 2, dieu 11, vốn chủ sở hữu, phạm vi điều chỉnh" aria-describedby="legal-search-hint">
+          <button type="submit" class="search-button">Tra cứu</button>
+          <button type="button" id="legal-search-clear" class="search-clear" hidden>Xóa</button>
+        </div>
+        <div class="legal-controls">
+          <label class="legal-control">
+            <span>Văn bản</span>
+            <select id="legal-doc-select" class="legal-select">
+              <option value="all">Tất cả văn bản trong chỉ mục</option>
+            </select>
+          </label>
+          <label class="legal-control">
+            <span>Mốc ngày (tùy chọn)</span>
+            <input id="legal-date-input" class="legal-date-input" type="date" min="2020-01-01" max="2027-12-31">
+          </label>
+        </div>
+        <p id="legal-search-hint" class="search-hint">Chỉ tra cứu nguyên văn tài liệu đã đối chiếu và dẫn link chính thức. Không kết luận pháp lý cá nhân hóa.</p>
+      </form>
+      <div id="legal-search-output" class="legal-output" aria-live="polite" hidden></div>
+      <div id="legal-references" class="legal-references" hidden></div>
     </section>
     <div class="markets" id="bulletin-markets">
       <section class="market" id="viet-nam" aria-labelledby="viet-nam-title">
@@ -180,5 +209,6 @@
     <p>Quét tin mỗi 10 phút</p>
   </footer>
   <script src="app.js" defer></script>
+  <script src="legal-search.js" defer></script>
 </body>
 </html>
