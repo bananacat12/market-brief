@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-21T09:00:50+00:00",
+  "updated_at": "2026-12-21T09:30:40+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Blog chứng khoán: Nguy cơ phá đáy",
+        "url": "https://vneconomy.vn/blog-chung-khoan-nguy-co-pha-day.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-21T09:25:44+00:00",
+        "summary": "Ngay cả khi VIC được kéo lên phút chót cũng không thể xoay chuyển cục diện.",
+        "tickers": []
+      },
       {
         "title": "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm",
         "url": "https://vneconomy.vn/ap-luc-ban-thao-tang-vot-vn-index-tim-ve-day-1600-diem.htm",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-17T23:00:00+00:00",
         "summary": null,
-        "tickers": []
-      },
-      {
-        "title": "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
-        "url": "https://vneconomy.vn/khoi-ngoai-tiep-tuc-xa-hang-ban-rong-744-ty.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-17T14:55:09+00:00",
-        "summary": "Thị trường chứng khoán tiếp tục chịu áp lực trong phiên 17/12 khi VN-Index giảm 8,97 điểm, tương đương 0,54%, xuống dưới tham chiếu.",
         "tickers": []
       }
     ],
