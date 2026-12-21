@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:00:43+00:00",
+  "updated_at": "2026-12-21T14:30:54+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -142,7 +142,7 @@
         "publisher": "VnExpress",
         "market": "vn",
         "published_at": "2026-12-18T08:34:43+00:00",
-        "summary": null,
+        "summary": "Thực hiện xong các lệnh giao dịch giá mở cửa, mã DCL lập tức tăng 6,9% lên mức cao nhất phiên 10.500 đồng.",
         "tickers": [
           "vn:DCL"
         ]
@@ -184,7 +184,7 @@
         "publisher": "VnExpress",
         "market": "us",
         "published_at": "2026-12-18T01:01:14+00:00",
-        "summary": null,
+        "summary": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
         "tickers": []
       },
       {
