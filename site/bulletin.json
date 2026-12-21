@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-21T04:00:35+00:00",
+  "updated_at": "2026-12-21T04:35:59+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?",
+        "url": "https://vneconomy.vn/vn-index-truoc-nguy-co-lap-ky-luc-buon-lieu-co-4-thang-giam-lien-tiep-lan-dau-sau-20-nam.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-21T04:01:15+00:00",
+        "summary": "Tính từ cuối tháng 8, VN-Index đã mất gần 190 điểm, tương đương hơn 10%.",
+        "tickers": []
+      },
       {
         "title": "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam",
         "url": "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm",
@@ -137,15 +146,6 @@
         "market": "vn",
         "published_at": "2026-12-17T07:35:09+00:00",
         "summary": "Thứ nhất, trong ngắn hạn, nhu cầu tiêu thụ điện vẫn tăng cao, trong khi năng lực cung ứng từ thủy điện suy giảm.",
-        "tickers": []
-      },
-      {
-        "title": "Dòng tiền tiếp tục “né” cổ phiếu blue-chips",
-        "url": "https://vneconomy.vn/dong-tien-tiep-tuc-ne-co-phieu-blue-chips.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-17T05:02:37+00:00",
-        "summary": "Các cổ phiếu này lấy đi xấp xỉ 6 điểm của VN-Index, phần lớn trong tổng giảm 7,5 điểm (-0,45%) của chỉ số này.",
         "tickers": []
       }
     ],
