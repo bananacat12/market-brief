@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:30:40+00:00",
+  "updated_at": "2026-12-21T10:00:42+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -10,6 +10,14 @@
         "market": "vn",
         "published_at": "2026-12-21T09:25:44+00:00",
         "summary": "Ngay cả khi VIC được kéo lên phút chót cũng không thể xoay chuyển cục diện.",
+        "tickers": []
+      },
+      {
+        "title": "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+        "url": "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-21T09:06:16+00:00",
         "tickers": []
       },
       {
@@ -136,15 +144,6 @@
         "market": "vn",
         "published_at": "2026-12-18T00:31:15+00:00",
         "summary": "Kết phiên ngày 17/12, VN-Index giảm 8,97 điểm, đóng cửa tại 1648,63 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Mắc kẹt vì trung bình giá cổ phiếu",
-        "url": "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-17T23:00:00+00:00",
-        "summary": null,
         "tickers": []
       }
     ],
