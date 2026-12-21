@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hồ sơ mã cổ phiếu Việt Nam và Hoa Kỳ từ bản tin thị trường tĩnh, kèm link bài gốc và trợ lý hỏi đáp.">
+  <meta name="theme-color" content="#f5f2ea">
+  <title>Hồ sơ mã cổ phiếu | Bản tin thị trường</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">◢</span> BẢN TIN THỊ TRƯỜNG</a>
+      <nav aria-label="Thị trường">
+        <a href="./">Bản tin</a>
+        <a href="./#viet-nam">Việt Nam</a>
+        <a href="./#hoa-ky">Hoa Kỳ</a>
+        <a href="./#legal-search-panel">Luật CK</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell profile-main">
+    <p class="profile-breadcrumb"><a class="back-link" href="./">← Quay lại bản tin</a></p>
+    <section id="ticker-profile" class="profile-panel" aria-live="polite">
+      <p class="notice">Đang tải hồ sơ mã cổ phiếu...</p>
+    </section>
+    <noscript>
+      <p class="notice">Trang hồ sơ mã cổ phiếu cần JavaScript để đọc dữ liệu bản tin tĩnh. <a href="./">Quay lại bản tin đầy đủ</a>.</p>
+    </noscript>
+    <section id="assistant-panel" class="assistant-panel profile-assistant-panel" aria-label="Hỏi đáp nhanh theo mã cổ phiếu">
+      <form id="assistant-form" class="assistant-form" autocomplete="off">
+        <label class="search-label" for="assistant-input">Hỏi nhanh về mã cổ phiếu</label>
+        <div id="assistant-context" class="assistant-context" hidden></div>
+        <div class="search-row">
+          <input id="assistant-input" class="search-input" type="text" placeholder="Ví dụ: Có tin gì mới? hoặc 3 ngày qua có tin gì?" aria-describedby="assistant-hint">
+          <button type="submit" class="search-button">Hỏi</button>
+          <button type="button" id="assistant-clear" class="search-clear" hidden>Xóa câu trả lời</button>
+        </div>
+        <p id="assistant-hint" class="search-hint">Tra cứu tối đa 3 tin mới nhất đã gắn mã trong bản tin hiện có (tối đa 7 ngày). Không tra giá, dự báo giá hay khuyến nghị mua/bán.</p>
+      </form>
+      <div id="assistant-output" class="assistant-output" aria-live="polite" hidden></div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <p>Nguồn tin <a href="https://vneconomy.vn/rss.html">VnEconomy</a> · <a href="https://vnexpress.net/rss/kinh-doanh.rss">VnExpress</a></p>
+    <p><a href="./">← Về trang bản tin chính</a></p>
+  </footer>
+  <script src="./app.js" defer></script>
+</body>
+</html>

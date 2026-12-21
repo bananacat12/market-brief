@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import escape, unescape
 from pathlib import Path
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import quote, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 import json
@@ -114,7 +114,32 @@ def select_articles(articles, now):
     return active
 
 
-def render_group(name, short, articles):
+def render_ticker_chips(item, registry_by_key):
+    keys = item.get("tickers")
+    if not isinstance(keys, list) or not keys:
+        return ""
+    chips = []
+    seen = set()
+    for key in keys:
+        if not isinstance(key, str) or key in seen:
+            continue
+        seen.add(key)
+        entry = registry_by_key.get(key)
+        if not entry:
+            continue
+        market = quote(str(entry["market"]), safe="")
+        symbol = quote(str(entry["symbol"]), safe="")
+        label = f'{entry["symbol"]} · {entry["exchange"]}'
+        chips.append(
+            f'<a class="ticker-chip" href="ticker.html?market={market}&amp;symbol={symbol}">{escape(label)}</a>'
+        )
+    if not chips:
+        return ""
+    return '\n            <div class="story-tickers" aria-label="Mã cổ phiếu liên quan">' + "".join(chips) + "</div>"
+
+
+def render_group(name, short, articles, registry_by_key=None):
+    registry_by_key = registry_by_key or {}
     cards = []
     for item in articles:
         stamp = datetime.fromisoformat(item["published_at"]).astimezone(LOCAL_TIME)
@@ -123,10 +148,11 @@ def render_group(name, short, articles):
             f'<span>{escape(item["summary"])}</span></p>'
             if item.get("summary") else ""
         )
+        chips = render_ticker_chips(item, registry_by_key)
         cards.append(f"""
           <li class="story">
             <p class="byline"><span>{escape(item["publisher"])}</span><time datetime="{stamp.isoformat()}">{stamp:%d/%m · %H:%M}</time></p>
-            <a href="{escape(item["url"], quote=True)}" rel="noopener noreferrer" target="_blank">{escape(item["title"])}<span aria-hidden="true">↗</span></a>{summary}
+            <a href="{escape(item["url"], quote=True)}" rel="noopener noreferrer" target="_blank">{escape(item["title"])}<span aria-hidden="true">↗</span></a>{chips}{summary}
           </li>""")
     body = (
         '<ul class="stories">' + "".join(cards) + '</ul>'
@@ -139,10 +165,14 @@ def render_group(name, short, articles):
       </section>"""
 
 
-def render(state):
+def render(state, registry=None):
     stamp = datetime.fromisoformat(state["updated_at"]).astimezone(LOCAL_TIME)
     status = "Một số nguồn đang gián đoạn. Trang giữ các tin còn trong thời hạn hiển thị." if state["unavailable"] else ""
-    markets = render_group("Việt Nam", "viet-nam", state["articles"]["vn"]) + render_group("Hoa Kỳ", "hoa-ky", state["articles"]["us"])
+    registry_by_key = {entry["key"]: entry for entry in registry} if registry else {}
+    markets = (
+        render_group("Việt Nam", "viet-nam", state["articles"]["vn"], registry_by_key)
+        + render_group("Hoa Kỳ", "hoa-ky", state["articles"]["us"], registry_by_key)
+    )
     note = f'<p class="notice">{status}</p>' if status else ""
     template = (SITE.parent / "template.html").read_text(encoding="utf-8")
     for key, value in {
@@ -187,7 +217,7 @@ def main():
     }
     articles = tag_articles(public_articles, registry)
     state = {"updated_at": now.isoformat(), "unavailable": unavailable, "articles": articles}
-    render(state)
+    render(state, registry)
     STATE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     TICKERS_STATE.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Built bulletin:", " ".join(f"{key}={len(items)}" for key, items in selected.items()))

@@ -838,21 +838,6 @@
         ? forcedTimeWindow
         : parseTimeWindow(query, nowDate, snapshotUpdatedAt);
 
-    if (selectedTickerKey) {
-      const picked = registry.find((t) => t.key === selectedTickerKey);
-      if (!picked) {
-        return {
-          status: "unsupported_ticker",
-          title: "Chưa hỗ trợ mã/doanh nghiệp",
-          snapshotLine: timeWindow.snapshotLine,
-          coverageNote: timeWindow.coverageNote || "",
-          message: `“${selectedTickerKey}” chưa có trong danh mục hỗ trợ (10 mã VN trên HOSE và 10 mã Mỹ trên NASDAQ).`,
-          disclaimer,
-        };
-      }
-      return buildTickerAnswer(picked, timeWindow, allArticles, registry, disclaimer);
-    }
-
     if (classifyOutOfScope(query)) {
       const isPrice = isPriceLookupQuery(query);
       return {
@@ -876,6 +861,37 @@
         message: timeWindow.message,
         disclaimer,
       };
+    }
+
+    if (selectedTickerKey) {
+      const picked = registry.find((t) => t.key === selectedTickerKey);
+      if (!picked) {
+        return {
+          status: "unsupported_ticker",
+          title: "Chưa hỗ trợ mã/doanh nghiệp",
+          snapshotLine: timeWindow.snapshotLine,
+          coverageNote: timeWindow.coverageNote || "",
+          message: `“${selectedTickerKey}” chưa có trong danh mục hỗ trợ (10 mã VN trên HOSE và 10 mã Mỹ trên NASDAQ).`,
+          disclaimer,
+        };
+      }
+      if (query && !forcedTimeWindow) {
+        const conflict = detectSelectedTickerConflict(query, picked, registry, timeWindow);
+        if (conflict) {
+          return {
+            status: "selected_ticker_conflict",
+            title: `Đang chọn sẵn ${picked.symbol} (${picked.exchange})`,
+            snapshotLine: timeWindow.snapshotLine,
+            coverageNote: "",
+            selectedTicker: picked,
+            mentionedTickers: conflict.mentionedTickers,
+            mentionedLabels: conflict.mentionedLabels,
+            message: `Trợ lý đang chọn sẵn mã ${picked.symbol} · ${picked.name} (${picked.exchange} — ${marketLabelFor(picked.market)}), nhưng câu hỏi của bạn có nhắc tới ${conflict.summary}. Bấm “Bỏ chọn mã” để hỏi về mã khác, hoặc hỏi lại riêng cho ${picked.symbol}.`,
+            disclaimer,
+          };
+        }
+      }
+      return buildTickerAnswer(picked, timeWindow, allArticles, registry, disclaimer);
     }
 
     const resolved = resolveAssistantTickers(query, registry, timeWindow);
@@ -958,6 +974,279 @@
     };
   }
 
+  const SYMBOL_RE = /^[A-Z0-9]{1,6}$/;
+  const VALID_MARKETS = new Set(["vn", "us"]);
+
+  function marketLabelFor(market) {
+    return market === "us" ? "Hoa Kỳ" : market === "vn" ? "Việt Nam" : String(market || "");
+  }
+
+  function detectSelectedTickerConflict(query, picked, registry, timeWindow) {
+    const resolved = resolveAssistantTickers(query, registry, timeWindow);
+    const mentionedTickers = [];
+    const mentionedLabels = [];
+
+    if (resolved.status === "matched" && resolved.ticker.key !== picked.key) {
+      mentionedTickers.push(resolved.ticker);
+      mentionedLabels.push(`${resolved.ticker.symbol} (${resolved.ticker.exchange})`);
+    } else if (resolved.status === "ambiguous") {
+      const others = resolved.candidates.filter((c) => c.key !== picked.key);
+      if (others.length > 0) {
+        for (const c of others) {
+          mentionedTickers.push(c);
+          mentionedLabels.push(`${c.symbol} (${c.exchange})`);
+        }
+      }
+    }
+
+    if (mentionedLabels.length === 0) {
+      const folded = foldText(query);
+      const keyRe = /(?:^|[^\p{L}\p{N}_])((?:vn|us):[a-z0-9]{1,8})(?=$|[^\p{L}\p{N}_])/giu;
+      let match;
+      while ((match = keyRe.exec(folded)) !== null) {
+        const candidate = match[1].toLowerCase();
+        if (candidate !== foldText(picked.key)) {
+          const [m, s] = candidate.split(":");
+          const label = `${m}:${s.toUpperCase()}`;
+          if (!mentionedLabels.includes(label)) {
+            mentionedLabels.push(label);
+          }
+        }
+      }
+    }
+
+    if (mentionedLabels.length === 0) {
+      return null;
+    }
+    return {
+      mentionedTickers,
+      mentionedLabels,
+      summary: mentionedLabels.join(", "),
+    };
+  }
+
+  function buildProfileUrl(marketOrTicker, symbol) {
+    let market = marketOrTicker;
+    let sym = symbol;
+    if (marketOrTicker && typeof marketOrTicker === "object") {
+      market = marketOrTicker.market;
+      sym = marketOrTicker.symbol;
+    }
+    const cleanMarket = String(market || "").trim().toLowerCase();
+    const cleanSymbol = String(sym || "").trim().toUpperCase();
+    return `./ticker.html?market=${encodeURIComponent(cleanMarket)}&symbol=${encodeURIComponent(cleanSymbol)}`;
+  }
+
+  function parseProfileParams(searchString) {
+    const rawSearch = String(searchString || "");
+    const params = new URLSearchParams(rawSearch.startsWith("?") ? rawSearch.slice(1) : rawSearch);
+    const rawMarket = params.get("market");
+    const rawSymbol = params.get("symbol");
+    const rawKey = params.get("key");
+
+    const hasMarket = rawMarket !== null && rawMarket.trim() !== "";
+    const hasSymbol = rawSymbol !== null && rawSymbol.trim() !== "";
+
+    if (!hasMarket && !hasSymbol && rawKey !== null && rawKey.trim() !== "") {
+      const keyMatch = /^([a-zA-Z]{2}):([a-zA-Z0-9]{1,6})$/.exec(rawKey.trim());
+      if (keyMatch) {
+        const market = keyMatch[1].toLowerCase();
+        const symbol = keyMatch[2].toUpperCase();
+        if (VALID_MARKETS.has(market) && SYMBOL_RE.test(symbol)) {
+          return {
+            valid: true,
+            market,
+            symbol,
+            key: `${market}:${symbol}`,
+            normalizedFromKey: true,
+            canonicalUrl: buildProfileUrl(market, symbol),
+          };
+        }
+      }
+      return {
+        valid: false,
+        reason: "invalid_params",
+        rawKey: rawKey.trim(),
+        message: `Tham số mã “${rawKey.trim()}” không hợp lệ. Vui lòng dùng định dạng ?market=vn&symbol=FPT hoặc ?market=us&symbol=NVDA.`,
+      };
+    }
+
+    const market = hasMarket ? rawMarket.trim().toLowerCase() : "";
+    const symbol = hasSymbol ? rawSymbol.trim().toUpperCase() : "";
+
+    if (!hasMarket && hasSymbol && SYMBOL_RE.test(symbol)) {
+      return {
+        valid: false,
+        reason: "missing_market",
+        symbol,
+        message: `Thiếu tham số thị trường (market=vn hoặc market=us) cho mã “${symbol}”.`,
+      };
+    }
+
+    if (!VALID_MARKETS.has(market) || !SYMBOL_RE.test(symbol)) {
+      return {
+        valid: false,
+        reason: "invalid_params",
+        market,
+        symbol,
+        message:
+          "Đường dẫn hồ sơ thiếu hoặc sai tham số market/symbol. Vui lòng chọn một mã từ bản tin hoặc dùng dạng ?market=vn&symbol=FPT.",
+      };
+    }
+
+    return {
+      valid: true,
+      market,
+      symbol,
+      key: `${market}:${symbol}`,
+      normalizedFromKey: false,
+      canonicalUrl: buildProfileUrl(market, symbol),
+    };
+  }
+
+  function resolveProfileTicker(parsedParams, registry) {
+    const safeRegistry = Array.isArray(registry) ? registry : [];
+    if (!parsedParams || !parsedParams.valid) {
+      if (parsedParams && parsedParams.reason === "missing_market" && parsedParams.symbol) {
+        const suggestions = safeRegistry.filter(
+          (t) => t && String(t.symbol || "").toUpperCase() === parsedParams.symbol
+        );
+        return {
+          status: "invalid_params",
+          reason: "missing_market",
+          suggestions,
+          message:
+            suggestions.length > 0
+              ? `Thiếu thị trường cho mã “${parsedParams.symbol}”. Vui lòng chọn đúng mã kèm thị trường bên dưới:`
+              : `Thiếu thị trường (vn hoặc us) và mã “${parsedParams.symbol}” cũng chưa có trong danh mục hỗ trợ.`,
+        };
+      }
+      return {
+        status: "invalid_params",
+        reason: (parsedParams && parsedParams.reason) || "invalid_params",
+        suggestions: [],
+        message:
+          (parsedParams && parsedParams.message) ||
+          "Tham số đường dẫn hồ sơ không hợp lệ.",
+      };
+    }
+
+    const ticker = safeRegistry.find((t) => t && t.key === parsedParams.key);
+    if (!ticker) {
+      return {
+        status: "unsupported_ticker",
+        requestedKey: parsedParams.key,
+        market: parsedParams.market,
+        symbol: parsedParams.symbol,
+        message: `Mã “${parsedParams.key}” chưa có trong danh mục hỗ trợ (10 mã VN trên HOSE và 10 mã Mỹ trên NASDAQ).`,
+      };
+    }
+
+    return { status: "ok", ticker };
+  }
+
+  function selectProfileArticles(allArticles, ticker, snapshotUpdatedAt, nowDate) {
+    const list = Array.isArray(allArticles) ? allArticles : [];
+    const nowMs = parseValidTimestamp(nowDate) ?? Date.now();
+    const snapshotMs = parseValidTimestamp(snapshotUpdatedAt);
+    const snapshotKnown = snapshotMs !== null;
+    const windowEndMs = snapshotKnown ? snapshotMs : nowMs;
+    const windowStartMs = windowEndMs - MAX_WINDOW_DAYS * DAY_MS;
+
+    const allMissingTickers =
+      list.length > 0 && list.every((item) => !item || !Array.isArray(item.tickers));
+
+    const seenUrls = new Set();
+    const items = [];
+
+    for (const item of list) {
+      if (!item || !Array.isArray(item.tickers) || !item.tickers.includes(ticker.key)) {
+        continue;
+      }
+      const safeUrl = sanitizeHttpUrl(item.url);
+      if (!safeUrl || seenUrls.has(safeUrl)) {
+        continue;
+      }
+      const publishedMs = parseValidTimestamp(item.published_at);
+      if (publishedMs === null || publishedMs < windowStartMs || publishedMs > windowEndMs) {
+        continue;
+      }
+      seenUrls.add(safeUrl);
+      const rawSummary = typeof item.summary === "string" ? item.summary.trim() : "";
+      items.push({
+        title: String(item.title || "").trim() || safeUrl,
+        publisher: String(item.publisher || "").trim() || "Không rõ nguồn",
+        published_at: item.published_at,
+        publishedMs,
+        safeUrl,
+        summary: rawSummary.length > 0 ? rawSummary : null,
+      });
+    }
+
+    items.sort((a, b) => {
+      if (b.publishedMs !== a.publishedMs) {
+        return b.publishedMs - a.publishedMs;
+      }
+      return a.safeUrl.localeCompare(b.safeUrl);
+    });
+
+    return {
+      items,
+      windowStartMs,
+      windowEndMs,
+      snapshotMs,
+      snapshotKnown,
+      snapshotLine: formatSnapshotLine(snapshotMs),
+      allMissingTickers,
+    };
+  }
+
+  function buildTickerProfile(searchString, context) {
+    const registry = context && Array.isArray(context.registry) ? context.registry : [];
+    const allArticles = context && Array.isArray(context.allArticles) ? context.allArticles : [];
+    const snapshotUpdatedAt = context ? context.snapshotUpdatedAt : null;
+    const nowDate = context && context.nowDate !== undefined ? context.nowDate : new Date();
+    const unavailable = context && Array.isArray(context.unavailable) ? context.unavailable : [];
+
+    const parsed = parseProfileParams(searchString);
+    const resolved = resolveProfileTicker(parsed, registry);
+    const snapshotMs = parseValidTimestamp(snapshotUpdatedAt);
+    const snapshotLine = formatSnapshotLine(snapshotMs);
+
+    if (resolved.status !== "ok") {
+      return {
+        status: resolved.status,
+        reason: resolved.reason || resolved.status,
+        requestedKey: resolved.requestedKey || null,
+        suggestions: resolved.suggestions || [],
+        snapshotLine,
+        message: resolved.message,
+        documentTitle: "Không tìm thấy mã hỗ trợ | Bản tin thị trường",
+      };
+    }
+
+    const ticker = resolved.ticker;
+    const selected = selectProfileArticles(allArticles, ticker, snapshotUpdatedAt, nowDate);
+    const marketLabel = marketLabelFor(ticker.market);
+
+    return {
+      status: selected.items.length > 0 ? "has_articles" : "valid_no_news",
+      ticker,
+      marketLabel,
+      canonicalUrl: parsed.canonicalUrl,
+      normalizedFromKey: Boolean(parsed.normalizedFromKey),
+      snapshotMs: selected.snapshotMs,
+      snapshotKnown: selected.snapshotKnown,
+      snapshotLine: selected.snapshotLine,
+      windowStartMs: selected.windowStartMs,
+      windowEndMs: selected.windowEndMs,
+      items: selected.items,
+      allMissingTickers: selected.allMissingTickers,
+      unavailableCount: unavailable.length,
+      documentTitle: `${ticker.symbol} · ${ticker.name} (${ticker.exchange}) | Bản tin thị trường`,
+    };
+  }
+
   const exportedApi = {
     foldText,
     parseValidTimestamp,
@@ -971,6 +1260,11 @@
     summaryHasClearEvidenceForTicker,
     selectAssistantArticles,
     buildAssistantAnswer,
+    buildProfileUrl,
+    parseProfileParams,
+    resolveProfileTicker,
+    selectProfileArticles,
+    buildTickerProfile,
   };
 
   if (typeof module !== "undefined" && module.exports) {
@@ -987,21 +1281,30 @@
   const resultsEl = document.getElementById("search-results");
   const marketsEl = document.getElementById("bulletin-markets");
 
+  const profileEl = document.getElementById("ticker-profile");
+
   const assistantForm = document.getElementById("assistant-form");
   const assistantInput = document.getElementById("assistant-input");
+  const assistantContextEl = document.getElementById("assistant-context");
   const assistantClearBtn = document.getElementById("assistant-clear");
   const assistantOutputEl = document.getElementById("assistant-output");
 
-  if (!form || !input || !clearBtn || !resultsEl || !marketsEl) {
+  const isHomePage = Boolean(form && input && clearBtn && resultsEl && marketsEl);
+  const isProfilePage = Boolean(profileEl);
+
+  if (!isHomePage && !isProfilePage) {
     return;
   }
 
   let registry = [];
   let allArticles = [];
   let bulletinUpdatedAt = null;
+  let bulletinUnavailable = [];
   let loadError = null;
   let dataLoaded = false;
   let pendingAssistantQuery = null;
+  let activeAssistantTickerKey = null;
+  const defaultAssistantPlaceholder = assistantInput ? assistantInput.placeholder || "" : "";
 
   function el(tag, className, text) {
     const node = document.createElement(tag);
@@ -1020,7 +1323,45 @@
     }
   }
 
+  function loadMarketData() {
+    return Promise.all([
+      fetch("./bulletin.json", { cache: "no-store" }).then((r) => {
+        if (!r.ok) {
+          throw new Error(`HTTP ${r.status}`);
+        }
+        return r.json();
+      }),
+      fetch("./tickers.json", { cache: "no-store" }).then((r) => {
+        if (!r.ok) {
+          throw new Error(`HTTP ${r.status}`);
+        }
+        return r.json();
+      }),
+    ]).then(([bulletin, tickers]) => {
+      if (
+        !bulletin ||
+        typeof bulletin !== "object" ||
+        !bulletin.articles ||
+        typeof bulletin.articles !== "object" ||
+        !Array.isArray(bulletin.articles.vn) ||
+        !Array.isArray(bulletin.articles.us) ||
+        !Array.isArray(tickers)
+      ) {
+        throw new Error("Invalid data format");
+      }
+      registry = tickers;
+      bulletinUpdatedAt = typeof bulletin.updated_at === "string" ? bulletin.updated_at : null;
+      bulletinUnavailable = Array.isArray(bulletin.unavailable) ? bulletin.unavailable : [];
+      allArticles = [...bulletin.articles.vn, ...bulletin.articles.us];
+      loadError = null;
+      dataLoaded = true;
+    });
+  }
+
   function restoreBulletin() {
+    if (!isHomePage) {
+      return;
+    }
     resultsEl.hidden = true;
     clearNode(resultsEl);
     marketsEl.hidden = false;
@@ -1028,6 +1369,9 @@
   }
 
   function renderLoadError() {
+    if (!isHomePage) {
+      return;
+    }
     clearNode(resultsEl);
     const box = el(
       "p",
@@ -1038,6 +1382,67 @@
     resultsEl.hidden = false;
     marketsEl.hidden = false;
     clearBtn.hidden = input.value.trim().length === 0;
+  }
+
+  function updateAssistantContextUI() {
+    if (!assistantContextEl || !assistantInput) {
+      return;
+    }
+    const activeTicker = activeAssistantTickerKey
+      ? registry.find((t) => t.key === activeAssistantTickerKey)
+      : null;
+
+    clearNode(assistantContextEl);
+    if (!activeTicker) {
+      assistantContextEl.hidden = true;
+      assistantInput.placeholder = defaultAssistantPlaceholder;
+      return;
+    }
+
+    const label = el("span", null);
+    label.appendChild(document.createTextNode("Đang chọn sẵn: "));
+    label.appendChild(el("strong", null, activeTicker.symbol));
+    label.appendChild(
+      document.createTextNode(
+        ` · ${activeTicker.name} (${activeTicker.exchange} — ${marketLabelFor(activeTicker.market)})`
+      )
+    );
+    assistantContextEl.appendChild(label);
+
+    const clearSelectionBtn = el("button", "assistant-context-clear", "Bỏ chọn mã");
+    clearSelectionBtn.type = "button";
+    clearSelectionBtn.addEventListener("click", function () {
+      clearActiveAssistantTicker(true);
+    });
+    assistantContextEl.appendChild(clearSelectionBtn);
+
+    assistantContextEl.hidden = false;
+    assistantInput.placeholder = `Hỏi về ${activeTicker.symbol} (${activeTicker.exchange}), ví dụ: "Có tin gì mới?" hoặc "3 ngày qua có tin gì?"`;
+  }
+
+  function setActiveAssistantTicker(ticker, shouldScroll) {
+    if (!ticker || !ticker.key) {
+      return;
+    }
+    activeAssistantTickerKey = ticker.key;
+    updateAssistantContextUI();
+    if (shouldScroll) {
+      const panel = document.getElementById("assistant-panel");
+      if (panel && typeof panel.scrollIntoView === "function") {
+        panel.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+    if (assistantInput && typeof assistantInput.focus === "function") {
+      assistantInput.focus();
+    }
+  }
+
+  function clearActiveAssistantTicker(shouldFocus) {
+    activeAssistantTickerKey = null;
+    updateAssistantContextUI();
+    if (shouldFocus && assistantInput && typeof assistantInput.focus === "function") {
+      assistantInput.focus();
+    }
   }
 
   function renderAssistantLoadError() {
@@ -1110,6 +1515,17 @@
       assistantOutputEl.appendChild(el("p", "assistant-message", answer.message));
     }
 
+    if (answer.status === "selected_ticker_conflict") {
+      const actions = el("div", "assistant-inline-actions");
+      const unselectBtn = el("button", "assistant-context-clear", "Bỏ chọn mã");
+      unselectBtn.type = "button";
+      unselectBtn.addEventListener("click", function () {
+        clearActiveAssistantTicker(true);
+      });
+      actions.appendChild(unselectBtn);
+      assistantOutputEl.appendChild(actions);
+    }
+
     if (answer.status === "ambiguous" && Array.isArray(answer.candidates)) {
       const choices = el("ul", "ticker-choices");
       for (const ticker of answer.candidates) {
@@ -1178,7 +1594,7 @@
 
   function runAssistant(rawQuery) {
     const query = String(rawQuery || "").trim();
-    if (!query) {
+    if (!query && !activeAssistantTickerKey) {
       pendingAssistantQuery = null;
       clearAssistantOutput();
       return;
@@ -1199,6 +1615,7 @@
       allArticles,
       snapshotUpdatedAt: bulletinUpdatedAt,
       nowDate: new Date(),
+      selectedTickerKey: activeAssistantTickerKey,
     });
     renderAssistantAnswer(answer, query);
   }
@@ -1233,33 +1650,41 @@
     );
   }
 
-  function buildStoryCard(item) {
+  function buildStoryCard(item, options) {
+    const useFullStamp = Boolean(options && options.fullStamp);
     const li = el("li", "story");
     const byline = el("p", "byline");
-    byline.appendChild(el("span", null, item.publisher || ""));
+    byline.appendChild(el("span", null, item.publisher || "Không rõ nguồn"));
 
     const time = document.createElement("time");
     if (item.published_at) {
       time.setAttribute("datetime", item.published_at);
-      time.textContent = formatStamp(item.published_at);
+      time.textContent = useFullStamp
+        ? `${formatStampFull(item.published_at)} ICT`
+        : formatStamp(item.published_at);
     }
     byline.appendChild(time);
     li.appendChild(byline);
 
-    const link = document.createElement("a");
-    link.href = item.url || "#";
-    link.rel = "noopener noreferrer";
-    link.target = "_blank";
-    link.appendChild(document.createTextNode(item.title || ""));
-    const arrow = el("span", null, "↗");
-    arrow.setAttribute("aria-hidden", "true");
-    link.appendChild(arrow);
-    li.appendChild(link);
+    const safeUrl = item.safeUrl || sanitizeHttpUrl(item.url);
+    if (safeUrl) {
+      const link = document.createElement("a");
+      link.href = safeUrl;
+      link.rel = "noopener noreferrer";
+      link.target = "_blank";
+      link.appendChild(document.createTextNode(item.title || safeUrl));
+      const arrow = el("span", null, "↗");
+      arrow.setAttribute("aria-hidden", "true");
+      link.appendChild(arrow);
+      li.appendChild(link);
+    } else {
+      li.appendChild(el("p", "story-title-plain", item.title || ""));
+    }
 
     if (typeof item.summary === "string" && item.summary.trim().length > 0) {
       const summary = el("p", "verified-summary");
       summary.appendChild(el("strong", null, "Tóm tắt BARTpho"));
-      summary.appendChild(el("span", null, item.summary));
+      summary.appendChild(el("span", null, item.summary.trim()));
       li.appendChild(summary);
     }
     return li;
@@ -1271,9 +1696,8 @@
     resultsEl.hidden = false;
     clearBtn.hidden = false;
 
-    const matches = allArticles
-      .filter((item) => Array.isArray(item.tickers) && item.tickers.includes(ticker.key))
-      .sort((a, b) => String(b.published_at || "").localeCompare(String(a.published_at || "")));
+    const selected = selectProfileArticles(allArticles, ticker, bulletinUpdatedAt, new Date());
+    const matches = selected.items;
 
     const header = el("header", "search-results-header");
     header.appendChild(el("h2", null, `${ticker.symbol} · ${ticker.name}`));
@@ -1281,6 +1705,14 @@
       el("span", "search-results-meta", `${ticker.exchange} · ${matches.length} tin`)
     );
     resultsEl.appendChild(header);
+
+    const profileLink = el(
+      "a",
+      "search-profile-link",
+      `Xem trang hồ sơ ${ticker.symbol} (${ticker.exchange}) →`
+    );
+    profileLink.href = buildProfileUrl(ticker);
+    resultsEl.appendChild(profileLink);
 
     if (matches.length === 0) {
       resultsEl.appendChild(
@@ -1313,7 +1745,7 @@
 
     const list = el("ul", "ticker-choices");
     for (const ticker of matches) {
-      const li = document.createElement("li");
+      const li = el("li", "ticker-choice-row");
       const btn = el("button", "ticker-choice");
       btn.type = "button";
       btn.appendChild(el("strong", null, ticker.symbol));
@@ -1323,6 +1755,11 @@
         renderTickerArticles(ticker);
       });
       li.appendChild(btn);
+
+      const profileLink = el("a", "ticker-choice-profile", "Hồ sơ ↗");
+      profileLink.href = buildProfileUrl(ticker);
+      li.appendChild(profileLink);
+
       list.appendChild(li);
     }
     resultsEl.appendChild(list);
@@ -1348,6 +1785,9 @@
   }
 
   function runSearch() {
+    if (!isHomePage) {
+      return;
+    }
     const rawQuery = input.value.trim();
     if (!rawQuery) {
       restoreBulletin();
@@ -1370,66 +1810,227 @@
     }
   }
 
-  Promise.all([
-    fetch("./bulletin.json", { cache: "no-store" }).then((r) => {
-      if (!r.ok) {
-        throw new Error(`HTTP ${r.status}`);
+  function renderProfileLoadError() {
+    if (!isProfilePage) {
+      return;
+    }
+    clearNode(profileEl);
+    const box = el("div", "search-error");
+    box.setAttribute("role", "alert");
+    box.appendChild(
+      el(
+        "p",
+        null,
+        "Không thể tải dữ liệu hồ sơ (bulletin.json hoặc tickers.json). Vui lòng thử tải lại trang hoặc quay lại bản tin."
+      )
+    );
+    const actions = el("div", "profile-error-actions");
+    const retryBtn = el("button", "search-button", "Thử tải lại");
+    retryBtn.type = "button";
+    retryBtn.addEventListener("click", function () {
+      clearNode(profileEl);
+      profileEl.appendChild(el("p", "notice", "Đang tải hồ sơ mã cổ phiếu..."));
+      fetchAndInit();
+    });
+    actions.appendChild(retryBtn);
+
+    const backLink = el("a", "back-link", "← Quay lại bản tin");
+    backLink.href = "./";
+    actions.appendChild(backLink);
+
+    box.appendChild(actions);
+    profileEl.appendChild(box);
+    document.title = "Lỗi tải dữ liệu | Bản tin thị trường";
+  }
+
+  function renderTickerProfilePage() {
+    if (!isProfilePage) {
+      return;
+    }
+    const searchString =
+      typeof window !== "undefined" && window.location ? window.location.search : "";
+    const profile = buildTickerProfile(searchString, {
+      registry,
+      allArticles,
+      snapshotUpdatedAt: bulletinUpdatedAt,
+      unavailable: bulletinUnavailable,
+      nowDate: new Date(),
+    });
+
+    if (profile.documentTitle) {
+      document.title = profile.documentTitle;
+    }
+
+    if (
+      profile.normalizedFromKey &&
+      profile.canonicalUrl &&
+      typeof window !== "undefined" &&
+      window.history &&
+      typeof window.history.replaceState === "function"
+    ) {
+      try {
+        window.history.replaceState(null, "", profile.canonicalUrl);
+      } catch (_err) {
+        // Ignore history API restrictions in sandboxed contexts.
       }
-      return r.json();
-    }),
-    fetch("./tickers.json", { cache: "no-store" }).then((r) => {
-      if (!r.ok) {
-        throw new Error(`HTTP ${r.status}`);
+    }
+
+    clearNode(profileEl);
+
+    if (profile.status === "invalid_params" || profile.status === "unsupported_ticker") {
+      const header = el("header", "profile-header");
+      header.appendChild(el("p", "edition", "HỒ SƠ MÃ CỔ PHIẾU"));
+      header.appendChild(el("h1", "profile-title", "Không tìm thấy mã hỗ trợ"));
+      header.appendChild(el("p", "empty", profile.message));
+
+      if (Array.isArray(profile.suggestions) && profile.suggestions.length > 0) {
+        const list = el("ul", "ticker-choices");
+        for (const ticker of profile.suggestions) {
+          const li = document.createElement("li");
+          const link = el("a", "ticker-chip", `${ticker.symbol} · ${ticker.name} · ${ticker.exchange}`);
+          link.href = buildProfileUrl(ticker);
+          li.appendChild(link);
+          list.appendChild(li);
+        }
+        header.appendChild(list);
       }
-      return r.json();
-    }),
-  ])
-    .then(([bulletin, tickers]) => {
-      if (!bulletin || typeof bulletin !== "object" || !bulletin.articles || !Array.isArray(tickers)) {
-        throw new Error("Invalid data format");
+
+      const actions = el("div", "profile-actions");
+      const back = el("a", "back-link", "← Quay lại bản tin");
+      back.href = "./";
+      actions.appendChild(back);
+      header.appendChild(actions);
+
+      profileEl.appendChild(header);
+      return;
+    }
+
+    const ticker = profile.ticker;
+    const header = el("header", "profile-header");
+    header.appendChild(el("p", "edition", `HỒ SƠ MÃ CỔ PHIẾU · ${profile.marketLabel.toUpperCase()}`));
+
+    const titleRow = el("div", "profile-title-row");
+    titleRow.appendChild(el("h1", "profile-title", `${ticker.symbol} · ${ticker.name}`));
+    titleRow.appendChild(el("span", "profile-badge", `${ticker.exchange} — ${profile.marketLabel}`));
+    header.appendChild(titleRow);
+
+    if (ticker.full_name && ticker.full_name !== ticker.name) {
+      header.appendChild(el("p", "profile-fullname", ticker.full_name));
+    }
+
+    const meta = el("div", "profile-meta");
+    meta.appendChild(el("span", null, profile.snapshotLine));
+    meta.appendChild(
+      el("span", null, `${profile.items.length} tin trong 7 ngày tính đến mốc snapshot`)
+    );
+    header.appendChild(meta);
+
+    const actions = el("div", "profile-actions");
+    const askBtn = el("button", "search-button", `Hỏi trợ lý về ${ticker.symbol} (${ticker.exchange})`);
+    askBtn.type = "button";
+    askBtn.id = "profile-open-assistant";
+    askBtn.addEventListener("click", function () {
+      setActiveAssistantTicker(ticker, true);
+    });
+    actions.appendChild(askBtn);
+    header.appendChild(actions);
+
+    profileEl.appendChild(header);
+
+    const storiesSection = el("section", "profile-stories-section");
+    const storiesHeader = el("header", "profile-stories-header");
+    storiesHeader.appendChild(el("h2", null, "Tin liên quan (7 ngày)"));
+    storiesHeader.appendChild(
+      el("span", "profile-stories-meta", `${profile.items.length} tin · mới nhất trước`)
+    );
+    storiesSection.appendChild(storiesHeader);
+
+    if (profile.unavailableCount > 0) {
+      storiesSection.appendChild(
+        el(
+          "p",
+          "notice",
+          "Một số nguồn RSS đang gián đoạn. Danh sách giữ các tin còn trong thời hạn hiển thị."
+        )
+      );
+    }
+
+    if (profile.status === "valid_no_news") {
+      storiesSection.appendChild(
+        el(
+          "p",
+          "empty",
+          `Chưa có tin gắn mã ${ticker.symbol} (${ticker.exchange}) trong cửa sổ 7 ngày của bản tin.`
+        )
+      );
+      if (profile.allMissingTickers) {
+        storiesSection.appendChild(
+          el("p", "notice", "Dữ liệu bản tin hiện tại chưa có thông tin gắn mã.")
+        );
       }
-      registry = tickers;
-      bulletinUpdatedAt = typeof bulletin.updated_at === "string" ? bulletin.updated_at : null;
-      const vn = Array.isArray(bulletin.articles.vn) ? bulletin.articles.vn : [];
-      const us = Array.isArray(bulletin.articles.us) ? bulletin.articles.us : [];
-      allArticles = [...vn, ...us];
-      dataLoaded = true;
-      if (input.value.trim()) {
+    } else {
+      const list = el("ul", "stories");
+      for (const item of profile.items) {
+        list.appendChild(buildStoryCard(item, { fullStamp: true }));
+      }
+      storiesSection.appendChild(list);
+    }
+
+    profileEl.appendChild(storiesSection);
+  }
+
+  function fetchAndInit() {
+    loadMarketData()
+      .then(() => {
+        if (isHomePage && input.value.trim()) {
+          runSearch();
+        }
+        if (isProfilePage) {
+          renderTickerProfilePage();
+        }
+        if (pendingAssistantQuery !== null) {
+          const queued = pendingAssistantQuery;
+          pendingAssistantQuery = null;
+          runAssistant(queued);
+        }
+      })
+      .catch((err) => {
+        loadError = err;
+        if (isHomePage) {
+          renderLoadError();
+        }
+        if (isProfilePage) {
+          renderProfileLoadError();
+        }
+        if (pendingAssistantQuery !== null) {
+          pendingAssistantQuery = null;
+          renderAssistantLoadError();
+        }
+      });
+  }
+
+  fetchAndInit();
+
+  if (isHomePage) {
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      runSearch();
+    });
+
+    input.addEventListener("input", function () {
+      if (!input.value.trim()) {
+        restoreBulletin();
+      } else if (dataLoaded || loadError) {
         runSearch();
-      }
-      if (pendingAssistantQuery !== null) {
-        const queued = pendingAssistantQuery;
-        pendingAssistantQuery = null;
-        runAssistant(queued);
-      }
-    })
-    .catch((err) => {
-      loadError = err;
-      renderLoadError();
-      if (pendingAssistantQuery !== null) {
-        pendingAssistantQuery = null;
-        renderAssistantLoadError();
       }
     });
 
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
-    runSearch();
-  });
-
-  input.addEventListener("input", function () {
-    if (!input.value.trim()) {
+    clearBtn.addEventListener("click", function () {
+      input.value = "";
       restoreBulletin();
-    } else if (dataLoaded || loadError) {
-      runSearch();
-    }
-  });
-
-  clearBtn.addEventListener("click", function () {
-    input.value = "";
-    restoreBulletin();
-    input.focus();
-  });
+      input.focus();
+    });
+  }
 
   if (assistantForm && assistantInput && assistantClearBtn && assistantOutputEl) {
     assistantForm.addEventListener("submit", function (event) {

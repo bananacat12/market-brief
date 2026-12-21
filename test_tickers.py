@@ -5,6 +5,7 @@ from pathlib import Path
 import unittest
 from unittest.mock import patch
 
+from build import render_group
 from summarize import SUMMARY_REVISION, summarize_articles
 from tickers import load_registry, tag_article, tag_articles, validate_registry
 
@@ -212,6 +213,39 @@ class TickerTaggingTests(unittest.TestCase):
             mock_load.assert_not_called()
         self.assertEqual(item["summary"], excerpt)
         self.assertEqual(item["summary_revision"], SUMMARY_REVISION)
+
+    def test_render_group_emits_ticker_chips_for_tagged_stories_only(self):
+        registry_by_key = {entry["key"]: entry for entry in self.registry}
+        articles = [
+            {
+                "title": "Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long",
+                "url": "https://vnexpress.net/dcl-test.html",
+                "publisher": "VnExpress",
+                "market": "vn",
+                "published_at": "2026-12-18T08:34:43+00:00",
+                "summary": None,
+                "tickers": ["vn:DCL"],
+            },
+            {
+                "title": "Bản tin chung không gắn mã",
+                "url": "https://vneconomy.vn/no-ticker.htm",
+                "publisher": "VnEconomy",
+                "market": "vn",
+                "published_at": "2026-12-18T07:00:00+00:00",
+                "tickers": [],
+            },
+            {
+                "title": "Bài cũ thiếu trường tickers",
+                "url": "https://vneconomy.vn/legacy.htm",
+                "publisher": "VnEconomy",
+                "market": "vn",
+                "published_at": "2026-12-18T06:00:00+00:00",
+            },
+        ]
+        html = render_group("Việt Nam", "viet-nam", articles, registry_by_key)
+        self.assertIn('href="ticker.html?market=vn&amp;symbol=DCL"', html)
+        self.assertIn("DCL · HOSE", html)
+        self.assertEqual(html.count('class="ticker-chip"'), 1)
 
 
 if __name__ == "__main__":
