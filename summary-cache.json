@@ -335,9 +335,10 @@
     "market": "vn",
     "published_at": "2026-12-21T09:06:16+00:00",
     "publisher": "VnExpress",
-    "summary": "VN-Index mất gần 25 điểm khi đóng cửa, chốt phiên tại 1.618 điểm, thấp nhất trong gần 9 tháng qua.",
-    "summary_checked_at": "2026-12-21T16:31:01+00:00",
+    "summary": null,
+    "summary_checked_at": "2026-12-21T23:00:40+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
+    "summary_to_recheck": "VN-Index mất gần 25 điểm khi đóng cửa, chốt phiên tại 1.618 điểm, thấp nhất trong gần 9 tháng qua.",
     "title": "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
     "url": "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html"
   }
