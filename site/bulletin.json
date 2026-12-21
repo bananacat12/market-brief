@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-21T08:00:37+00:00",
+  "updated_at": "2026-12-21T08:30:41+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm",
+        "url": "https://vneconomy.vn/ap-luc-ban-thao-tang-vot-vn-index-tim-ve-day-1600-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-21T08:27:21+00:00",
+        "summary": "VN-Index đóng cửa giảm 1,5% tương đương để mất 24,67 điểm, rơi xuống mức 1618,66 điểm.",
+        "tickers": []
+      },
       {
         "title": "Chủ tịch VSDC: Cần chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
         "url": "https://vneconomy.vn/chu-tich-vsdc-can-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-giam-ap-luc-cho-ngan-hang.htm",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-17T14:55:09+00:00",
         "summary": "Thị trường chứng khoán tiếp tục chịu áp lực trong phiên 17/12 khi VN-Index giảm 8,97 điểm, tương đương 0,54%, xuống dưới tham chiếu.",
-        "tickers": []
-      },
-      {
-        "title": "Áp lực bán của khối ngoại còn kéo dài sang năm 2027 sau khi xả ròng gần 138 nghìn tỷ năm 2026?",
-        "url": "https://vneconomy.vn/ap-luc-ban-cua-khoi-ngoai-con-keo-dai-sang-nam-2027-sau-khi-xa-rong-gan-138-nghin-ty-nam-2026.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-17T12:34:03+00:00",
-        "summary": "Do đó, hiệu ứng tài sản trở thành nguồn áp lực giá quan trọng hơn.",
         "tickers": []
       }
     ],
