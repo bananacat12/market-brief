@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-21T12:30:51+00:00",
+  "updated_at": "2026-12-21T13:00:38+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Năm 2026 tiền mặt là vua, quỹ đầu tư \"khoe\" thắng VN-Index nhờ mang tiền đi gửi tiết kiệm",
+        "url": "https://vneconomy.vn/nam-2026-tien-mat-la-vua-quy-dau-tu-khoe-thang-vn-index-nho-mang-tien-di-gui-tiet-kiem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-21T12:39:35+00:00",
+        "summary": "DCBA đang duy trì danh mục kết hợp giữa cổ phiếu và tài sản thu nhập cố định.",
+        "tickers": []
+      },
       {
         "title": "Blog chứng khoán: Nguy cơ phá đáy",
         "url": "https://vneconomy.vn/blog-chung-khoan-nguy-co-pha-day.htm",
@@ -137,15 +146,6 @@
         "tickers": [
           "vn:DCL"
         ]
-      },
-      {
-        "title": "VN-Index tiếp tục giảm, vùng hỗ trợ 1630-1640 cần lưu ý",
-        "url": "https://vneconomy.vn/vn-index-tiep-tuc-giam-vung-ho-tro-1630-1640-can-luu-y.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-18T00:31:15+00:00",
-        "summary": "Kết phiên ngày 17/12, VN-Index giảm 8,97 điểm, đóng cửa tại 1648,63 điểm.",
-        "tickers": []
       }
     ],
     "us": [
