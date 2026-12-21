@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-21T07:00:38+00:00",
+  "updated_at": "2026-12-21T07:30:37+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Chủ tịch VSDC: Cần chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
+        "url": "https://vneconomy.vn/chu-tich-vsdc-can-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-giam-ap-luc-cho-ngan-hang.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-21T07:27:26+00:00",
+        "summary": "Một trong những nội dung đang được nghiên cứu là kéo dài thời gian giao dịch, trước mắt là triển khai giao dịch xuyên trưa.",
+        "tickers": []
+      },
       {
         "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
         "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-17T12:34:03+00:00",
         "summary": "Do đó, hiệu ứng tài sản trở thành nguồn áp lực giá quan trọng hơn.",
-        "tickers": []
-      },
-      {
-        "title": "Áp lực bán tăng, cổ phiếu nhỏ bị chốt lời, VN-Index mất mốc 1650",
-        "url": "https://vneconomy.vn/ap-luc-ban-tang-co-phieu-nho-bi-chot-loi-vn-index-mat-moc-1650.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-17T08:33:09+00:00",
-        "summary": "Nhóm VN30 có số mã đỏ nhiều gấp 4,4 lần số xanh, trong đó 9 mã giảm quá 1% giá trị.",
         "tickers": []
       }
     ],
