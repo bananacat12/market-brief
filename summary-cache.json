@@ -176,6 +176,7 @@
     "summary": "Việt Nam cần làm gì để biến thỏa thuận này thành lợi thế lâu dài trong thu hút FDI?",
     "summary_checked_at": "2026-12-21T02:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
+    "tickers": [],
     "title": "Thuế quan không phải yếu tố chi phối xuất khẩu, FDI và chứng khoán Việt Nam",
     "url": "https://vneconomy.vn/thue-quan-khong-phai-yeu-to-chi-phoi-xuat-khau-fdi-va-chung-khoan-viet-nam.htm"
   },
@@ -214,6 +215,7 @@
     "published_at": "2026-12-19T17:13:43+00:00",
     "publisher": "VnExpress",
     "summary_retry_at": "2026-12-21T08:00:38+00:00",
+    "tickers": [],
     "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
     "url": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html"
   },
@@ -225,6 +227,7 @@
     "summary_checked_at": "2026-12-21T02:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
+    "tickers": [],
     "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
     "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html"
   },
@@ -236,6 +239,7 @@
     "summary_checked_at": "2026-12-21T02:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "Thực tế, PNJ và YEG nằm trong nhóm cổ phiếu giảm mạnh nhất năm nay.",
+    "tickers": [],
     "title": "Mắc kẹt vì trung bình giá cổ phiếu",
     "url": "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html"
   },
@@ -247,6 +251,9 @@
     "summary_checked_at": "2026-12-21T02:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "Thực hiện xong các lệnh giao dịch giá mở cửa, mã DCL lập tức tăng 6,9% lên mức cao nhất phiên 10.500 đồng.",
+    "tickers": [
+      "vn:DCL"
+    ],
     "title": "Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long",
     "url": "https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html"
   },
