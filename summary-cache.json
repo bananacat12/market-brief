@@ -99,6 +99,16 @@
     "title": "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
     "url": "https://vneconomy.vn/chung-khoan-my-tang-bung-no-nho-co-phieu-cong-nghe-duoc-mua-manh-gia-dau-tang-4.htm"
   },
+  "https://vneconomy.vn/cong-ty-chung-khoan-nhan-dinh-gi-ve-day-1600-diem.htm": {
+    "market": "vn",
+    "published_at": "2026-12-21T14:39:28+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Kết phiên ngày 21/12, VN-Index giảm 24,67 điểm, đóng cửa tại 1618,66 điểm.",
+    "summary_checked_at": "2026-12-21T15:00:37+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Công ty chứng khoán nhận định gì về đáy 1600 điểm?",
+    "url": "https://vneconomy.vn/cong-ty-chung-khoan-nhan-dinh-gi-ve-day-1600-diem.htm"
+  },
   "https://vneconomy.vn/dong-tien-tiep-tuc-ne-co-phieu-blue-chips.htm": {
     "market": "vn",
     "published_at": "2026-12-17T05:02:37+00:00",
@@ -158,6 +168,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
     "url": "https://vneconomy.vn/khoi-ngoai-tiep-tuc-xa-hang-ban-rong-744-ty.htm"
+  },
+  "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm": {
+    "market": "vn",
+    "published_at": "2026-12-21T14:38:25+00:00",
+    "publisher": "VnEconomy",
+    "summary": "VN-Index tiếp tục chịu áp lực bán trong suốt phiên, có lúc chỉ số đánh mất hơn 30 điểm.",
+    "summary_checked_at": "2026-12-21T15:00:37+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay",
+    "url": "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm"
   },
   "https://vneconomy.vn/nam-2026-tien-mat-la-vua-quy-dau-tu-khoe-thang-vn-index-nho-mang-tien-di-gui-tiet-kiem.htm": {
     "market": "vn",

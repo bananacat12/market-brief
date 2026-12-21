@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-21T14:30:54+00:00",
+  "updated_at": "2026-12-21T15:00:37+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Công ty chứng khoán nhận định gì về đáy 1600 điểm?",
+        "url": "https://vneconomy.vn/cong-ty-chung-khoan-nhan-dinh-gi-ve-day-1600-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-21T14:39:28+00:00",
+        "summary": "Kết phiên ngày 21/12, VN-Index giảm 24,67 điểm, đóng cửa tại 1618,66 điểm.",
+        "tickers": []
+      },
+      {
+        "title": "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay",
+        "url": "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-21T14:38:25+00:00",
+        "summary": "VN-Index tiếp tục chịu áp lực bán trong suốt phiên, có lúc chỉ số đánh mất hơn 30 điểm.",
+        "tickers": []
+      },
       {
         "title": "Năm 2026 tiền mặt là vua, quỹ đầu tư \"khoe\" thắng VN-Index nhờ mang tiền đi gửi tiết kiệm",
         "url": "https://vneconomy.vn/nam-2026-tien-mat-la-vua-quy-dau-tu-khoe-thang-vn-index-nho-mang-tien-di-gui-tiet-kiem.htm",
@@ -126,26 +144,6 @@
         "published_at": "2026-12-18T09:38:39+00:00",
         "summary": "Tuy vẫn còn nhiều điểm sáng, nhưng tổng thể thanh khoản, biến động giá vẫn phản ánh lực cản bắt đầu nặng dần lên.",
         "tickers": []
-      },
-      {
-        "title": "Thanh khoản sôi động, áp lực chốt lời vẫn đè nặng",
-        "url": "https://vneconomy.vn/thanh-khoan-soi-dong-ap-luc-chot-loi-van-de-nang.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-18T08:48:47+00:00",
-        "summary": "Mặc dù VN-Index kết phiên cuối tuần chỉ giảm nhẹ 0,32% (-5,3 điểm) nhưng độ rộng vẫn cho thấy sắc đỏ vượt trội.",
-        "tickers": []
-      },
-      {
-        "title": "Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long",
-        "url": "https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-18T08:34:43+00:00",
-        "summary": "Thực hiện xong các lệnh giao dịch giá mở cửa, mã DCL lập tức tăng 6,9% lên mức cao nhất phiên 10.500 đồng.",
-        "tickers": [
-          "vn:DCL"
-        ]
       }
     ],
     "us": [
