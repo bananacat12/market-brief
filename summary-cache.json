@@ -292,9 +292,10 @@
     "market": "vn",
     "published_at": "2026-12-21T05:02:25+00:00",
     "publisher": "VnExpress",
-    "summary": "VN-Index là chỉ số phản ánh biến động giá các cổ phiếu niêm yết trên HoSE, được tính theo phương pháp vốn hóa thị trường.",
-    "summary_checked_at": "2026-12-21T12:00:49+00:00",
+    "summary": null,
+    "summary_checked_at": "2026-12-21T18:30:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
+    "summary_to_recheck": "VN-Index là chỉ số phản ánh biến động giá các cổ phiếu niêm yết trên HoSE, được tính theo phương pháp vốn hóa thị trường.",
     "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
     "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html"
   },
