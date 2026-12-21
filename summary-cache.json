@@ -215,7 +215,6 @@
     "published_at": "2026-12-19T17:13:43+00:00",
     "publisher": "VnExpress",
     "summary_retry_at": "2026-12-21T08:00:38+00:00",
-    "tickers": [],
     "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
     "url": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html"
   },
@@ -227,9 +226,16 @@
     "summary_checked_at": "2026-12-21T02:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
-    "tickers": [],
     "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
     "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html"
+  },
+  "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html": {
+    "market": "vn",
+    "published_at": "2026-12-21T05:02:25+00:00",
+    "publisher": "VnExpress",
+    "summary_retry_at": "2026-12-21T11:30:38+00:00",
+    "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+    "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html"
   },
   "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html": {
     "market": "vn",
@@ -239,7 +245,6 @@
     "summary_checked_at": "2026-12-21T02:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "Thực tế, PNJ và YEG nằm trong nhóm cổ phiếu giảm mạnh nhất năm nay.",
-    "tickers": [],
     "title": "Mắc kẹt vì trung bình giá cổ phiếu",
     "url": "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html"
   },
@@ -251,9 +256,6 @@
     "summary_checked_at": "2026-12-21T02:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "Thực hiện xong các lệnh giao dịch giá mở cửa, mã DCL lập tức tăng 6,9% lên mức cao nhất phiên 10.500 đồng.",
-    "tickers": [
-      "vn:DCL"
-    ],
     "title": "Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long",
     "url": "https://vnexpress.net/nha-dau-tu-bat-day-co-phieu-duoc-cuu-long-5157662.html"
   },

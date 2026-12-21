@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-12-21T05:00:46+00:00",
-  "unavailable": [
-    "https://vnexpress.net/rss/kinh-doanh.rss"
-  ],
+  "updated_at": "2026-12-21T05:30:38+00:00",
+  "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
+        "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-21T05:02:25+00:00",
+        "tickers": []
+      },
       {
         "title": "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?",
         "url": "https://vneconomy.vn/vn-index-truoc-nguy-co-lap-ky-luc-buon-lieu-co-4-thang-giam-lien-tiep-lan-dau-sau-20-nam.htm",
@@ -139,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-17T08:33:09+00:00",
         "summary": "Nhóm VN30 có số mã đỏ nhiều gấp 4,4 lần số xanh, trong đó 9 mã giảm quá 1% giá trị.",
-        "tickers": []
-      },
-      {
-        "title": "Sản lượng điện khí ước tính tăng gần 80% trong năm 2027, cổ phiếu nào được gọi tên?",
-        "url": "https://vneconomy.vn/san-luong-dien-khi-uoc-tinh-tang-gan-80-trong-nam-2027-co-phieu-nao-duoc-goi-ten.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-17T07:35:09+00:00",
-        "summary": "Thứ nhất, trong ngắn hạn, nhu cầu tiêu thụ điện vẫn tăng cao, trong khi năng lực cung ứng từ thủy điện suy giảm.",
         "tickers": []
       }
     ],
