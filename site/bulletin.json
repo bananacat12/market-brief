@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-22T01:30:39+00:00",
+  "updated_at": "2026-12-22T02:00:38+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Cổ phiếu công nghệ Mỹ đã thực sự thoát hiểm hay chưa?",
+        "url": "https://vneconomy.vn/co-phieu-cong-nghe-my-da-thuc-su-thoat-hiem-hay-chua.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-22T01:41:25+00:00",
+        "summary": "Theo tờ báo Financial Times, thị trường chứng hoán Mỹ hiện đứng giữa hai luồng tín hiệu trái chiều.",
+        "tickers": []
+      },
       {
         "title": "Công ty chứng khoán nhận định gì về đáy 1600 điểm?",
         "url": "https://vneconomy.vn/cong-ty-chung-khoan-nhan-dinh-gi-ve-day-1600-diem.htm",
@@ -136,18 +145,18 @@
         "published_at": "2026-12-18T13:37:39+00:00",
         "summary": "Mặc dù VN-Index kết phiên cuối tuần chỉ giảm nhẹ 0,32% (-5,3 điểm), độ rộng thị trường vẫn cho thấy sắc đỏ vượt trội.",
         "tickers": []
-      },
-      {
-        "title": "Blog chứng khoán: Lực cản nặng dần",
-        "url": "https://vneconomy.vn/blog-chung-khoan-luc-can-nang-dan.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-18T09:38:39+00:00",
-        "summary": "Tuy vẫn còn nhiều điểm sáng, nhưng tổng thể thanh khoản, biến động giá vẫn phản ánh lực cản bắt đầu nặng dần lên.",
-        "tickers": []
       }
     ],
     "us": [
+      {
+        "title": "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên",
+        "url": "https://vneconomy.vn/chung-khoan-my-tang-bon-phien-lien-tiep-gia-dau-giu-da-di-len.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-22T01:56:23+00:00",
+        "summary": "Chỉ số Dow Jones tăng 225,20 điểm, tương đương tăng 0,45%, đạt 49.799,83 điểm.",
+        "tickers": []
+      },
       {
         "title": "Cả chứng khoán Mỹ và giá dầu cùng tăng mạnh tuần này",
         "url": "https://vneconomy.vn/ca-chung-khoan-my-va-gia-dau-cung-tang-manh-tuan-nay-1311033.htm",
