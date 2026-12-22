@@ -183,6 +183,16 @@
     "title": "Dự báo 2027: Lợi nhuận doanh nghiệp tăng 13,1%, VN-Index có thể quay lại 1900 điểm trong nửa cuối năm",
     "url": "https://vneconomy.vn/du-bao-2027-loi-nhuan-doanh-nghiep-tang-131-vn-index-co-the-quay-lai-1900-diem-trong-nua-cuoi-nam.htm"
   },
+  "https://vneconomy.vn/hon-15-ty-usd-von-ngoai-chuan-bi-bom-vao-thi-truong-co-phieu-nao-se-hut-tien-manh-nhat-nam-2027.htm": {
+    "market": "vn",
+    "published_at": "2026-12-22T06:55:53+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Các cổ phiếu khác cũng có giá trị giải ngân đáng chú ý gồm VPB, MSN, VNM, VCB và FPT.",
+    "summary_checked_at": "2026-12-22T07:00:38+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Hơn 1,5 tỷ USD vốn ngoại chuẩn bị \"bơm\" vào thị trường, cổ phiếu nào sẽ hút tiền mạnh nhất năm 2027?",
+    "url": "https://vneconomy.vn/hon-15-ty-usd-von-ngoai-chuan-bi-bom-vao-thi-truong-co-phieu-nao-se-hut-tien-manh-nhat-nam-2027.htm"
+  },
   "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm": {
     "market": "vn",
     "published_at": "2026-12-20T07:10:38+00:00",
@@ -337,7 +347,7 @@
     "published_at": "2026-12-21T05:02:25+00:00",
     "publisher": "VnExpress",
     "summary": null,
-    "summary_checked_at": "2026-12-22T00:30:39+00:00",
+    "summary_checked_at": "2026-12-22T07:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "VN-Index là chỉ số phản ánh biến động giá các cổ phiếu niêm yết trên HoSE, được tính theo phương pháp vốn hóa thị trường.",
     "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",

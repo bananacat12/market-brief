@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-22T06:30:38+00:00",
+  "updated_at": "2026-12-22T07:00:38+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Hơn 1,5 tỷ USD vốn ngoại chuẩn bị \"bơm\" vào thị trường, cổ phiếu nào sẽ hút tiền mạnh nhất năm 2027?",
+        "url": "https://vneconomy.vn/hon-15-ty-usd-von-ngoai-chuan-bi-bom-vao-thi-truong-co-phieu-nao-se-hut-tien-manh-nhat-nam-2027.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-22T06:55:53+00:00",
+        "summary": "Các cổ phiếu khác cũng có giá trị giải ngân đáng chú ý gồm VPB, MSN, VNM, VCB và FPT.",
+        "tickers": []
+      },
       {
         "title": "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm",
         "url": "https://vneconomy.vn/co-phieu-tru-ep-vn-index-roi-sat-moc-1600-diem.htm",
@@ -135,15 +144,6 @@
         "publisher": "VnExpress",
         "market": "vn",
         "published_at": "2026-12-19T17:13:43+00:00",
-        "tickers": []
-      },
-      {
-        "title": "Phó Chủ tịch Ủy ban Chứng khoán: Dự báo năm 2027 nhiều thách thức thu hút vốn ngoại",
-        "url": "https://vneconomy.vn/pho-chu-tich-uy-ban-chung-khoan-du-bao-nam-2027-nhieu-thach-thuc-thu-hut-von-ngoai.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-19T01:32:18+00:00",
-        "summary": "Các sản phẩm đầu tư ngày càng đa dạng, hệ thống tổ chức và vận hành thị trường từng bước được hoàn thiện.",
         "tickers": []
       }
     ],
