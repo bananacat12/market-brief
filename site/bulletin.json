@@ -1,8 +1,25 @@
 {
-  "updated_at": "2026-12-22T08:30:38+00:00",
+  "updated_at": "2026-12-22T09:00:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+        "url": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-22T08:43:23+00:00",
+        "tickers": []
+      },
+      {
+        "title": "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+        "url": "https://vneconomy.vn/vn-index-dao-chieu-hoi-tu-day-1600-diem-co-phieu-chung-khoan-dan-nhip.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-22T08:31:45+00:00",
+        "summary": "Một nhịp “dúi” mạnh trong khoảng 13 phút đầu phiên chiều nay đã khiến VN-Index thủng mốc 1600 điểm, về 1593,94 điểm.",
+        "tickers": []
+      },
       {
         "title": "Hơn 1,5 tỷ USD vốn ngoại chuẩn bị \"bơm\" vào thị trường, cổ phiếu nào sẽ hút tiền mạnh nhất năm 2027?",
         "url": "https://vneconomy.vn/hon-15-ty-usd-von-ngoai-chuan-bi-bom-vao-thi-truong-co-phieu-nao-se-hut-tien-manh-nhat-nam-2027.htm",
@@ -127,23 +144,6 @@
         "market": "vn",
         "published_at": "2026-12-20T07:10:38+00:00",
         "summary": null,
-        "tickers": []
-      },
-      {
-        "title": "VN-Index dự báo kiểm định đáy 1625 điểm trong tuần tới",
-        "url": "https://vneconomy.vn/vn-index-du-bao-kiem-dinh-day-1625-diem-trong-tuan-toi.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-20T03:27:13+00:00",
-        "summary": "Ở chiều ngược lại, HNX-Index tăng 3,36 điểm, đóng cửa tại 239,75 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
-        "url": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-19T17:13:43+00:00",
         "tickers": []
       }
     ],

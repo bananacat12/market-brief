@@ -294,6 +294,16 @@
     "title": "Thuế quan không phải yếu tố chi phối xuất khẩu, FDI và chứng khoán Việt Nam",
     "url": "https://vneconomy.vn/thue-quan-khong-phai-yeu-to-chi-phoi-xuat-khau-fdi-va-chung-khoan-viet-nam.htm"
   },
+  "https://vneconomy.vn/vn-index-dao-chieu-hoi-tu-day-1600-diem-co-phieu-chung-khoan-dan-nhip.htm": {
+    "market": "vn",
+    "published_at": "2026-12-22T08:31:45+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Một nhịp “dúi” mạnh trong khoảng 13 phút đầu phiên chiều nay đã khiến VN-Index thủng mốc 1600 điểm, về 1593,94 điểm.",
+    "summary_checked_at": "2026-12-22T09:00:39+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+    "url": "https://vneconomy.vn/vn-index-dao-chieu-hoi-tu-day-1600-diem-co-phieu-chung-khoan-dan-nhip.htm"
+  },
   "https://vneconomy.vn/vn-index-du-bao-kiem-dinh-day-1625-diem-trong-tuan-toi.htm": {
     "market": "vn",
     "published_at": "2026-12-20T03:27:13+00:00",
@@ -383,6 +393,14 @@
     "summary_to_recheck": "Bên cạnh sàn giao dịch tuân thủ, thị trường carbon tự nguyện đã hình thành, với sự hỗ trợ của Ngân hàng Thế giới (WB).",
     "title": "'Thị trường carbon đang tập dượt như chứng khoán giai đoạn đầu'",
     "url": "https://vnexpress.net/thi-truong-carbon-dang-tap-duot-nhu-chung-khoan-giai-doan-dau-5156969.html"
+  },
+  "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html": {
+    "market": "vn",
+    "published_at": "2026-12-22T08:43:23+00:00",
+    "publisher": "VnExpress",
+    "summary_retry_at": "2026-12-22T15:00:39+00:00",
+    "title": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+    "url": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html"
   },
   "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html": {
     "market": "vn",
