@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-22T05:00:40+00:00",
+  "updated_at": "2026-12-22T05:30:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm",
+        "url": "https://vneconomy.vn/co-phieu-tru-ep-vn-index-roi-sat-moc-1600-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-22T05:05:23+00:00",
+        "summary": "Các cổ phiếu vốn hóa lớn nhanh chóng tạo sức ép mạnh, đẩy VN-Index lẫn rất nhiều cổ phiếu khác từ từ trượt dốc dần.",
+        "tickers": []
+      },
       {
         "title": "Dự báo 2027: Lợi nhuận doanh nghiệp tăng 13,1%, VN-Index có thể quay lại 1900 điểm trong nửa cuối năm",
         "url": "https://vneconomy.vn/du-bao-2027-loi-nhuan-doanh-nghiep-tang-131-vn-index-co-the-quay-lai-1900-diem-trong-nua-cuoi-nam.htm",
@@ -135,15 +144,6 @@
         "market": "vn",
         "published_at": "2026-12-19T01:32:18+00:00",
         "summary": "Các sản phẩm đầu tư ngày càng đa dạng, hệ thống tổ chức và vận hành thị trường từng bước được hoàn thiện.",
-        "tickers": []
-      },
-      {
-        "title": "Thuế quan không phải yếu tố chi phối xuất khẩu, FDI và chứng khoán Việt Nam",
-        "url": "https://vneconomy.vn/thue-quan-khong-phai-yeu-to-chi-phoi-xuat-khau-fdi-va-chung-khoan-viet-nam.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-19T00:00:00+00:00",
-        "summary": "Việt Nam cần làm gì để biến thỏa thuận này thành lợi thế lâu dài trong thu hút FDI?",
         "tickers": []
       }
     ],
