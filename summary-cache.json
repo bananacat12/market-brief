@@ -29,6 +29,16 @@
     "title": "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm",
     "url": "https://vneconomy.vn/ap-luc-ban-thao-tang-vot-vn-index-tim-ve-day-1600-diem.htm"
   },
+  "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quanh-1600-diem.htm": {
+    "market": "vn",
+    "published_at": "2026-12-22T09:20:48+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Một đợt bắt đáy chiều nay đã tạo hiệu quả phục hồi giá khá tốt.",
+    "summary_checked_at": "2026-12-22T12:00:38+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+    "url": "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quanh-1600-diem.htm"
+  },
   "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quay-1600-diem.htm": {
     "market": "vn",
     "published_at": "2026-12-22T09:20:48+00:00",
@@ -36,6 +46,7 @@
     "summary": "Một đợt bắt đáy chiều nay đã tạo hiệu quả phục hồi giá khá tốt.",
     "summary_checked_at": "2026-12-22T09:30:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
+    "tickers": [],
     "title": "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
     "url": "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quay-1600-diem.htm"
   },
