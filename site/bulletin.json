@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-22T09:00:39+00:00",
+  "updated_at": "2026-12-22T09:30:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
+        "url": "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quay-1600-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-22T09:20:48+00:00",
+        "summary": "Một đợt bắt đáy chiều nay đã tạo hiệu quả phục hồi giá khá tốt.",
+        "tickers": []
+      },
       {
         "title": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
         "url": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html",
@@ -136,15 +145,6 @@
         "published_at": "2026-12-21T04:01:15+00:00",
         "summary": "Tính từ cuối tháng 8, VN-Index đã mất gần 190 điểm, tương đương hơn 10%.",
         "tickers": []
-      },
-      {
-        "title": "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam",
-        "url": "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-20T07:10:38+00:00",
-        "summary": null,
-        "tickers": []
       }
     ],
     "us": [
@@ -192,7 +192,7 @@
         "publisher": "VnExpress",
         "market": "us",
         "published_at": "2026-12-18T01:01:14+00:00",
-        "summary": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
+        "summary": null,
         "tickers": []
       },
       {
