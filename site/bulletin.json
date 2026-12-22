@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-12-22T21:30:41+00:00",
-  "unavailable": [],
+  "updated_at": "2026-12-22T22:00:40+00:00",
+  "unavailable": [
+    "https://vnexpress.net/rss/kinh-doanh.rss"
+  ],
   "articles": {
     "vn": [
       {
