@@ -74,7 +74,7 @@
     "published_at": "2026-12-21T07:27:26+00:00",
     "publisher": "VnEconomy",
     "summary": "Một trong những nội dung đang được nghiên cứu là kéo dài thời gian giao dịch, trước mắt là triển khai giao dịch xuyên trưa.",
-    "summary_checked_at": "2026-12-22T02:00:38+00:00",
+    "summary_checked_at": "2026-12-22T08:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chủ tịch VSDC: Cần chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
     "url": "https://vneconomy.vn/chu-tich-vsdc-can-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-giam-ap-luc-cho-ngan-hang.htm"
@@ -97,7 +97,7 @@
     "published_at": "2026-12-22T01:56:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones tăng 225,20 điểm, tương đương tăng 0,45%, đạt 49.799,83 điểm.",
-    "summary_checked_at": "2026-12-22T02:00:38+00:00",
+    "summary_checked_at": "2026-12-22T08:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên",
     "url": "https://vneconomy.vn/chung-khoan-my-tang-bon-phien-lien-tiep-gia-dau-giu-da-di-len.htm"
@@ -117,7 +117,7 @@
     "published_at": "2026-12-22T01:41:25+00:00",
     "publisher": "VnEconomy",
     "summary": "Theo tờ báo Financial Times, thị trường chứng hoán Mỹ hiện đứng giữa hai luồng tín hiệu trái chiều.",
-    "summary_checked_at": "2026-12-22T02:00:38+00:00",
+    "summary_checked_at": "2026-12-22T08:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Cổ phiếu công nghệ Mỹ đã thực sự thoát hiểm hay chưa?",
     "url": "https://vneconomy.vn/co-phieu-cong-nghe-my-da-thuc-su-thoat-hiem-hay-chua.htm"
@@ -329,7 +329,6 @@
     "published_at": "2026-12-19T17:13:43+00:00",
     "publisher": "VnExpress",
     "summary_retry_at": "2026-12-22T09:00:52+00:00",
-    "tickers": [],
     "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
     "url": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html"
   },
@@ -340,7 +339,6 @@
     "summary": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
     "summary_checked_at": "2026-12-22T03:00:52+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
-    "tickers": [],
     "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
     "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html"
   },
@@ -352,7 +350,6 @@
     "summary_checked_at": "2026-12-22T07:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "VN-Index là chỉ số phản ánh biến động giá các cổ phiếu niêm yết trên HoSE, được tính theo phương pháp vốn hóa thị trường.",
-    "tickers": [],
     "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
     "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html"
   },
@@ -395,7 +392,6 @@
     "summary_checked_at": "2026-12-22T05:00:40+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "VN-Index mất gần 25 điểm khi đóng cửa, chốt phiên tại 1.618 điểm, thấp nhất trong gần 9 tháng qua.",
-    "tickers": [],
     "title": "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
     "url": "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html"
   }
