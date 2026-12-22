@@ -86,6 +86,9 @@
     "summary": "Cổ phiếu Nvidia giảm hơn 3%, chạm mức thấp nhất mới trong năm và gây áp lực lên chỉ số Dow Jones.",
     "summary_checked_at": "2026-12-22T03:00:52+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
+    "tickers": [
+      "us:NVDA"
+    ],
     "title": "Chứng khoán Mỹ sụt mạnh vì cổ phiếu Nvidia tiếp tục bị xả, giá dầu thô thấp nhất 4 tháng",
     "url": "https://vneconomy.vn/chung-khoan-my-sut-manh-vi-co-phieu-nvidia-tiep-tuc-bi-xa-gia-dau-tho-thap-nhat-4-thang.htm"
   },
@@ -159,6 +162,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dow Jones hồi phục sau chuỗi 5 phiên giảm liên tiếp, giá dầu tăng 3%",
     "url": "https://vneconomy.vn/dow-jones-hoi-phuc-sau-chuoi-5-phien-giam-lien-tiep-gia-dau-tang-3.htm"
+  },
+  "https://vneconomy.vn/du-bao-2027-loi-nhuan-doanh-nghiep-tang-131-vn-index-co-the-quay-lai-1900-diem-trong-nua-cuoi-nam.htm": {
+    "market": "vn",
+    "published_at": "2026-12-22T03:28:50+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Thanh khoản thấp sẽ khiến VN-Index tiếp tục dao động trong khoảng 1650–1750 điểm trong những tháng đầu năm.",
+    "summary_checked_at": "2026-12-22T03:30:39+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Dự báo 2027: Lợi nhuận doanh nghiệp tăng 13,1%, VN-Index có thể quay lại 1900 điểm trong nửa cuối năm",
+    "url": "https://vneconomy.vn/du-bao-2027-loi-nhuan-doanh-nghiep-tang-131-vn-index-co-the-quay-lai-1900-diem-trong-nua-cuoi-nam.htm"
   },
   "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm": {
     "market": "vn",

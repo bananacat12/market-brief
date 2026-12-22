@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-22T03:00:52+00:00",
+  "updated_at": "2026-12-22T03:30:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Dự báo 2027: Lợi nhuận doanh nghiệp tăng 13,1%, VN-Index có thể quay lại 1900 điểm trong nửa cuối năm",
+        "url": "https://vneconomy.vn/du-bao-2027-loi-nhuan-doanh-nghiep-tang-131-vn-index-co-the-quay-lai-1900-diem-trong-nua-cuoi-nam.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-22T03:28:50+00:00",
+        "summary": "Thanh khoản thấp sẽ khiến VN-Index tiếp tục dao động trong khoảng 1650–1750 điểm trong những tháng đầu năm.",
+        "tickers": []
+      },
       {
         "title": "Cổ phiếu công nghệ Mỹ đã thực sự thoát hiểm hay chưa?",
         "url": "https://vneconomy.vn/co-phieu-cong-nghe-my-da-thuc-su-thoat-hiem-hay-chua.htm",
@@ -135,15 +144,6 @@
         "market": "vn",
         "published_at": "2026-12-19T00:00:00+00:00",
         "summary": "Việt Nam cần làm gì để biến thỏa thuận này thành lợi thế lâu dài trong thu hút FDI?",
-        "tickers": []
-      },
-      {
-        "title": "Khối ngoại bất ngờ mua ròng 142 tỷ đồng phiên cuối tuần",
-        "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong-142-ty-dong-phien-cuoi-tuan.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-18T13:37:39+00:00",
-        "summary": "Mặc dù VN-Index kết phiên cuối tuần chỉ giảm nhẹ 0,32% (-5,3 điểm), độ rộng thị trường vẫn cho thấy sắc đỏ vượt trội.",
         "tickers": []
       }
     ],
