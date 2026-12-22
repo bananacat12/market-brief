@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-22T16:00:43+00:00",
+  "updated_at": "2026-12-22T16:30:43+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Khối ngoại gây ấn tượng khi bất ngờ mua ròng gần 400 tỷ",
+        "url": "https://vneconomy.vn/khoi-ngoai-gay-an-tuong-khi-bat-ngo-mua-rong-gan-400-ty.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-22T16:24:43+00:00",
+        "summary": "MBB, VPB, FPT, DMX, KLB, MWG và SSI cũng nằm trong nhóm hỗ trợ chỉ số.",
+        "tickers": []
+      },
+      {
+        "title": "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+        "url": "https://vneconomy.vn/vn-index-phuc-hoi-nhe-huong-toi-vung-1635-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-22T16:24:29+00:00",
+        "summary": "Kết phiên ngày 22/12, VN-Index tăng 0,93 điểm, đóng cửa tại 1619,59 điểm.",
+        "tickers": []
+      },
+      {
+        "title": "Ngày mai, 23/12/2026, là ngày giao dịch cuối cùng tại sàn HNX của 299 cổ phiếu",
+        "url": "https://vneconomy.vn/ngay-mai-23122026-la-ngay-giao-dich-cuoi-cung-tai-san-hnx-cua-299-co-phieu.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-22T14:23:22+00:00",
+        "summary": "Việc chuyển niêm yết được triển khai theo lộ trình phân định lại thị trường giao dịch chứng khoán.",
+        "tickers": []
+      },
       {
         "title": "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
         "url": "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quanh-1600-diem.htm",
@@ -116,33 +143,6 @@
         "publisher": "VnExpress",
         "market": "vn",
         "published_at": "2026-12-21T09:06:16+00:00",
-        "summary": null,
-        "tickers": []
-      },
-      {
-        "title": "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm",
-        "url": "https://vneconomy.vn/ap-luc-ban-thao-tang-vot-vn-index-tim-ve-day-1600-diem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-21T08:27:21+00:00",
-        "summary": "VN-Index đóng cửa giảm 1,5% tương đương để mất 24,67 điểm, rơi xuống mức 1618,66 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Chủ tịch VSDC: Cần chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
-        "url": "https://vneconomy.vn/chu-tich-vsdc-can-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-giam-ap-luc-cho-ngan-hang.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-21T07:27:26+00:00",
-        "summary": "Một trong những nội dung đang được nghiên cứu là kéo dài thời gian giao dịch, trước mắt là triển khai giao dịch xuyên trưa.",
-        "tickers": []
-      },
-      {
-        "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
-        "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-21T05:02:25+00:00",
         "summary": null,
         "tickers": []
       }
