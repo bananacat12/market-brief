@@ -309,7 +309,6 @@
     "published_at": "2026-12-19T17:13:43+00:00",
     "publisher": "VnExpress",
     "summary_retry_at": "2026-12-22T09:00:52+00:00",
-    "tickers": [],
     "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
     "url": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html"
   },
@@ -320,7 +319,6 @@
     "summary": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
     "summary_checked_at": "2026-12-22T03:00:52+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
-    "tickers": [],
     "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
     "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html"
   },
@@ -332,7 +330,6 @@
     "summary_checked_at": "2026-12-22T00:30:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "VN-Index là chỉ số phản ánh biến động giá các cổ phiếu niêm yết trên HoSE, được tính theo phương pháp vốn hóa thị trường.",
-    "tickers": [],
     "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
     "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html"
   },
@@ -375,7 +372,6 @@
     "summary_checked_at": "2026-12-21T23:00:40+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "VN-Index mất gần 25 điểm khi đóng cửa, chốt phiên tại 1.618 điểm, thấp nhất trong gần 9 tháng qua.",
-    "tickers": [],
     "title": "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
     "url": "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html"
   }
