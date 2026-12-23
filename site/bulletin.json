@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-23T00:00:39+00:00",
+  "updated_at": "2026-12-23T00:30:59+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG",
+        "url": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-22T23:05:42+00:00",
+        "tickers": []
+      },
       {
         "title": "Khối ngoại gây ấn tượng khi bất ngờ mua ròng gần 400 tỷ",
         "url": "https://vneconomy.vn/khoi-ngoai-gay-an-tuong-khi-bat-ngo-mua-rong-gan-400-ty.htm",
@@ -135,15 +143,6 @@
         "market": "vn",
         "published_at": "2026-12-21T09:25:44+00:00",
         "summary": "Ngay cả khi VIC được kéo lên phút chót cũng không thể xoay chuyển cục diện.",
-        "tickers": []
-      },
-      {
-        "title": "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
-        "url": "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-21T09:06:16+00:00",
-        "summary": null,
         "tickers": []
       }
     ],
