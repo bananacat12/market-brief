@@ -312,6 +312,9 @@
     "summary": "Phiên ngày thứ Năm (16/12), cổ phiếu Nvidia phục hồi 3,4%, đạt mức hơn 123 USD/cổ phiếu.",
     "summary_checked_at": "2026-12-23T03:30:56+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
+    "tickers": [
+      "us:NVDA"
+    ],
     "title": "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng",
     "url": "https://vneconomy.vn/nvidia-mat-gan-mot-nua-gia-tri-von-hoa-thi-truong-chi-sau-hon-hai-thang.htm"
   },
@@ -479,7 +482,7 @@
     "market": "vn",
     "published_at": "2026-12-22T23:05:42+00:00",
     "publisher": "VnExpress",
-    "summary_retry_at": "2026-12-23T06:30:59+00:00",
+    "summary_retry_at": "2026-12-23T13:00:44+00:00",
     "title": "Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG",
     "url": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html"
   },
