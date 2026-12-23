@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:30:35+00:00",
+  "updated_at": "2026-12-23T02:00:36+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -235,17 +235,6 @@
         "published_at": "2026-12-16T03:19:02+00:00",
         "summary": "Dow Jones giảm 3,5% so với tuần trước, S&P 500 giảm 3,2% và Nasdaq giảm 2,5%.",
         "tickers": []
-      },
-      {
-        "title": "Chứng khoán Mỹ sụt mạnh vì cổ phiếu Nvidia tiếp tục bị xả, giá dầu thô thấp nhất 4 tháng",
-        "url": "https://vneconomy.vn/chung-khoan-my-sut-manh-vi-co-phieu-nvidia-tiep-tuc-bi-xa-gia-dau-tho-thap-nhat-4-thang.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-16T01:42:54+00:00",
-        "summary": "Cổ phiếu Nvidia giảm hơn 3%, chạm mức thấp nhất mới trong năm và gây áp lực lên chỉ số Dow Jones.",
-        "tickers": [
-          "us:NVDA"
-        ]
       }
     ]
   }
