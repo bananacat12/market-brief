@@ -80,6 +80,16 @@
     "title": "Cả chứng khoán Mỹ và giá dầu cùng tăng mạnh tuần này",
     "url": "https://vneconomy.vn/ca-chung-khoan-my-va-gia-dau-cung-tang-manh-tuan-nay-1311033.htm"
   },
+  "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm": {
+    "market": "vn",
+    "published_at": "2026-12-23T02:58:28+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Quan điểm của quỹ về triển vọng lợi nhuận HVN tích cực hơn so với số liệu do nhóm phân tích đưa ra.",
+    "summary_checked_at": "2026-12-23T03:00:37+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "\"Cá mập\" Pyn Elite Fund: Nhiều cổ phiếu định giá rất rẻ, P/E 3-4 lần nhưng vẫn có thể giảm thêm",
+    "url": "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm"
+  },
   "https://vneconomy.vn/cac-nghi-si-quoc-hoi-my-dang-nam-bao-nhieu-co-phieu-nvidia.htm": {
     "market": "us",
     "published_at": "2026-12-19T01:32:35+00:00",
@@ -201,6 +211,7 @@
     "summary": "Chỉ số Dow Jones tăng 202,91 điểm, tương đương tăng 0,43%, đạt 47.916,42 điểm.",
     "summary_checked_at": "2026-12-22T21:30:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
+    "tickers": [],
     "title": "Dow Jones hồi phục sau chuỗi 5 phiên giảm liên tiếp, giá dầu tăng 3%",
     "url": "https://vneconomy.vn/dow-jones-hoi-phuc-sau-chuoi-5-phien-giam-lien-tiep-gia-dau-tang-3.htm"
   },
@@ -426,6 +437,14 @@
     "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
     "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html"
   },
+  "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html": {
+    "market": "vn",
+    "published_at": "2026-12-23T02:00:00+00:00",
+    "publisher": "VnExpress",
+    "summary_retry_at": "2026-12-23T09:00:37+00:00",
+    "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+    "url": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html"
+  },
   "https://vnexpress.net/mac-ket-vi-trung-binh-gia-co-phieu-5157395.html": {
     "market": "vn",
     "published_at": "2026-12-17T23:00:00+00:00",
@@ -452,7 +471,6 @@
     "published_at": "2026-12-22T23:05:42+00:00",
     "publisher": "VnExpress",
     "summary_retry_at": "2026-12-23T06:30:59+00:00",
-    "tickers": [],
     "title": "Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG",
     "url": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html"
   },
@@ -471,7 +489,6 @@
     "published_at": "2026-12-22T08:43:23+00:00",
     "publisher": "VnExpress",
     "summary_retry_at": "2026-12-23T03:30:41+00:00",
-    "tickers": [],
     "title": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
     "url": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html"
   },

@@ -1,10 +1,25 @@
 {
-  "updated_at": "2026-12-23T02:30:39+00:00",
-  "unavailable": [
-    "https://vnexpress.net/rss/kinh-doanh.rss"
-  ],
+  "updated_at": "2026-12-23T03:00:37+00:00",
+  "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "\"Cá mập\" Pyn Elite Fund: Nhiều cổ phiếu định giá rất rẻ, P/E 3-4 lần nhưng vẫn có thể giảm thêm",
+        "url": "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-23T02:58:28+00:00",
+        "summary": "Quan điểm của quỹ về triển vọng lợi nhuận HVN tích cực hơn so với số liệu do nhóm phân tích đưa ra.",
+        "tickers": []
+      },
+      {
+        "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
+        "url": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-23T02:00:00+00:00",
+        "tickers": []
+      },
       {
         "title": "Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG",
         "url": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
@@ -127,24 +142,6 @@
         "market": "vn",
         "published_at": "2026-12-21T14:38:25+00:00",
         "summary": "VN-Index tiếp tục chịu áp lực bán trong suốt phiên, có lúc chỉ số đánh mất hơn 30 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Năm 2026 tiền mặt là vua, quỹ đầu tư \"khoe\" thắng VN-Index nhờ mang tiền đi gửi tiết kiệm",
-        "url": "https://vneconomy.vn/nam-2026-tien-mat-la-vua-quy-dau-tu-khoe-thang-vn-index-nho-mang-tien-di-gui-tiet-kiem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-21T12:39:35+00:00",
-        "summary": "DCBA đang duy trì danh mục kết hợp giữa cổ phiếu và tài sản thu nhập cố định.",
-        "tickers": []
-      },
-      {
-        "title": "Blog chứng khoán: Nguy cơ phá đáy",
-        "url": "https://vneconomy.vn/blog-chung-khoan-nguy-co-pha-day.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-21T09:25:44+00:00",
-        "summary": "Ngay cả khi VIC được kéo lên phút chót cũng không thể xoay chuyển cục diện.",
         "tickers": []
       }
     ],
