@@ -1247,6 +1247,407 @@
     };
   }
 
+  const WATCHLIST_KEY = "market-brief:watchlist";
+  const WATCHLIST_VERSION = 1;
+  const MAX_WATCHLIST_ITEMS = 50;
+  const WATCHLIST_KEY_RE = /^(vn|us):([a-z0-9]{1,6})$/i;
+
+  function normalizeWatchlistKey(raw) {
+    if (typeof raw !== "string") {
+      return null;
+    }
+    const match = WATCHLIST_KEY_RE.exec(raw.trim());
+    if (!match) {
+      return null;
+    }
+    const market = match[1].toLowerCase();
+    const symbol = match[2].toUpperCase();
+    if (!VALID_MARKETS.has(market) || !SYMBOL_RE.test(symbol)) {
+      return null;
+    }
+    return `${market}:${symbol}`;
+  }
+
+  function dedupeWatchlistKeys(rawKeys) {
+    if (!Array.isArray(rawKeys)) {
+      return [];
+    }
+    const seen = new Set();
+    const result = [];
+    for (const raw of rawKeys) {
+      const normalized = normalizeWatchlistKey(raw);
+      if (!normalized || seen.has(normalized)) {
+        continue;
+      }
+      seen.add(normalized);
+      result.push(normalized);
+      if (result.length >= MAX_WATCHLIST_ITEMS) {
+        break;
+      }
+    }
+    return result;
+  }
+
+  function getSafeLocalStorage(targetWindow) {
+    const win =
+      targetWindow !== undefined
+        ? targetWindow
+        : typeof window !== "undefined"
+          ? window
+          : null;
+    if (!win) {
+      return null;
+    }
+    try {
+      const store = win.localStorage;
+      if (
+        !store ||
+        typeof store.getItem !== "function" ||
+        typeof store.setItem !== "function"
+      ) {
+        return null;
+      }
+      return store;
+    } catch (_err) {
+      return null;
+    }
+  }
+
+  function classifyStorageError(err) {
+    if (err && (err.name === "QuotaExceededError" || err.code === 22 || err.code === 1014)) {
+      return "quota_exceeded";
+    }
+    if (err && (err.name === "SecurityError" || err.code === 18)) {
+      return "storage_blocked";
+    }
+    return "write_error";
+  }
+
+  function isPlainObject(value) {
+    return Boolean(value) && typeof value === "object" && !Array.isArray(value);
+  }
+
+  function readWatchlist(storage) {
+    if (
+      !storage ||
+      typeof storage.getItem !== "function"
+    ) {
+      return {
+        keys: [],
+        storageAvailable: false,
+        corrupted: false,
+        errorType: "read_error",
+        errorMessage:
+          "Trình duyệt đang chặn hoặc không hỗ trợ đọc dữ liệu cục bộ (localStorage). Danh sách theo dõi tạm chưa thể tải.",
+        rawValue: null,
+      };
+    }
+
+    let rawValue;
+    try {
+      rawValue = storage.getItem(WATCHLIST_KEY);
+    } catch (_err) {
+      return {
+        keys: [],
+        storageAvailable: false,
+        corrupted: false,
+        errorType: "read_error",
+        errorMessage:
+          "Không thể đọc danh sách theo dõi từ trình duyệt (localStorage bị chặn hoặc gặp lỗi đọc).",
+        rawValue: null,
+      };
+    }
+
+    if (rawValue === null || rawValue === undefined || rawValue === "") {
+      return {
+        keys: [],
+        storageAvailable: true,
+        corrupted: false,
+        errorType: null,
+        errorMessage: null,
+        rawValue: rawValue === undefined ? null : rawValue,
+      };
+    }
+
+    let parsed;
+    try {
+      parsed = JSON.parse(rawValue);
+    } catch (_err) {
+      return {
+        keys: [],
+        storageAvailable: true,
+        corrupted: true,
+        errorType: "corrupted_data",
+        errorMessage:
+          "Dữ liệu danh sách theo dõi bị hỏng (JSON không hợp lệ). Dữ liệu gốc vẫn được giữ nguyên; bấm “Đặt lại danh sách” nếu bạn muốn tạo danh sách mới.",
+        rawValue,
+      };
+    }
+
+    if (!isPlainObject(parsed)) {
+      return {
+        keys: [],
+        storageAvailable: true,
+        corrupted: true,
+        errorType: "corrupted_data",
+        errorMessage:
+          "Dữ liệu danh sách theo dõi sai định dạng (schema không hợp lệ). Dữ liệu gốc vẫn được giữ nguyên; bấm “Đặt lại danh sách” nếu bạn muốn tạo danh sách mới.",
+        rawValue,
+      };
+    }
+
+    if (parsed.version !== WATCHLIST_VERSION) {
+      return {
+        keys: [],
+        storageAvailable: true,
+        corrupted: true,
+        errorType: "unsupported_version",
+        errorMessage: `Dữ liệu danh sách theo dõi dùng phiên bản chưa hỗ trợ (${String(parsed.version)}). Dữ liệu gốc vẫn được giữ nguyên; bấm “Đặt lại danh sách” nếu bạn muốn tạo danh sách mới.`,
+        rawValue,
+      };
+    }
+
+    if (!Array.isArray(parsed.keys)) {
+      return {
+        keys: [],
+        storageAvailable: true,
+        corrupted: true,
+        errorType: "corrupted_data",
+        errorMessage:
+          "Dữ liệu danh sách theo dõi thiếu mảng mã hợp lệ. Dữ liệu gốc vẫn được giữ nguyên; bấm “Đặt lại danh sách” nếu bạn muốn tạo danh sách mới.",
+        rawValue,
+      };
+    }
+
+    return {
+      keys: dedupeWatchlistKeys(parsed.keys),
+      storageAvailable: true,
+      corrupted: false,
+      errorType: null,
+      errorMessage: null,
+      rawValue,
+    };
+  }
+
+  function writeWatchlist(storage, keys) {
+    const normalized = dedupeWatchlistKeys(keys);
+    if (!storage || typeof storage.setItem !== "function") {
+      return {
+        ok: false,
+        keys: normalized,
+        errorType: "write_error",
+        errorReason: "storage_blocked",
+        errorMessage:
+          "Thao tác chưa được lưu vì trình duyệt đang chặn lưu cục bộ (localStorage). Danh sách đã lưu trước đó vẫn giữ nguyên.",
+      };
+    }
+
+    const payload = JSON.stringify({
+      version: WATCHLIST_VERSION,
+      keys: normalized,
+      updatedAt: new Date().toISOString(),
+    });
+
+    try {
+      storage.setItem(WATCHLIST_KEY, payload);
+      return {
+        ok: true,
+        keys: normalized,
+        errorType: null,
+        errorReason: null,
+        errorMessage: null,
+      };
+    } catch (err) {
+      const reason = classifyStorageError(err);
+      const message =
+        reason === "quota_exceeded"
+          ? "Thao tác chưa được lưu vì bộ nhớ cục bộ (localStorage) đã đầy. Danh sách đã lưu trước đó vẫn giữ nguyên."
+          : "Thao tác chưa được lưu vì không thể ghi vào bộ nhớ cục bộ (localStorage). Danh sách đã lưu trước đó vẫn giữ nguyên.";
+      return {
+        ok: false,
+        keys: normalized,
+        errorType: "write_error",
+        errorReason: reason,
+        errorMessage: message,
+      };
+    }
+  }
+
+  function selectWatchlistArticles(allArticles, watchedKeys, snapshotUpdatedAt, nowDate) {
+    const normalizedWatched = dedupeWatchlistKeys(watchedKeys);
+    const watchedSet = new Set(normalizedWatched);
+    const list = Array.isArray(allArticles) ? allArticles : [];
+    const nowMs = parseValidTimestamp(nowDate) ?? Date.now();
+    const snapshotMs = parseValidTimestamp(snapshotUpdatedAt);
+    const snapshotKnown = snapshotMs !== null;
+    const windowEndMs = snapshotKnown ? snapshotMs : nowMs;
+    const windowStartMs = windowEndMs - MAX_WINDOW_DAYS * DAY_MS;
+
+    if (watchedSet.size === 0) {
+      return {
+        items: [],
+        matchedKeySet: new Set(),
+        windowStartMs,
+        windowEndMs,
+        snapshotMs,
+        snapshotKnown,
+        snapshotLine: formatSnapshotLine(snapshotMs),
+        allMissingTickers: false,
+      };
+    }
+
+    const allMissingTickers =
+      list.length > 0 && list.every((item) => !item || !Array.isArray(item.tickers));
+
+    const byUrl = new Map();
+    const matchedKeySet = new Set();
+
+    for (const item of list) {
+      if (!item || !Array.isArray(item.tickers)) {
+        continue;
+      }
+      const matchedKeys = [];
+      for (const rawKey of item.tickers) {
+        const key = normalizeWatchlistKey(rawKey);
+        if (key && watchedSet.has(key) && !matchedKeys.includes(key)) {
+          matchedKeys.push(key);
+        }
+      }
+      if (matchedKeys.length === 0) {
+        continue;
+      }
+      const safeUrl = sanitizeHttpUrl(item.url);
+      if (!safeUrl) {
+        continue;
+      }
+      const publishedMs = parseValidTimestamp(item.published_at);
+      if (publishedMs === null || publishedMs < windowStartMs || publishedMs > windowEndMs) {
+        continue;
+      }
+      for (const key of matchedKeys) {
+        matchedKeySet.add(key);
+      }
+      const rawSummary = typeof item.summary === "string" ? item.summary.trim() : "";
+      if (byUrl.has(safeUrl)) {
+        const existing = byUrl.get(safeUrl);
+        for (const key of matchedKeys) {
+          if (!existing.matchedKeys.includes(key)) {
+            existing.matchedKeys.push(key);
+          }
+        }
+        if (!existing.summary && rawSummary.length > 0) {
+          existing.summary = rawSummary;
+        }
+        continue;
+      }
+      byUrl.set(safeUrl, {
+        title: String(item.title || "").trim() || safeUrl,
+        publisher: String(item.publisher || "").trim() || "Không rõ nguồn",
+        published_at: item.published_at,
+        publishedMs,
+        safeUrl,
+        summary: rawSummary.length > 0 ? rawSummary : null,
+        matchedKeys,
+      });
+    }
+
+    const items = Array.from(byUrl.values()).sort((a, b) => {
+      if (b.publishedMs !== a.publishedMs) {
+        return b.publishedMs - a.publishedMs;
+      }
+      return a.safeUrl.localeCompare(b.safeUrl);
+    });
+
+    return {
+      items,
+      matchedKeySet,
+      windowStartMs,
+      windowEndMs,
+      snapshotMs,
+      snapshotKnown,
+      snapshotLine: formatSnapshotLine(snapshotMs),
+      allMissingTickers,
+    };
+  }
+
+  function resolveWatchlistState(watchlistRead, context) {
+    const keys =
+      watchlistRead && Array.isArray(watchlistRead.keys)
+        ? dedupeWatchlistKeys(watchlistRead.keys)
+        : [];
+    const safeRegistry = context && Array.isArray(context.registry) ? context.registry : [];
+    const allArticles = context && Array.isArray(context.allArticles) ? context.allArticles : [];
+    const snapshotUpdatedAt = context ? context.snapshotUpdatedAt : null;
+    const nowDate = context && context.nowDate !== undefined ? context.nowDate : new Date();
+    const unavailable = context && Array.isArray(context.unavailable) ? context.unavailable : [];
+    const dataLoaded = Boolean(context && context.dataLoaded);
+    const loadError = context ? context.loadError : null;
+
+    const registryByKey = new Map();
+    for (const ticker of safeRegistry) {
+      if (ticker && ticker.key) {
+        registryByKey.set(ticker.key, ticker);
+      }
+    }
+
+    const entries = keys.map((key) => {
+      const [market, symbol] = key.split(":");
+      if (dataLoaded && !loadError) {
+        const ticker = registryByKey.get(key) || null;
+        return {
+          key,
+          market,
+          symbol,
+          ticker,
+          supported: Boolean(ticker),
+          profileUrl: ticker ? buildProfileUrl(ticker) : null,
+        };
+      }
+      return {
+        key,
+        market,
+        symbol,
+        ticker: null,
+        supported: null,
+        profileUrl: buildProfileUrl(market, symbol),
+      };
+    });
+
+    let status;
+    let selected = {
+      items: [],
+      matchedKeySet: new Set(),
+      snapshotMs: parseValidTimestamp(snapshotUpdatedAt),
+      snapshotKnown: parseValidTimestamp(snapshotUpdatedAt) !== null,
+      snapshotLine: formatSnapshotLine(parseValidTimestamp(snapshotUpdatedAt)),
+      allMissingTickers: false,
+    };
+
+    if (loadError) {
+      status = "load_error";
+    } else if (keys.length === 0) {
+      status = "empty";
+    } else if (!dataLoaded) {
+      status = "loading";
+    } else {
+      selected = selectWatchlistArticles(allArticles, keys, snapshotUpdatedAt, nowDate);
+      status = selected.items.length > 0 ? "has_articles" : "watched_no_news";
+    }
+
+    return {
+      status,
+      keys,
+      entries,
+      items: selected.items,
+      matchedKeySet: selected.matchedKeySet,
+      snapshotMs: selected.snapshotMs,
+      snapshotKnown: selected.snapshotKnown,
+      snapshotLine: selected.snapshotLine,
+      allMissingTickers: selected.allMissingTickers,
+      unavailableCount: unavailable.length,
+    };
+  }
+
   const exportedApi = {
     foldText,
     parseValidTimestamp,
@@ -1265,6 +1666,16 @@
     resolveProfileTicker,
     selectProfileArticles,
     buildTickerProfile,
+    WATCHLIST_KEY,
+    WATCHLIST_VERSION,
+    MAX_WATCHLIST_ITEMS,
+    normalizeWatchlistKey,
+    dedupeWatchlistKeys,
+    getSafeLocalStorage,
+    readWatchlist,
+    writeWatchlist,
+    selectWatchlistArticles,
+    resolveWatchlistState,
   };
 
   if (typeof module !== "undefined" && module.exports) {
@@ -1282,6 +1693,11 @@
   const marketsEl = document.getElementById("bulletin-markets");
 
   const profileEl = document.getElementById("ticker-profile");
+
+  const watchlistPanelEl = document.getElementById("watchlist-panel");
+  const watchlistMetaEl = document.getElementById("watchlist-meta");
+  const watchlistFeedbackEl = document.getElementById("watchlist-feedback");
+  const watchlistContentEl = document.getElementById("watchlist-content");
 
   const assistantForm = document.getElementById("assistant-form");
   const assistantInput = document.getElementById("assistant-input");
@@ -1304,6 +1720,9 @@
   let dataLoaded = false;
   let pendingAssistantQuery = null;
   let activeAssistantTickerKey = null;
+  let watchlistState = readWatchlist(getSafeLocalStorage());
+  let watchlistFeedback = null;
+  let watchlistFeedbackIsAlert = false;
   const defaultAssistantPlaceholder = assistantInput ? assistantInput.placeholder || "" : "";
 
   function el(tag, className, text) {
@@ -1321,6 +1740,408 @@
     while (node.firstChild) {
       node.removeChild(node.firstChild);
     }
+  }
+
+  function isWatchedKey(key) {
+    const normalized = normalizeWatchlistKey(key);
+    return Boolean(normalized && watchlistState.keys.includes(normalized));
+  }
+
+  function formatWatchlistLabel(key) {
+    const entry = registry.find((t) => t && t.key === key);
+    if (entry) {
+      return `${entry.symbol} (${entry.exchange})`;
+    }
+    return key;
+  }
+
+  function updateWatchlistToggleButton(btn, key) {
+    const watched = isWatchedKey(key);
+    btn.setAttribute("aria-pressed", watched ? "true" : "false");
+    btn.textContent = watched ? "✓ Đang theo dõi" : "+ Theo dõi";
+    const label = formatWatchlistLabel(key);
+    btn.setAttribute("aria-label", watched ? `Bỏ theo dõi ${label}` : `Theo dõi ${label}`);
+  }
+
+  function createWatchlistButton(tickerOrKey, options) {
+    const key = normalizeWatchlistKey(
+      typeof tickerOrKey === "string" ? tickerOrKey : tickerOrKey && tickerOrKey.key
+    );
+    const btn = el("button", options && options.compact ? "watchlist-toggle watchlist-toggle-compact" : "watchlist-toggle");
+    btn.type = "button";
+    if (options && options.id) {
+      btn.id = options.id;
+    }
+    if (key) {
+      btn.setAttribute("data-watchlist-key", key);
+      updateWatchlistToggleButton(btn, key);
+      btn.addEventListener("click", function () {
+        toggleWatchlistTicker(key);
+      });
+    }
+    return btn;
+  }
+
+  function syncWatchlistButtons() {
+    if (typeof document.querySelectorAll === "function") {
+      const buttons = document.querySelectorAll("[data-watchlist-key]");
+      for (const btn of buttons) {
+        const key = btn.getAttribute("data-watchlist-key");
+        if (key) {
+          updateWatchlistToggleButton(btn, key);
+        }
+      }
+    }
+    const profileBtn =
+      typeof document.getElementById === "function"
+        ? document.getElementById("profile-watchlist-toggle")
+        : null;
+    if (profileBtn && typeof profileBtn.getAttribute === "function") {
+      const key = profileBtn.getAttribute("data-watchlist-key");
+      if (key) {
+        updateWatchlistToggleButton(profileBtn, key);
+      }
+    }
+  }
+
+  function renderProfileWatchlistFeedback() {
+    if (!isProfilePage) {
+      return;
+    }
+    const container =
+      typeof document.getElementById === "function"
+        ? document.getElementById("profile-watchlist-feedback")
+        : null;
+    if (!container) {
+      return;
+    }
+    clearNode(container);
+    const message = watchlistFeedback || (!watchlistState.storageAvailable || watchlistState.corrupted ? watchlistState.errorMessage : null);
+    if (!message) {
+      container.hidden = true;
+      return;
+    }
+    const box = el("div", "search-error watchlist-alert");
+    box.setAttribute("role", watchlistFeedbackIsAlert || watchlistState.corrupted ? "alert" : "status");
+    box.appendChild(el("p", null, message));
+    if (watchlistState.corrupted) {
+      const resetBtn = el("button", "watchlist-reset", "Đặt lại danh sách");
+      resetBtn.type = "button";
+      resetBtn.addEventListener("click", function () {
+        resetWatchlist();
+      });
+      box.appendChild(resetBtn);
+    }
+    container.appendChild(box);
+    container.hidden = false;
+  }
+
+  function buildWatchlistChips(entries) {
+    const registryByKey = new Map();
+    for (const ticker of registry) {
+      if (ticker && ticker.key) {
+        registryByKey.set(ticker.key, ticker);
+      }
+    }
+    const list = el("ul", "watchlist-chips");
+    list.setAttribute("aria-label", "Danh sách mã đang theo dõi");
+    for (const entry of entries) {
+      const li = el(
+        "li",
+        entry.supported === false ? "watchlist-chip-row watchlist-chip-stale" : "watchlist-chip-row"
+      );
+      if (entry.supported === false) {
+        li.appendChild(
+          el("span", "watchlist-chip-stale-label", `${entry.key} · Không còn trong danh mục hỗ trợ`)
+        );
+      } else {
+        const ticker = entry.ticker || registryByKey.get(entry.key);
+        const label = ticker ? `${ticker.symbol} · ${ticker.exchange}` : entry.key;
+        const link = el("a", "ticker-chip", label);
+        link.href = entry.profileUrl || buildProfileUrl(entry.market, entry.symbol);
+        li.appendChild(link);
+      }
+      const removeBtn = el("button", "watchlist-remove", "×");
+      removeBtn.type = "button";
+      removeBtn.setAttribute("data-watchlist-remove", entry.key);
+      removeBtn.setAttribute(
+        "aria-label",
+        entry.supported === false
+          ? `Bỏ ${entry.key} khỏi danh sách`
+          : `Bỏ theo dõi ${formatWatchlistLabel(entry.key)}`
+      );
+      removeBtn.addEventListener("click", function () {
+        removeWatchlistTicker(entry.key);
+      });
+      li.appendChild(removeBtn);
+      list.appendChild(li);
+    }
+    return list;
+  }
+
+  function renderWatchlistPanel() {
+    if (!watchlistPanelEl || !watchlistContentEl) {
+      return;
+    }
+
+    const view = resolveWatchlistState(watchlistState, {
+      registry,
+      allArticles,
+      snapshotUpdatedAt: bulletinUpdatedAt,
+      unavailable: bulletinUnavailable,
+      dataLoaded,
+      loadError,
+      nowDate: new Date(),
+    });
+
+    if (watchlistMetaEl) {
+      if (view.keys.length === 0) {
+        watchlistMetaEl.textContent = "0 mã";
+      } else if (view.status === "has_articles") {
+        watchlistMetaEl.textContent = `${view.keys.length} mã · ${view.items.length} tin trong 7 ngày`;
+      } else {
+        watchlistMetaEl.textContent = `${view.keys.length} mã`;
+      }
+    }
+
+    if (watchlistFeedbackEl) {
+      clearNode(watchlistFeedbackEl);
+      const storageMsg =
+        !watchlistState.storageAvailable || watchlistState.corrupted
+          ? watchlistState.errorMessage
+          : null;
+      const messages = [];
+      if (storageMsg) {
+        messages.push({ text: storageMsg, isResettable: Boolean(watchlistState.corrupted), isAlert: Boolean(watchlistState.corrupted) });
+      }
+      if (watchlistFeedback && watchlistFeedback !== storageMsg) {
+        messages.push({ text: watchlistFeedback, isResettable: false, isAlert: watchlistFeedbackIsAlert });
+      }
+      if (messages.length === 0) {
+        watchlistFeedbackEl.hidden = true;
+      } else {
+        for (const msg of messages) {
+          const box = el("div", "search-error watchlist-alert");
+          box.setAttribute("role", msg.isAlert ? "alert" : "status");
+          box.appendChild(el("p", null, msg.text));
+          if (msg.isResettable) {
+            const resetBtn = el("button", "watchlist-reset", "Đặt lại danh sách");
+            resetBtn.type = "button";
+            resetBtn.addEventListener("click", function () {
+              resetWatchlist();
+            });
+            box.appendChild(resetBtn);
+          }
+          watchlistFeedbackEl.appendChild(box);
+        }
+        watchlistFeedbackEl.hidden = false;
+      }
+    }
+
+    clearNode(watchlistContentEl);
+
+    if (view.status === "load_error") {
+      if (view.entries.length > 0) {
+        watchlistContentEl.appendChild(buildWatchlistChips(view.entries));
+      }
+      const box = el("div", "search-error watchlist-alert");
+      box.setAttribute("role", "alert");
+      box.appendChild(
+        el(
+          "p",
+          null,
+          "Không thể tải dữ liệu bản tin (bulletin.json hoặc tickers.json). Danh sách mã theo dõi vẫn được giữ nguyên."
+        )
+      );
+      const retryBtn = el("button", "search-button", "Thử tải lại");
+      retryBtn.type = "button";
+      retryBtn.addEventListener("click", function () {
+        loadError = null;
+        renderWatchlistPanel();
+        fetchAndInit();
+      });
+      box.appendChild(retryBtn);
+      watchlistContentEl.appendChild(box);
+      return;
+    }
+
+    if (view.status === "empty") {
+      watchlistContentEl.appendChild(
+        el(
+          "p",
+          "empty",
+          "Chưa theo dõi mã nào. Tìm mã ở trên hoặc mở trang hồ sơ cổ phiếu rồi bấm “+ Theo dõi” để xem tin mới tại đây."
+        )
+      );
+      return;
+    }
+
+    watchlistContentEl.appendChild(buildWatchlistChips(view.entries));
+
+    if (view.status === "loading") {
+      watchlistContentEl.appendChild(
+        el("p", "notice", "Đang tải tin mới cho các mã theo dõi...")
+      );
+      return;
+    }
+
+    if (view.snapshotLine) {
+      watchlistContentEl.appendChild(el("p", "watchlist-snapshot", view.snapshotLine));
+    }
+
+    if (view.unavailableCount > 0) {
+      watchlistContentEl.appendChild(
+        el(
+          "p",
+          "notice",
+          "Một số nguồn RSS đang gián đoạn. Danh sách giữ các tin còn trong thời hạn hiển thị."
+        )
+      );
+    }
+
+    if (view.status === "watched_no_news") {
+      watchlistContentEl.appendChild(
+        el(
+          "p",
+          "empty",
+          "Chưa có tin mới trong cửa sổ 7 ngày của bản tin cho các mã bạn đang theo dõi."
+        )
+      );
+      if (view.allMissingTickers) {
+        watchlistContentEl.appendChild(
+          el("p", "notice", "Dữ liệu bản tin hiện tại chưa có thông tin gắn mã.")
+        );
+      }
+      return;
+    }
+
+    const registryByKey = new Map();
+    for (const ticker of registry) {
+      if (ticker && ticker.key) {
+        registryByKey.set(ticker.key, ticker);
+      }
+    }
+
+    const list = el("ul", "stories watchlist-stories");
+    for (const item of view.items) {
+      list.appendChild(
+        buildStoryCard(item, {
+          fullStamp: true,
+          matchedKeys: item.matchedKeys,
+          registryByKey,
+        })
+      );
+    }
+    watchlistContentEl.appendChild(list);
+  }
+
+  function syncWatchlistUI() {
+    syncWatchlistButtons();
+    renderWatchlistPanel();
+    renderProfileWatchlistFeedback();
+  }
+
+  function preserveKeysOnReadError(latest) {
+    return {
+      keys: watchlistState.keys.slice(),
+      storageAvailable: false,
+      corrupted: false,
+      errorType: latest.errorType,
+      errorMessage: latest.errorMessage,
+      rawValue: null,
+    };
+  }
+
+  function mutateWatchlist(mutator) {
+    const storage = getSafeLocalStorage();
+    const latest = readWatchlist(storage);
+
+    if (!latest.storageAvailable) {
+      watchlistState = preserveKeysOnReadError(latest);
+      watchlistFeedback =
+        "Thao tác chưa được lưu vì trình duyệt đang chặn hoặc không đọc được dữ liệu cục bộ (localStorage). Danh sách đã lưu trước đó vẫn giữ nguyên.";
+      watchlistFeedbackIsAlert = true;
+      syncWatchlistUI();
+      return { ok: false, reason: "read_error" };
+    }
+
+    watchlistState = latest;
+
+    if (latest.corrupted) {
+      watchlistFeedback =
+        "Thao tác chưa được lưu để tránh ghi đè dữ liệu gốc đang bị lỗi hoặc chưa hỗ trợ phiên bản. Bấm “Đặt lại danh sách” nếu bạn muốn tạo danh sách mới.";
+      watchlistFeedbackIsAlert = true;
+      syncWatchlistUI();
+      return { ok: false, reason: latest.errorType };
+    }
+
+    const nextKeys = dedupeWatchlistKeys(mutator(latest.keys.slice()));
+    const result = writeWatchlist(storage, nextKeys);
+    if (!result.ok) {
+      watchlistFeedback = result.errorMessage;
+      watchlistFeedbackIsAlert = true;
+      syncWatchlistUI();
+      return { ok: false, reason: result.errorReason };
+    }
+
+    watchlistState = {
+      keys: result.keys,
+      storageAvailable: true,
+      corrupted: false,
+      errorType: null,
+      errorMessage: null,
+      rawValue: null,
+    };
+    watchlistFeedback = null;
+    watchlistFeedbackIsAlert = false;
+    syncWatchlistUI();
+    return { ok: true, keys: result.keys };
+  }
+
+  function toggleWatchlistTicker(rawKey) {
+    const key = normalizeWatchlistKey(rawKey);
+    if (!key) {
+      return { ok: false, reason: "invalid_key" };
+    }
+    return mutateWatchlist(function (keys) {
+      if (keys.includes(key)) {
+        return keys.filter((k) => k !== key);
+      }
+      return [...keys, key];
+    });
+  }
+
+  function removeWatchlistTicker(rawKey) {
+    const key = normalizeWatchlistKey(rawKey);
+    if (!key) {
+      return { ok: false, reason: "invalid_key" };
+    }
+    return mutateWatchlist(function (keys) {
+      return keys.filter((k) => k !== key);
+    });
+  }
+
+  function resetWatchlist() {
+    const storage = getSafeLocalStorage();
+    const result = writeWatchlist(storage, []);
+    if (!result.ok) {
+      watchlistFeedback = result.errorMessage;
+      watchlistFeedbackIsAlert = true;
+      syncWatchlistUI();
+      return { ok: false, reason: result.errorReason };
+    }
+    watchlistState = {
+      keys: [],
+      storageAvailable: true,
+      corrupted: false,
+      errorType: null,
+      errorMessage: null,
+      rawValue: null,
+    };
+    watchlistFeedback = null;
+    watchlistFeedbackIsAlert = false;
+    syncWatchlistUI();
+    return { ok: true, keys: [] };
   }
 
   function loadMarketData() {
@@ -1652,6 +2473,8 @@
 
   function buildStoryCard(item, options) {
     const useFullStamp = Boolean(options && options.fullStamp);
+    const matchedKeys = options && Array.isArray(options.matchedKeys) ? options.matchedKeys : null;
+    const registryByKey = options && options.registryByKey ? options.registryByKey : null;
     const li = el("li", "story");
     const byline = el("p", "byline");
     byline.appendChild(el("span", null, item.publisher || "Không rõ nguồn"));
@@ -1681,6 +2504,25 @@
       li.appendChild(el("p", "story-title-plain", item.title || ""));
     }
 
+    if (matchedKeys && matchedKeys.length > 0) {
+      const chips = el("div", "story-tickers");
+      chips.setAttribute("aria-label", "Mã theo dõi khớp");
+      for (const key of matchedKeys) {
+        const entry = registryByKey ? registryByKey.get(key) : null;
+        if (entry) {
+          const chip = el("a", "ticker-chip", `${entry.symbol} · ${entry.exchange}`);
+          chip.href = buildProfileUrl(entry);
+          chips.appendChild(chip);
+        } else {
+          const [m, s] = key.split(":");
+          const chip = el("a", "ticker-chip", key);
+          chip.href = buildProfileUrl(m, s);
+          chips.appendChild(chip);
+        }
+      }
+      li.appendChild(chips);
+    }
+
     if (typeof item.summary === "string" && item.summary.trim().length > 0) {
       const summary = el("p", "verified-summary");
       summary.appendChild(el("strong", null, "Tóm tắt BARTpho"));
@@ -1706,13 +2548,16 @@
     );
     resultsEl.appendChild(header);
 
+    const actionRow = el("div", "search-profile-actions");
     const profileLink = el(
       "a",
       "search-profile-link",
       `Xem trang hồ sơ ${ticker.symbol} (${ticker.exchange}) →`
     );
     profileLink.href = buildProfileUrl(ticker);
-    resultsEl.appendChild(profileLink);
+    actionRow.appendChild(profileLink);
+    actionRow.appendChild(createWatchlistButton(ticker));
+    resultsEl.appendChild(actionRow);
 
     if (matches.length === 0) {
       resultsEl.appendChild(
@@ -1755,6 +2600,8 @@
         renderTickerArticles(ticker);
       });
       li.appendChild(btn);
+
+      li.appendChild(createWatchlistButton(ticker, { compact: true }));
 
       const profileLink = el("a", "ticker-choice-profile", "Hồ sơ ↗");
       profileLink.href = buildProfileUrl(ticker);
@@ -1933,9 +2780,16 @@
       setActiveAssistantTicker(ticker, true);
     });
     actions.appendChild(askBtn);
+    actions.appendChild(createWatchlistButton(ticker, { id: "profile-watchlist-toggle" }));
     header.appendChild(actions);
 
+    const profileWatchlistFeedback = el("div", "watchlist-feedback");
+    profileWatchlistFeedback.id = "profile-watchlist-feedback";
+    profileWatchlistFeedback.hidden = true;
+    header.appendChild(profileWatchlistFeedback);
+
     profileEl.appendChild(header);
+    renderProfileWatchlistFeedback();
 
     const storiesSection = el("section", "profile-stories-section");
     const storiesHeader = el("header", "profile-stories-header");
@@ -1980,8 +2834,10 @@
   }
 
   function fetchAndInit() {
+    renderWatchlistPanel();
     loadMarketData()
       .then(() => {
+        renderWatchlistPanel();
         if (isHomePage && input.value.trim()) {
           runSearch();
         }
@@ -1996,6 +2852,7 @@
       })
       .catch((err) => {
         loadError = err;
+        renderWatchlistPanel();
         if (isHomePage) {
           renderLoadError();
         }
@@ -2007,6 +2864,19 @@
           renderAssistantLoadError();
         }
       });
+  }
+
+  if (typeof window !== "undefined" && typeof window.addEventListener === "function") {
+    window.addEventListener("storage", function (event) {
+      if (event && event.key !== WATCHLIST_KEY && event.key !== null) {
+        return;
+      }
+      const latest = readWatchlist(getSafeLocalStorage());
+      watchlistState = latest.storageAvailable ? latest : preserveKeysOnReadError(latest);
+      watchlistFeedback = null;
+      watchlistFeedbackIsAlert = false;
+      syncWatchlistUI();
+    });
   }
 
   fetchAndInit();

@@ -195,6 +195,109 @@ h2 { margin: 0; letter-spacing: -.045em; font-size: clamp(1.9rem, 3.8vw, 3rem); 
   white-space: nowrap;
 }
 .ticker-choice-profile:hover { text-decoration: underline; }
+.search-profile-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem .9rem; margin-top: .65rem; }
+.search-profile-actions .search-profile-link { margin-top: 0; }
+.watchlist-toggle {
+  padding: .34rem .72rem;
+  border: 1px solid var(--green);
+  background: white;
+  color: var(--green);
+  font: inherit;
+  font-size: .8rem;
+  font-weight: 700;
+  line-height: 1.25;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.watchlist-toggle:hover { background: var(--faded); }
+.watchlist-toggle[aria-pressed="true"] { background: var(--green); color: white; }
+.watchlist-toggle[aria-pressed="true"]:hover { background: var(--ink); border-color: var(--ink); }
+.watchlist-toggle:focus-visible, .watchlist-remove:focus-visible, .watchlist-reset:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.watchlist-toggle-compact { padding: .26rem .58rem; font-size: .76rem; }
+.profile-actions .watchlist-toggle { padding: .65rem 1.05rem; font-size: .9rem; font-weight: 650; }
+.watchlist-panel {
+  padding-block: 22px;
+  border-bottom: 1px solid var(--rule);
+  scroll-margin-top: 1rem;
+}
+.watchlist-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .4rem 1rem;
+  padding-bottom: .65rem;
+  border-bottom: 1px solid var(--rule);
+}
+.watchlist-title { font-size: clamp(1.35rem, 2.8vw, 1.9rem); letter-spacing: -.03em; margin: 0; }
+.watchlist-meta { color: var(--secondary); font-size: .82rem; }
+.watchlist-feedback { margin-top: .75rem; }
+.watchlist-alert {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem 1rem;
+  margin-top: .75rem;
+}
+.watchlist-alert p { margin: 0; line-height: 1.5; }
+.watchlist-reset {
+  padding: .4rem .8rem;
+  border: 1px solid var(--ink);
+  background: white;
+  color: var(--ink);
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 650;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.watchlist-reset:hover { background: var(--ink); color: white; }
+.watchlist-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  list-style: none;
+  margin: .9rem 0 0;
+  padding: 0;
+}
+.watchlist-chip-row {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1px solid var(--green);
+  background: var(--faded);
+}
+.watchlist-chip-row .ticker-chip { border: 0; background: transparent; padding: .28rem .58rem; }
+.watchlist-chip-stale {
+  border-color: var(--rule);
+  background: white;
+  color: var(--secondary);
+}
+.watchlist-chip-stale-label {
+  display: inline-flex;
+  align-items: center;
+  padding: .28rem .58rem;
+  font-size: .75rem;
+  line-height: 1.25;
+}
+.watchlist-remove {
+  border: 0;
+  border-inline-start: 1px solid var(--rule);
+  background: transparent;
+  color: var(--secondary);
+  font: inherit;
+  font-size: .92rem;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0 .48rem;
+  cursor: pointer;
+}
+.watchlist-remove:hover { background: var(--ink); color: white; }
+.watchlist-snapshot { margin: .7rem 0 0; color: var(--secondary); font-size: .79rem; line-height: 1.45; }
+.watchlist-stories { margin-top: .45rem; }
 .profile-main { padding-block: 24px 56px; }
 .profile-breadcrumb { margin: 0 0 18px; }
 .back-link { color: var(--green); font-size: .88rem; font-weight: 650; text-decoration: none; }
