@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-23T15:34:19+00:00",
+  "updated_at": "2026-12-23T16:00:44+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Khối ngoại quay lại bán ròng",
+        "url": "https://vneconomy.vn/khoi-ngoai-quay-lai-ban-rong.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-23T15:35:36+00:00",
+        "summary": "VN-Index giảm 14 điểm, tương đương 0,86%, trong phiên giao dịch ngày 23/12, lùi sâu hơn sau nhịp hồi phục nhẹ trước đó.",
+        "tickers": []
+      },
       {
         "title": "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
         "url": "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html",
@@ -134,15 +143,6 @@
         "market": "vn",
         "published_at": "2026-12-22T06:55:53+00:00",
         "summary": "Các cổ phiếu khác cũng có giá trị giải ngân đáng chú ý gồm VPB, MSN, VNM, VCB và FPT.",
-        "tickers": []
-      },
-      {
-        "title": "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm",
-        "url": "https://vneconomy.vn/co-phieu-tru-ep-vn-index-roi-sat-moc-1600-diem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-22T05:05:23+00:00",
-        "summary": "Các cổ phiếu vốn hóa lớn nhanh chóng tạo sức ép mạnh, đẩy VN-Index lẫn rất nhiều cổ phiếu khác từ từ trượt dốc dần.",
         "tickers": []
       }
     ],
