@@ -1,10 +1,19 @@
 {
-  "updated_at": "2026-12-23T04:30:39+00:00",
+  "updated_at": "2026-12-23T05:00:40+00:00",
   "unavailable": [
     "https://vnexpress.net/rss/kinh-doanh.rss"
   ],
   "articles": {
     "vn": [
+      {
+        "title": "Sắc đỏ tiếp tục lan rộng, thanh khoản thấp “giật mình”",
+        "url": "https://vneconomy.vn/sac-do-tiep-tuc-lan-rong-thanh-khoan-thap-giat-minh.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-23T04:57:22+00:00",
+        "summary": "VN-Index chốt phiên sáng giảm 0,77% (-12,51 điểm) và rơi xuống mức 1607,08 điểm.",
+        "tickers": []
+      },
       {
         "title": "\"Cá mập\" Pyn Elite Fund: Nhiều cổ phiếu định giá rất rẻ, P/E 3-4 lần nhưng vẫn có thể giảm thêm",
         "url": "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-21T14:39:28+00:00",
         "summary": "Kết phiên ngày 21/12, VN-Index giảm 24,67 điểm, đóng cửa tại 1618,66 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay",
-        "url": "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-21T14:38:25+00:00",
-        "summary": "VN-Index tiếp tục chịu áp lực bán trong suốt phiên, có lúc chỉ số đánh mất hơn 30 điểm.",
         "tickers": []
       }
     ],
