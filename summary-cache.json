@@ -44,7 +44,7 @@
     "published_at": "2026-12-22T09:20:48+00:00",
     "publisher": "VnEconomy",
     "summary": "Một đợt bắt đáy chiều nay đã tạo hiệu quả phục hồi giá khá tốt.",
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "tickers": [],
     "title": "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
@@ -85,7 +85,7 @@
     "published_at": "2026-12-19T02:08:18+00:00",
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,2% cả tuần, S&P 500 tăng 3,3% và Nasdaq tăng 5,5%.",
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Cả chứng khoán Mỹ và giá dầu cùng tăng mạnh tuần này",
     "url": "https://vneconomy.vn/ca-chung-khoan-my-va-gia-dau-cung-tang-manh-tuan-nay-1311033.htm"
@@ -105,7 +105,7 @@
     "published_at": "2026-12-19T01:32:35+00:00",
     "publisher": "VnEconomy",
     "summary": "Tổng giá trị cổ phiếu Nvidia mà nhóm 9 nghị sĩ này kê khai nằm trong khoảng từ 1,5 triệu đến 7 triệu USD.",
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Các nghị sĩ Quốc hội Mỹ đang nắm bao nhiêu cổ phiếu Nvidia?",
     "url": "https://vneconomy.vn/cac-nghi-si-quoc-hoi-my-dang-nam-bao-nhieu-co-phieu-nvidia.htm"
@@ -158,7 +158,7 @@
     "published_at": "2026-12-18T01:23:43+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones tăng 1.057,37 điểm, tương đương tăng 2,21%, đạt 48.973,79 điểm.",
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
     "url": "https://vneconomy.vn/chung-khoan-my-tang-bung-no-nho-co-phieu-cong-nghe-duoc-mua-manh-gia-dau-tang-4.htm"
@@ -219,7 +219,7 @@
     "published_at": "2026-12-17T01:24:27+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones tăng 202,91 điểm, tương đương tăng 0,43%, đạt 47.916,42 điểm.",
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "tickers": [],
     "title": "Dow Jones hồi phục sau chuỗi 5 phiên giảm liên tiếp, giá dầu tăng 3%",
@@ -280,7 +280,7 @@
     "published_at": "2026-12-23T15:35:36+00:00",
     "publisher": "VnEconomy",
     "summary": "VN-Index giảm 14 điểm, tương đương 0,86%, trong phiên giao dịch ngày 23/12, lùi sâu hơn sau nhịp hồi phục nhẹ trước đó.",
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại quay lại bán ròng",
     "url": "https://vneconomy.vn/khoi-ngoai-quay-lai-ban-rong.htm"
@@ -330,7 +330,7 @@
     "published_at": "2026-12-17T03:40:05+00:00",
     "publisher": "VnEconomy",
     "summary": "Phiên ngày thứ Năm (16/12), cổ phiếu Nvidia phục hồi 3,4%, đạt mức hơn 123 USD/cổ phiếu.",
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "tickers": [
       "us:NVDA"
@@ -394,7 +394,7 @@
     "published_at": "2026-12-22T08:31:45+00:00",
     "publisher": "VnEconomy",
     "summary": "Một nhịp “dúi” mạnh trong khoảng 13 phút đầu phiên chiều nay đã khiến VN-Index thủng mốc 1600 điểm, về 1593,94 điểm.",
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
     "url": "https://vneconomy.vn/vn-index-dao-chieu-hoi-tu-day-1600-diem-co-phieu-chung-khoan-dan-nhip.htm"
@@ -454,7 +454,7 @@
     "published_at": "2026-12-23T16:01:25+00:00",
     "publisher": "VnEconomy",
     "summary": "Thị trường không có nhiều cơ hội đầu tư, hầu hết các nhóm ngành vẫn trong xu hướng suy giảm, tích lũy.",
-    "summary_checked_at": "2026-12-23T16:06:42+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Vùng 1600 điểm vẫn đứng vững, thanh khoản thấp là rủi ro",
     "url": "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm"
@@ -480,7 +480,7 @@
     "published_at": "2026-12-18T01:01:14+00:00",
     "publisher": "VnExpress",
     "summary": null,
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
     "tickers": [],
@@ -552,7 +552,7 @@
     "published_at": "2026-12-22T08:43:23+00:00",
     "publisher": "VnExpress",
     "summary": null,
-    "summary_checked_at": "2026-12-23T16:00:44+00:00",
+    "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "Sàn TP HCM rơi vào trạng thái \"xanh vỏ, đỏ lòng\", tức chỉ số tăng nhưng mã giảm lại chiếm ưu thế.",
     "title": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
