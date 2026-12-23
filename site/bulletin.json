@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-23T10:00:38+00:00",
+  "updated_at": "2026-12-23T10:30:41+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+        "url": "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-23T09:43:19+00:00",
+        "tickers": []
+      },
       {
         "title": "Blog chứng khoán: Dòng tiền quá yếu",
         "url": "https://vneconomy.vn/blog-chung-khoan-dong-tien-qua-yeu.htm",
@@ -135,15 +143,6 @@
         "market": "vn",
         "published_at": "2026-12-22T05:05:23+00:00",
         "summary": "Các cổ phiếu vốn hóa lớn nhanh chóng tạo sức ép mạnh, đẩy VN-Index lẫn rất nhiều cổ phiếu khác từ từ trượt dốc dần.",
-        "tickers": []
-      },
-      {
-        "title": "Dự báo 2027: Lợi nhuận doanh nghiệp tăng 13,1%, VN-Index có thể quay lại 1900 điểm trong nửa cuối năm",
-        "url": "https://vneconomy.vn/du-bao-2027-loi-nhuan-doanh-nghiep-tang-131-vn-index-co-the-quay-lai-1900-diem-trong-nua-cuoi-nam.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-22T03:28:50+00:00",
-        "summary": "Thanh khoản thấp sẽ khiến VN-Index tiếp tục dao động trong khoảng 1650–1750 điểm trong những tháng đầu năm.",
         "tickers": []
       }
     ],
