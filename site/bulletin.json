@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:00:59+00:00",
+  "updated_at": "2026-12-23T01:30:35+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -147,6 +147,19 @@
       }
     ],
     "us": [
+      {
+        "title": "Chứng khoán Mỹ mất điểm vì cổ phiếu chip lại bị xả, giá dầu leo thang mạnh",
+        "url": "https://vneconomy.vn/chung-khoan-my-mat-diem-vi-co-phieu-chip-lai-bi-xa-gia-dau-leo-thang-manh.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-23T01:27:31+00:00",
+        "summary": "AMD giảm hơn 5%, Intel giảm gần 4%, Broadcom trượt 2%, Micron Technology và Qualcomm giảm tương ứng 3% và 2%.",
+        "tickers": [
+          "us:AMD",
+          "us:AVGO",
+          "us:INTC"
+        ]
+      },
       {
         "title": "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên",
         "url": "https://vneconomy.vn/chung-khoan-my-tang-bon-phien-lien-tiep-gia-dau-giu-da-di-len.htm",
