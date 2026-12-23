@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:00:37+00:00",
+  "updated_at": "2026-12-23T03:26:28+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -224,15 +224,6 @@
         "market": "us",
         "published_at": "2026-12-17T01:24:27+00:00",
         "summary": "Chỉ số Dow Jones tăng 202,91 điểm, tương đương tăng 0,43%, đạt 47.916,42 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Dòng vốn ETF đổ mạnh vào cổ phiếu Mỹ ngay khi Fed tăng lãi suất",
-        "url": "https://vneconomy.vn/dong-von-etf-do-manh-vao-co-phieu-my-ngay-khi-fed-tang-lai-suat.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-16T03:19:02+00:00",
-        "summary": "Dow Jones giảm 3,5% so với tuần trước, S&P 500 giảm 3,2% và Nasdaq giảm 2,5%.",
         "tickers": []
       }
     ]
