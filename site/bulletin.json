@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-23T16:00:44+00:00",
+  "updated_at": "2026-12-23T16:06:42+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Vùng 1600 điểm vẫn đứng vững, thanh khoản thấp là rủi ro",
+        "url": "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-23T16:01:25+00:00",
+        "summary": "Thị trường không có nhiều cơ hội đầu tư, hầu hết các nhóm ngành vẫn trong xu hướng suy giảm, tích lũy.",
+        "tickers": []
+      },
       {
         "title": "Khối ngoại quay lại bán ròng",
         "url": "https://vneconomy.vn/khoi-ngoai-quay-lai-ban-rong.htm",
@@ -134,15 +143,6 @@
         "market": "vn",
         "published_at": "2026-12-22T08:31:45+00:00",
         "summary": "Một nhịp “dúi” mạnh trong khoảng 13 phút đầu phiên chiều nay đã khiến VN-Index thủng mốc 1600 điểm, về 1593,94 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Hơn 1,5 tỷ USD vốn ngoại chuẩn bị \"bơm\" vào thị trường, cổ phiếu nào sẽ hút tiền mạnh nhất năm 2027?",
-        "url": "https://vneconomy.vn/hon-15-ty-usd-von-ngoai-chuan-bi-bom-vao-thi-truong-co-phieu-nao-se-hut-tien-manh-nhat-nam-2027.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-22T06:55:53+00:00",
-        "summary": "Các cổ phiếu khác cũng có giá trị giải ngân đáng chú ý gồm VPB, MSN, VNM, VCB và FPT.",
         "tickers": []
       }
     ],
