@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:30:37+00:00",
+  "updated_at": "2026-12-24T04:00:36+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -216,17 +216,6 @@
         "published_at": "2026-12-18T01:01:14+00:00",
         "summary": null,
         "tickers": []
-      },
-      {
-        "title": "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng",
-        "url": "https://vneconomy.vn/nvidia-mat-gan-mot-nua-gia-tri-von-hoa-thi-truong-chi-sau-hon-hai-thang.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-17T03:40:05+00:00",
-        "summary": "Phiên ngày thứ Năm (16/12), cổ phiếu Nvidia phục hồi 3,4%, đạt mức hơn 123 USD/cổ phiếu.",
-        "tickers": [
-          "us:NVDA"
-        ]
       }
     ]
   }
