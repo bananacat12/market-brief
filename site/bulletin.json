@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-24T04:30:38+00:00",
+  "updated_at": "2026-12-24T05:00:41+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Thị trường chán nản, VN-Index chính thức thủng mốc 1600 điểm",
+        "url": "https://vneconomy.vn/thi-truong-chan-nan-vn-index-chinh-thuc-thung-moc-1600-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-24T04:57:31+00:00",
+        "summary": "Không chỉ vậy, cả rổ VN30 chỉ có 5 mã xanh nhưng tới 24 mã đỏ, trong đó 17 mã giảm quá 1%.",
+        "tickers": []
+      },
       {
         "title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
         "url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm",
@@ -133,15 +142,6 @@
         "market": "vn",
         "published_at": "2026-12-22T14:23:22+00:00",
         "summary": "Việc chuyển niêm yết được triển khai theo lộ trình phân định lại thị trường giao dịch chứng khoán.",
-        "tickers": []
-      },
-      {
-        "title": "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
-        "url": "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quanh-1600-diem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-22T09:20:48+00:00",
-        "summary": "Một đợt bắt đáy chiều nay đã tạo hiệu quả phục hồi giá khá tốt.",
         "tickers": []
       }
     ],

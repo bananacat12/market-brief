@@ -385,6 +385,16 @@
     "title": "Thanh khoản sôi động, áp lực chốt lời vẫn đè nặng",
     "url": "https://vneconomy.vn/thanh-khoan-soi-dong-ap-luc-chot-loi-van-de-nang.htm"
   },
+  "https://vneconomy.vn/thi-truong-chan-nan-vn-index-chinh-thuc-thung-moc-1600-diem.htm": {
+    "market": "vn",
+    "published_at": "2026-12-24T04:57:31+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Không chỉ vậy, cả rổ VN30 chỉ có 5 mã xanh nhưng tới 24 mã đỏ, trong đó 17 mã giảm quá 1%.",
+    "summary_checked_at": "2026-12-24T05:00:41+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Thị trường chán nản, VN-Index chính thức thủng mốc 1600 điểm",
+    "url": "https://vneconomy.vn/thi-truong-chan-nan-vn-index-chinh-thuc-thung-moc-1600-diem.htm"
+  },
   "https://vneconomy.vn/thue-quan-khong-phai-yeu-to-chi-phoi-xuat-khau-fdi-va-chung-khoan-viet-nam.htm": {
     "market": "vn",
     "published_at": "2026-12-19T00:00:00+00:00",
@@ -478,7 +488,7 @@
     "market": "vn",
     "published_at": "2026-12-23T09:43:19+00:00",
     "publisher": "VnExpress",
-    "summary_retry_at": "2026-12-24T05:00:39+00:00",
+    "summary_retry_at": "2026-12-24T11:00:41+00:00",
     "title": "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
     "url": "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html"
   },
@@ -486,7 +496,7 @@
     "market": "vn",
     "published_at": "2026-12-23T22:00:00+00:00",
     "publisher": "VnExpress",
-    "summary_retry_at": "2026-12-24T04:30:39+00:00",
+    "summary_retry_at": "2026-12-24T11:00:41+00:00",
     "title": "Cổ phiếu đắt nhất sàn cao gấp hàng nghìn lần mã rẻ",
     "url": "https://vnexpress.net/co-phieu-dat-nhat-san-cao-gap-hang-nghin-lan-ma-re-5159413.html"
   },
