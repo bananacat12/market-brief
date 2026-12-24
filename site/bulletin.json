@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-24T09:23:37+00:00",
+  "updated_at": "2026-12-24T09:30:41+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
+        "url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-24T09:27:13+00:00",
+        "summary": "Trước giao dịch, ông Kiệt sở hữu hơn 623.000 cổ phiếu KDH.",
+        "tickers": []
+      },
       {
         "title": "Blog chứng khoán: Bảng điện đỏ lòe, Noel quá “buốt”",
         "url": "https://vneconomy.vn/blog-chung-khoan-bang-dien-do-loe-noel-qua-buot.htm",
@@ -10,6 +19,14 @@
         "market": "vn",
         "published_at": "2026-12-24T09:18:35+00:00",
         "summary": "An ủi duy nhất là phái sinh vẫn có thể kiếm được trong xu hướng giảm của thị trường cơ sở.",
+        "tickers": []
+      },
+      {
+        "title": "Chứng khoán giảm 34 điểm xuống thấp nhất hơn 16 tháng",
+        "url": "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-24T08:55:56+00:00",
         "tickers": []
       },
       {
@@ -125,23 +142,6 @@
         "market": "vn",
         "published_at": "2026-12-23T02:58:28+00:00",
         "summary": "Quan điểm của quỹ về triển vọng lợi nhuận HVN tích cực hơn so với số liệu do nhóm phân tích đưa ra.",
-        "tickers": []
-      },
-      {
-        "title": "LPBank lấy ý kiến cổ đông về tăng vốn điều lệ",
-        "url": "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-23T02:00:00+00:00",
-        "summary": null,
-        "tickers": []
-      },
-      {
-        "title": "Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG",
-        "url": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-22T23:05:42+00:00",
         "tickers": []
       }
     ],

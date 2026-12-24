@@ -189,7 +189,7 @@
     "published_at": "2026-12-22T01:56:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones tăng 225,20 điểm, tương đương tăng 0,45%, đạt 49.799,83 điểm.",
-    "summary_checked_at": "2026-12-24T03:30:37+00:00",
+    "summary_checked_at": "2026-12-24T09:30:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên",
     "url": "https://vneconomy.vn/chung-khoan-my-tang-bon-phien-lien-tiep-gia-dau-giu-da-di-len.htm"
@@ -266,6 +266,16 @@
     "title": "Dự báo 2027: Lợi nhuận doanh nghiệp tăng 13,1%, VN-Index có thể quay lại 1900 điểm trong nửa cuối năm",
     "url": "https://vneconomy.vn/du-bao-2027-loi-nhuan-doanh-nghiep-tang-131-vn-index-co-the-quay-lai-1900-diem-trong-nua-cuoi-nam.htm"
   },
+  "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm": {
+    "market": "vn",
+    "published_at": "2026-12-24T09:27:13+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Trước giao dịch, ông Kiệt sở hữu hơn 623.000 cổ phiếu KDH.",
+    "summary_checked_at": "2026-12-24T09:30:41+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
+    "url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm"
+  },
   "https://vneconomy.vn/hon-15-ty-usd-von-ngoai-chuan-bi-bom-vao-thi-truong-co-phieu-nao-se-hut-tien-manh-nhat-nam-2027.htm": {
     "market": "vn",
     "published_at": "2026-12-22T06:55:53+00:00",
@@ -341,7 +351,7 @@
     "published_at": "2026-12-24T03:13:04+00:00",
     "publisher": "VnEconomy",
     "summary": "Điện than đang có nhiều lợi thế nhờ giá đầu vào chỉ tăng nhẹ và nguồn than được bảo đảm.",
-    "summary_checked_at": "2026-12-24T03:30:37+00:00",
+    "summary_checked_at": "2026-12-24T09:30:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
     "url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm"
@@ -351,7 +361,7 @@
     "published_at": "2026-12-24T03:09:41+00:00",
     "publisher": "VnEconomy",
     "summary": "Mirae Asset cho rằng NAB nhiều khả năng rời rổ.",
-    "summary_checked_at": "2026-12-24T03:30:37+00:00",
+    "summary_checked_at": "2026-12-24T09:30:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead",
     "url": "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm"
@@ -527,6 +537,14 @@
     "summary_retry_at": "2026-12-22T09:00:52+00:00",
     "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
     "url": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html"
+  },
+  "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html": {
+    "market": "vn",
+    "published_at": "2026-12-24T08:55:56+00:00",
+    "publisher": "VnExpress",
+    "summary_retry_at": "2026-12-24T15:30:41+00:00",
+    "title": "Chứng khoán giảm 34 điểm xuống thấp nhất hơn 16 tháng",
+    "url": "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html"
   },
   "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html": {
     "market": "vn",
