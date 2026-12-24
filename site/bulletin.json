@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-24T08:00:36+00:00",
+  "updated_at": "2026-12-24T08:30:36+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Bán tháo ồ ạt, VN-Index xuống thấp nhất 17 tháng",
+        "url": "https://vneconomy.vn/ban-thao-o-at-vn-index-xuong-thap-nhat-17-thang.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-24T08:27:50+00:00",
+        "summary": "VN-Index đóng cửa giảm tới 2,15% (-34,48 điểm) là mức giảm mạnh nhất 20 phiên.",
+        "tickers": []
+      },
       {
         "title": "Áp lực trả nợ gốc và các khoản vay ký quỹ đang khiến nhà đầu tư phải bán cổ phiếu dù thị giá đã giảm sâu",
         "url": "https://vneconomy.vn/ap-luc-tra-no-goc-va-cac-khoan-vay-ky-quy-dang-khien-nha-dau-tu-phai-ban-co-phieu-du-thi-gia-da-giam-sau.htm",
@@ -133,15 +142,6 @@
         "market": "vn",
         "published_at": "2026-12-22T16:24:43+00:00",
         "summary": "MBB, VPB, FPT, DMX, KLB, MWG và SSI cũng nằm trong nhóm hỗ trợ chỉ số.",
-        "tickers": []
-      },
-      {
-        "title": "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
-        "url": "https://vneconomy.vn/vn-index-phuc-hoi-nhe-huong-toi-vung-1635-diem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-22T16:24:29+00:00",
-        "summary": "Kết phiên ngày 22/12, VN-Index tăng 0,93 điểm, đóng cửa tại 1619,59 điểm.",
         "tickers": []
       }
     ],
