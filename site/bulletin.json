@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-24T03:00:41+00:00",
+  "updated_at": "2026-12-24T03:30:37+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
+        "url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-24T03:13:04+00:00",
+        "summary": "Điện than đang có nhiều lợi thế nhờ giá đầu vào chỉ tăng nhẹ và nguồn than được bảo đảm.",
+        "tickers": []
+      },
+      {
+        "title": "Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead",
+        "url": "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-24T03:09:41+00:00",
+        "summary": "Mirae Asset cho rằng NAB nhiều khả năng rời rổ.",
+        "tickers": []
+      },
       {
         "title": "Cổ phiếu đắt nhất sàn cao gấp hàng nghìn lần mã rẻ",
         "url": "https://vnexpress.net/co-phieu-dat-nhat-san-cao-gap-hang-nghin-lan-ma-re-5159413.html",
@@ -124,24 +142,6 @@
         "market": "vn",
         "published_at": "2026-12-22T09:20:48+00:00",
         "summary": "Một đợt bắt đáy chiều nay đã tạo hiệu quả phục hồi giá khá tốt.",
-        "tickers": []
-      },
-      {
-        "title": "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
-        "url": "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quay-1600-diem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-22T09:20:48+00:00",
-        "summary": "Một đợt bắt đáy chiều nay đã tạo hiệu quả phục hồi giá khá tốt.",
-        "tickers": []
-      },
-      {
-        "title": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
-        "url": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-22T08:43:23+00:00",
-        "summary": null,
         "tickers": []
       }
     ],

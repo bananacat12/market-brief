@@ -145,7 +145,7 @@
     "published_at": "2026-12-22T01:56:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones tăng 225,20 điểm, tương đương tăng 0,45%, đạt 49.799,83 điểm.",
-    "summary_checked_at": "2026-12-23T21:00:52+00:00",
+    "summary_checked_at": "2026-12-24T03:30:37+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên",
     "url": "https://vneconomy.vn/chung-khoan-my-tang-bon-phien-lien-tiep-gia-dau-giu-da-di-len.htm"
@@ -200,17 +200,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền tiếp tục “né” cổ phiếu blue-chips",
     "url": "https://vneconomy.vn/dong-tien-tiep-tuc-ne-co-phieu-blue-chips.htm"
-  },
-  "https://vneconomy.vn/dong-von-etf-do-manh-vao-co-phieu-my-ngay-khi-fed-tang-lai-suat.htm": {
-    "market": "us",
-    "published_at": "2026-12-16T03:19:02+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Dow Jones giảm 3,5% so với tuần trước, S&P 500 giảm 3,2% và Nasdaq giảm 2,5%.",
-    "summary_checked_at": "2026-12-22T21:30:41+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "tickers": [],
-    "title": "Dòng vốn ETF đổ mạnh vào cổ phiếu Mỹ ngay khi Fed tăng lãi suất",
-    "url": "https://vneconomy.vn/dong-von-etf-do-manh-vao-co-phieu-my-ngay-khi-fed-tang-lai-suat.htm"
   },
   "https://vneconomy.vn/dow-jones-hoi-phuc-sau-chuoi-5-phien-giam-lien-tiep-gia-dau-tang-3.htm": {
     "market": "us",
@@ -302,6 +291,26 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay",
     "url": "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm"
+  },
+  "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm": {
+    "market": "vn",
+    "published_at": "2026-12-24T03:13:04+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Điện than đang có nhiều lợi thế nhờ giá đầu vào chỉ tăng nhẹ và nguồn than được bảo đảm.",
+    "summary_checked_at": "2026-12-24T03:30:37+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
+    "url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm"
+  },
+  "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm": {
+    "market": "vn",
+    "published_at": "2026-12-24T03:09:41+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Mirae Asset cho rằng NAB nhiều khả năng rời rổ.",
+    "summary_checked_at": "2026-12-24T03:30:37+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead",
+    "url": "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm"
   },
   "https://vneconomy.vn/nam-2026-tien-mat-la-vua-quy-dau-tu-khoe-thang-vn-index-nho-mang-tien-di-gui-tiet-kiem.htm": {
     "market": "vn",
