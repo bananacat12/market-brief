@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:00:37+00:00",
+  "updated_at": "2026-12-24T01:30:36+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -216,15 +216,6 @@
         "tickers": [
           "us:NVDA"
         ]
-      },
-      {
-        "title": "Dow Jones hồi phục sau chuỗi 5 phiên giảm liên tiếp, giá dầu tăng 3%",
-        "url": "https://vneconomy.vn/dow-jones-hoi-phuc-sau-chuoi-5-phien-giam-lien-tiep-gia-dau-tang-3.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-17T01:24:27+00:00",
-        "summary": "Chỉ số Dow Jones tăng 202,91 điểm, tương đương tăng 0,43%, đạt 47.916,42 điểm.",
-        "tickers": []
       }
     ]
   }
