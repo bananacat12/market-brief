@@ -29,6 +29,16 @@
     "title": "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm",
     "url": "https://vneconomy.vn/ap-luc-ban-thao-tang-vot-vn-index-tim-ve-day-1600-diem.htm"
   },
+  "https://vneconomy.vn/ap-luc-tra-no-goc-va-cac-khoan-vay-ky-quy-dang-khien-nha-dau-tu-phai-ban-co-phieu-du-thi-gia-da-giam-sau.htm": {
+    "market": "vn",
+    "published_at": "2026-12-24T06:45:25+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Thanh khoản thấp có thể khiến giá cổ phiếu diễn biến bất thường, thậm chí thiếu hợp lý.",
+    "summary_checked_at": "2026-12-24T07:00:40+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Áp lực trả nợ gốc và các khoản vay ký quỹ đang khiến nhà đầu tư phải bán cổ phiếu dù thị giá đã giảm sâu",
+    "url": "https://vneconomy.vn/ap-luc-tra-no-goc-va-cac-khoan-vay-ky-quy-dang-khien-nha-dau-tu-phai-ban-co-phieu-du-thi-gia-da-giam-sau.htm"
+  },
   "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quanh-1600-diem.htm": {
     "market": "vn",
     "published_at": "2026-12-22T09:20:48+00:00",
@@ -100,6 +110,16 @@
     "title": "\"Cá mập\" Pyn Elite Fund: Nhiều cổ phiếu định giá rất rẻ, P/E 3-4 lần nhưng vẫn có thể giảm thêm",
     "url": "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm"
   },
+  "https://vneconomy.vn/cac-ngan-hang-pho-wall-du-bao-gia-dau-giam-trong-nam-2027.htm": {
+    "market": "us",
+    "published_at": "2026-12-24T06:43:20+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Trung Quốc, nước nhập khẩu dầu lớn nhất thế giới, đã giảm lượng dầu thô nhập khẩu trong năm nay.",
+    "summary_checked_at": "2026-12-24T07:00:40+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Các ngân hàng Phố Wall dự báo giá dầu giảm trong năm 2027",
+    "url": "https://vneconomy.vn/cac-ngan-hang-pho-wall-du-bao-gia-dau-giam-trong-nam-2027.htm"
+  },
   "https://vneconomy.vn/cac-nghi-si-quoc-hoi-my-dang-nam-bao-nhieu-co-phieu-nvidia.htm": {
     "market": "us",
     "published_at": "2026-12-19T01:32:35+00:00",
@@ -107,6 +127,9 @@
     "summary": "Tổng giá trị cổ phiếu Nvidia mà nhóm 9 nghị sĩ này kê khai nằm trong khoảng từ 1,5 triệu đến 7 triệu USD.",
     "summary_checked_at": "2026-12-24T04:30:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
+    "tickers": [
+      "us:NVDA"
+    ],
     "title": "Các nghị sĩ Quốc hội Mỹ đang nắm bao nhiêu cổ phiếu Nvidia?",
     "url": "https://vneconomy.vn/cac-nghi-si-quoc-hoi-my-dang-nam-bao-nhieu-co-phieu-nvidia.htm"
   },

@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-24T06:30:50+00:00",
+  "updated_at": "2026-12-24T07:00:40+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Áp lực trả nợ gốc và các khoản vay ký quỹ đang khiến nhà đầu tư phải bán cổ phiếu dù thị giá đã giảm sâu",
+        "url": "https://vneconomy.vn/ap-luc-tra-no-goc-va-cac-khoan-vay-ky-quy-dang-khien-nha-dau-tu-phai-ban-co-phieu-du-thi-gia-da-giam-sau.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-24T06:45:25+00:00",
+        "summary": "Thanh khoản thấp có thể khiến giá cổ phiếu diễn biến bất thường, thậm chí thiếu hợp lý.",
+        "tickers": []
+      },
       {
         "title": "Thị trường chán nản, VN-Index chính thức thủng mốc 1600 điểm",
         "url": "https://vneconomy.vn/thi-truong-chan-nan-vn-index-chinh-thuc-thung-moc-1600-diem.htm",
@@ -134,18 +143,18 @@
         "published_at": "2026-12-22T16:24:29+00:00",
         "summary": "Kết phiên ngày 22/12, VN-Index tăng 0,93 điểm, đóng cửa tại 1619,59 điểm.",
         "tickers": []
-      },
-      {
-        "title": "Ngày mai, 23/12/2026, là ngày giao dịch cuối cùng tại sàn HNX của 299 cổ phiếu",
-        "url": "https://vneconomy.vn/ngay-mai-23122026-la-ngay-giao-dich-cuoi-cung-tai-san-hnx-cua-299-co-phieu.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-22T14:23:22+00:00",
-        "summary": "Việc chuyển niêm yết được triển khai theo lộ trình phân định lại thị trường giao dịch chứng khoán.",
-        "tickers": []
       }
     ],
     "us": [
+      {
+        "title": "Các ngân hàng Phố Wall dự báo giá dầu giảm trong năm 2027",
+        "url": "https://vneconomy.vn/cac-ngan-hang-pho-wall-du-bao-gia-dau-giam-trong-nam-2027.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-24T06:43:20+00:00",
+        "summary": "Trung Quốc, nước nhập khẩu dầu lớn nhất thế giới, đã giảm lượng dầu thô nhập khẩu trong năm nay.",
+        "tickers": []
+      },
       {
         "title": "Chứng khoán Mỹ lấy lại đà tăng nhờ cổ phiếu Nvidia, giá dầu giảm mạnh sau tin về Iran",
         "url": "https://vneconomy.vn/chung-khoan-my-lay-lai-da-tang-nho-co-phieu-nvidia-gia-dau-giam-manh-sau-tin-ve-iran.htm",
