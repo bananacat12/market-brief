@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:00:41+00:00",
+  "updated_at": "2026-12-24T23:30:53+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -89,6 +89,7 @@
         "publisher": "VnExpress",
         "market": "vn",
         "published_at": "2026-12-23T22:00:00+00:00",
+        "summary": "Sự phân hóa về thị giá cũng xuất hiện ở nhiều thị trường quốc tế.",
         "tickers": []
       },
       {
@@ -115,6 +116,7 @@
         "publisher": "VnExpress",
         "market": "vn",
         "published_at": "2026-12-23T09:43:19+00:00",
+        "summary": "Sự thận trọng của nhà đầu tư, đặc biệt cá nhân trong nước, khiến thanh khoản thị trường suy yếu nhanh chóng.",
         "tickers": []
       },
       {
