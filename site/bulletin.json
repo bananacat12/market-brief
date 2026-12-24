@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-24T11:00:37+00:00",
+  "updated_at": "2026-12-24T11:30:38+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Lãnh đạo Kafi dự chi hơn 14 tỷ đồng mua cổ phiếu ESOP",
+        "url": "https://vneconomy.vn/lanh-dao-kafi-du-chi-hon-14-ty-dong-mua-co-phieu-esop.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-24T11:13:03+00:00",
+        "summary": "Động thái này diễn ra trong bối cảnh cổ phiếu KAI ghi nhận nhịp phục hồi tích cực trong những phiên giao dịch cuối năm.",
+        "tickers": []
+      },
       {
         "title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
         "url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm",
@@ -133,15 +142,6 @@
         "market": "vn",
         "published_at": "2026-12-23T04:57:22+00:00",
         "summary": "VN-Index chốt phiên sáng giảm 0,77% (-12,51 điểm) và rơi xuống mức 1607,08 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "\"Cá mập\" Pyn Elite Fund: Nhiều cổ phiếu định giá rất rẻ, P/E 3-4 lần nhưng vẫn có thể giảm thêm",
-        "url": "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-23T02:58:28+00:00",
-        "summary": "Quan điểm của quỹ về triển vọng lợi nhuận HVN tích cực hơn so với số liệu do nhóm phân tích đưa ra.",
         "tickers": []
       }
     ],
