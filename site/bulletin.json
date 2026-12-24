@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-24T09:00:36+00:00",
+  "updated_at": "2026-12-24T09:23:37+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Blog chứng khoán: Bảng điện đỏ lòe, Noel quá “buốt”",
+        "url": "https://vneconomy.vn/blog-chung-khoan-bang-dien-do-loe-noel-qua-buot.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-24T09:18:35+00:00",
+        "summary": "An ủi duy nhất là phái sinh vẫn có thể kiếm được trong xu hướng giảm của thị trường cơ sở.",
+        "tickers": []
+      },
       {
         "title": "Bán tháo ồ ạt, VN-Index xuống thấp nhất 17 tháng",
         "url": "https://vneconomy.vn/ban-thao-o-at-vn-index-xuong-thap-nhat-17-thang.htm",
@@ -133,15 +142,6 @@
         "publisher": "VnExpress",
         "market": "vn",
         "published_at": "2026-12-22T23:05:42+00:00",
-        "tickers": []
-      },
-      {
-        "title": "Khối ngoại gây ấn tượng khi bất ngờ mua ròng gần 400 tỷ",
-        "url": "https://vneconomy.vn/khoi-ngoai-gay-an-tuong-khi-bat-ngo-mua-rong-gan-400-ty.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-22T16:24:43+00:00",
-        "summary": "MBB, VPB, FPT, DMX, KLB, MWG và SSI cũng nằm trong nhóm hỗ trợ chỉ số.",
         "tickers": []
       }
     ],
