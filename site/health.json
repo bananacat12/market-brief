@@ -7,30 +7,30 @@
     "max_records": 336
   },
   "latest": {
-    "started_at": "2026-12-25T04:29:43+00:00",
-    "finished_at": "2026-12-25T04:29:47+00:00",
+    "started_at": "2026-12-25T04:30:38+00:00",
+    "finished_at": "2026-12-25T04:30:40+00:00",
     "status": "healthy",
     "degraded_reasons": [],
     "duration_sec": {
-      "rss": 2.216,
-      "summarize": 1.39,
-      "render": 0.009,
-      "total": 3.617
+      "rss": 1.948,
+      "summarize": 0.0,
+      "render": 0.008,
+      "total": 1.956
     },
     "freshness": {
-      "updated_at": "2026-12-25T04:29:47+00:00",
+      "updated_at": "2026-12-25T04:30:40+00:00",
       "newest_article_at": "2026-12-25T03:17:51+00:00",
-      "newest_article_age_sec": 4316.0,
+      "newest_article_age_sec": 4369.0,
       "by_market": {
         "vn": {
           "count": 16,
           "newest_article_at": "2026-12-25T03:17:51+00:00",
-          "newest_article_age_sec": 4316.0
+          "newest_article_age_sec": 4369.0
         },
         "us": {
           "count": 8,
           "newest_article_at": "2026-12-25T01:49:57+00:00",
-          "newest_article_age_sec": 9590.0
+          "newest_article_age_sec": 9643.0
         }
       }
     },
@@ -69,7 +69,7 @@
     "nlp": {
       "total_articles": 24,
       "summarized_count": 23,
-      "prior_summarized_count": 22,
+      "prior_summarized_count": 23,
       "reader_unavailable": false,
       "credentials_unavailable": false,
       "inference_error": null,
@@ -166,6 +166,101 @@
         "total_articles": 24,
         "summarized_count": 23,
         "prior_summarized_count": 22,
+        "reader_unavailable": false,
+        "credentials_unavailable": false,
+        "inference_error": null,
+        "fallback": {
+          "total": 1,
+          "rate": 0.0417,
+          "buckets": {
+            "fetch_error": 1,
+            "gate_reject": 0,
+            "runtime_error": 0
+          }
+        },
+        "ticker_coverage": {
+          "tagged_articles": 4,
+          "total_articles": 24,
+          "rate": 0.1667,
+          "by_market": {
+            "vn": {
+              "tagged": 1,
+              "total": 16,
+              "rate": 0.0625
+            },
+            "us": {
+              "tagged": 3,
+              "total": 8,
+              "rate": 0.375
+            }
+          }
+        }
+      }
+    },
+    {
+      "started_at": "2026-12-25T04:30:38+00:00",
+      "finished_at": "2026-12-25T04:30:40+00:00",
+      "status": "healthy",
+      "degraded_reasons": [],
+      "duration_sec": {
+        "rss": 1.948,
+        "summarize": 0.0,
+        "render": 0.008,
+        "total": 1.956
+      },
+      "freshness": {
+        "updated_at": "2026-12-25T04:30:40+00:00",
+        "newest_article_at": "2026-12-25T03:17:51+00:00",
+        "newest_article_age_sec": 4369.0,
+        "by_market": {
+          "vn": {
+            "count": 16,
+            "newest_article_at": "2026-12-25T03:17:51+00:00",
+            "newest_article_age_sec": 4369.0
+          },
+          "us": {
+            "count": 8,
+            "newest_article_at": "2026-12-25T01:49:57+00:00",
+            "newest_article_age_sec": 9643.0
+          }
+        }
+      },
+      "rss_feeds": [
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/chung-khoan.rss",
+          "section": "stocks",
+          "ok": true,
+          "article_count": 28,
+          "error": null
+        },
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/kinh-te-the-gioi.rss",
+          "section": "world",
+          "ok": true,
+          "article_count": 6,
+          "error": null
+        },
+        {
+          "publisher": "VnExpress",
+          "url": "https://vnexpress.net/rss/kinh-doanh.rss",
+          "section": "business",
+          "ok": true,
+          "article_count": 6,
+          "error": null
+        }
+      ],
+      "unavailable_feeds": [],
+      "html_fetch_errors": {
+        "total": 0,
+        "by_publisher": {},
+        "samples": []
+      },
+      "nlp": {
+        "total_articles": 24,
+        "summarized_count": 23,
+        "prior_summarized_count": 23,
         "reader_unavailable": false,
         "credentials_unavailable": false,
         "inference_error": null,
