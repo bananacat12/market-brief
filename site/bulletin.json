@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-25T03:00:36+00:00",
+  "updated_at": "2026-12-25T03:30:37+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Lợi nhuận ngành xây dựng: Cổ phiếu nào dẫn đầu tăng trưởng?",
+        "url": "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-25T03:17:51+00:00",
+        "summary": "Bên cạnh đó, biên lợi nhuận gộp toàn ngành có thể cải thiện trong các quý tới khi giá nguyên vật liệu hạ nhiệt.",
+        "tickers": []
+      },
       {
         "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
         "url": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm",
@@ -135,15 +144,6 @@
         "market": "vn",
         "published_at": "2026-12-23T09:43:19+00:00",
         "summary": "Sự thận trọng của nhà đầu tư, đặc biệt cá nhân trong nước, khiến thanh khoản thị trường suy yếu nhanh chóng.",
-        "tickers": []
-      },
-      {
-        "title": "Blog chứng khoán: Dòng tiền quá yếu",
-        "url": "https://vneconomy.vn/blog-chung-khoan-dong-tien-qua-yeu.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-23T09:29:45+00:00",
-        "summary": "Rắc rối lớn nhất là làm sao để lôi kéo dòng tiền vào, chứ không phải nâng điểm số.",
         "tickers": []
       }
     ],
