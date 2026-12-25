@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-25T00:30:54+00:00",
+  "updated_at": "2026-12-25T01:00:37+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
+        "url": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-25T00:37:32+00:00",
+        "summary": "Kết phiên ngày 24/12, VN-Index giảm mạnh 34,48 điểm, tương ứng giảm 2,15% về 1571,11 điểm.",
+        "tickers": []
+      },
+      {
+        "title": "Khối ngoại bất ngờ gom hàng",
+        "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-25T00:37:10+00:00",
+        "summary": "CTG, GVR và HPG cũng nằm trong nhóm kéo giảm chỉ số.",
+        "tickers": []
+      },
       {
         "title": "Lãnh đạo Kafi dự chi hơn 14 tỷ đồng mua cổ phiếu ESOP",
         "url": "https://vneconomy.vn/lanh-dao-kafi-du-chi-hon-14-ty-dong-mua-co-phieu-esop.htm",
@@ -126,24 +144,6 @@
         "market": "vn",
         "published_at": "2026-12-23T09:29:45+00:00",
         "summary": "Rắc rối lớn nhất là làm sao để lôi kéo dòng tiền vào, chứ không phải nâng điểm số.",
-        "tickers": []
-      },
-      {
-        "title": "VN-Index lại được “vớt” từ đáy 1600 điểm",
-        "url": "https://vneconomy.vn/vn-index-lai-duoc-vot-tu-day-1600-diem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-23T08:30:56+00:00",
-        "summary": "Khoảng 8 phút trước khi kết thúc đợt khớp lệnh liên tục VN-Index đã rơi xuống mức 1598,58 điểm, giảm hơn 21 điểm (-1,3%).",
-        "tickers": []
-      },
-      {
-        "title": "Sắc đỏ tiếp tục lan rộng, thanh khoản thấp “giật mình”",
-        "url": "https://vneconomy.vn/sac-do-tiep-tuc-lan-rong-thanh-khoan-thap-giat-minh.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-23T04:57:22+00:00",
-        "summary": "VN-Index chốt phiên sáng giảm 0,77% (-12,51 điểm) và rơi xuống mức 1607,08 điểm.",
         "tickers": []
       }
     ],

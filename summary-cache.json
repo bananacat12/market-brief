@@ -296,6 +296,16 @@
     "title": "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam",
     "url": "https://vneconomy.vn/hop-dong-quyen-chon-chi-so-buoc-tien-moi-cho-thi-truong-chung-khoan-phai-sinh-viet-nam.htm"
   },
+  "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm": {
+    "market": "vn",
+    "published_at": "2026-12-25T00:37:10+00:00",
+    "publisher": "VnEconomy",
+    "summary": "CTG, GVR và HPG cũng nằm trong nhóm kéo giảm chỉ số.",
+    "summary_checked_at": "2026-12-25T01:00:37+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Khối ngoại bất ngờ gom hàng",
+    "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm"
+  },
   "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong-142-ty-dong-phien-cuoi-tuan.htm": {
     "market": "vn",
     "published_at": "2026-12-18T13:37:39+00:00",
@@ -365,6 +375,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
     "url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm"
+  },
+  "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm": {
+    "market": "vn",
+    "published_at": "2026-12-25T00:37:32+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Kết phiên ngày 24/12, VN-Index giảm mạnh 34,48 điểm, tương ứng giảm 2,15% về 1571,11 điểm.",
+    "summary_checked_at": "2026-12-25T01:00:37+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
+    "url": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm"
   },
   "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm": {
     "market": "vn",
