@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-25T13:00:40+00:00",
+  "updated_at": "2026-12-25T13:30:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Khối ngoại lại bán ròng gần 500 tỷ",
+        "url": "https://vneconomy.vn/khoi-ngoai-lai-ban-rong-gan-500-ty.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-25T13:18:59+00:00",
+        "summary": "Sau khi sụt giảm mạnh trong phiên giao dịch hôm qua, tâm lý nhà đầu tư phần nào được cải thiện trong phiên hôm nay.",
+        "tickers": []
+      },
       {
         "title": "Chứng khoán Kafi: Lãnh đạo đăng ký mua 1,5 triệu cổ phiếu ESOP",
         "url": "https://vneconomy.vn/chung-khoan-kafi-lanh-dao-dang-ky-mua-15-trieu-co-phieu-esop.htm",
@@ -138,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-24T06:45:25+00:00",
         "summary": "Thanh khoản thấp có thể khiến giá cổ phiếu diễn biến bất thường, thậm chí thiếu hợp lý.",
-        "tickers": []
-      },
-      {
-        "title": "Thị trường chán nản, VN-Index chính thức thủng mốc 1600 điểm",
-        "url": "https://vneconomy.vn/thi-truong-chan-nan-vn-index-chinh-thuc-thung-moc-1600-diem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-24T04:57:31+00:00",
-        "summary": "Không chỉ vậy, cả rổ VN30 chỉ có 5 mã xanh nhưng tới 24 mã đỏ, trong đó 17 mã giảm quá 1%.",
         "tickers": []
       }
     ],
