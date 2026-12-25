@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-25T08:30:40+00:00",
+  "updated_at": "2026-12-25T09:00:36+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Tiền bắt đáy kéo hồi, thanh khoản vẫn rất nhỏ",
+        "url": "https://vneconomy.vn/tien-bat-day-keo-hoi-thanh-khoan-van-rat-nho.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-25T08:38:01+00:00",
+        "summary": "Thanh khoản khớp lệnh HoSE chiều nay tăng 41% so với buổi sáng và VN-Index được các trụ đẩy vượt tham chiếu.",
+        "tickers": []
+      },
       {
         "title": "Dragon Capital: “Cú sốc” lãi suất đã phản ánh vào định giá, cổ phiếu đang có sức hấp dẫn riêng",
         "url": "https://vneconomy.vn/dragon-capital-cu-soc-lai-suat-da-phan-anh-vao-dinh-gia-co-phieu-dang-co-suc-hap-dan-rieng.htm",
@@ -138,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-23T22:00:00+00:00",
         "summary": "Sự phân hóa về thị giá cũng xuất hiện ở nhiều thị trường quốc tế.",
-        "tickers": []
-      },
-      {
-        "title": "Vùng 1600 điểm vẫn đứng vững, thanh khoản thấp là rủi ro",
-        "url": "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-23T16:01:25+00:00",
-        "summary": "Thị trường không có nhiều cơ hội đầu tư, hầu hết các nhóm ngành vẫn trong xu hướng suy giảm, tích lũy.",
         "tickers": []
       }
     ],
