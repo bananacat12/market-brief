@@ -1,3 +1,5 @@
+import sys
+import types
 import unittest
 from contextlib import redirect_stdout
 from datetime import datetime, timedelta, timezone
@@ -98,11 +100,42 @@ class IncrementalSummaryTests(unittest.TestCase):
         mock_response.iter_content.return_value = [html]
         mock_response.raise_for_status.return_value = None
 
-        with patch("requests.get", return_value=mock_response) as mock_get:
+        fake_get = MagicMock(return_value=mock_response)
+        fake_requests = types.SimpleNamespace(get=fake_get)
+        fake_doc = MagicMock()
+        fake_doc.select_one.side_effect = (
+            lambda selector: {"content": "Tóm tắt mở đầu."}
+            if selector == 'meta[property="og:description"]'
+            else None
+        )
+        fake_doc.select.side_effect = (
+            lambda selector: [
+                types.SimpleNamespace(get_text=lambda *_a, **_kw: "Đoạn nội dung thứ nhất đủ dài để kiểm tra."),
+                types.SimpleNamespace(get_text=lambda *_a, **_kw: "Đoạn nội dung thứ hai đủ dài để kiểm tra."),
+            ]
+            if selector == "article.fck_detail p.Normal"
+            else []
+        )
+
+        def fake_soup(markup, parser):
+            self.assertEqual(markup, html)
+            self.assertEqual(parser, "html.parser")
+            return fake_doc
+
+        fake_bs4 = types.SimpleNamespace(BeautifulSoup=fake_soup)
+
+        with patch.dict(sys.modules, {"requests": fake_requests, "bs4": fake_bs4}):
             paragraphs = article_paragraphs("https://vnexpress.net/test-article-123.html")
 
-        self.assertEqual(len(paragraphs), 3)
-        mock_get.assert_called_once_with(
+        self.assertEqual(
+            paragraphs,
+            [
+                "Tóm tắt mở đầu.",
+                "Đoạn nội dung thứ nhất đủ dài để kiểm tra.",
+                "Đoạn nội dung thứ hai đủ dài để kiểm tra.",
+            ],
+        )
+        fake_get.assert_called_once_with(
             "https://vnexpress.net/test-article-123.html",
             headers=FETCH_HEADERS,
             timeout=(5, 8),
