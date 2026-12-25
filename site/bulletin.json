@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:00:37+00:00",
+  "updated_at": "2026-12-25T01:30:35+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -209,24 +209,6 @@
         "tickers": [
           "us:NVDA"
         ]
-      },
-      {
-        "title": "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
-        "url": "https://vneconomy.vn/chung-khoan-my-tang-bung-no-nho-co-phieu-cong-nghe-duoc-mua-manh-gia-dau-tang-4.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-18T01:23:43+00:00",
-        "summary": "Chỉ số Dow Jones tăng 1.057,37 điểm, tương đương tăng 2,21%, đạt 48.973,79 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
-        "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html",
-        "publisher": "VnExpress",
-        "market": "us",
-        "published_at": "2026-12-18T01:01:14+00:00",
-        "summary": null,
-        "tickers": []
       }
     ]
   }
