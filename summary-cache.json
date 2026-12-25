@@ -339,16 +339,6 @@
     "title": "Khối ngoại quay lại bán ròng",
     "url": "https://vneconomy.vn/khoi-ngoai-quay-lai-ban-rong.htm"
   },
-  "https://vneconomy.vn/khoi-ngoai-tiep-tuc-xa-hang-ban-rong-744-ty.htm": {
-    "market": "vn",
-    "published_at": "2026-12-17T14:55:09+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Thị trường chứng khoán tiếp tục chịu áp lực trong phiên 17/12 khi VN-Index giảm 8,97 điểm, tương đương 0,54%, xuống dưới tham chiếu.",
-    "summary_checked_at": "2026-12-21T08:30:41+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
-    "url": "https://vneconomy.vn/khoi-ngoai-tiep-tuc-xa-hang-ban-rong-744-ty.htm"
-  },
   "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm": {
     "market": "vn",
     "published_at": "2026-12-21T14:38:25+00:00",
@@ -504,7 +494,7 @@
     "published_at": "2026-12-25T08:38:01+00:00",
     "publisher": "VnEconomy",
     "summary": "Thanh khoản khớp lệnh HoSE chiều nay tăng 41% so với buổi sáng và VN-Index được các trụ đẩy vượt tham chiếu.",
-    "summary_checked_at": "2026-12-25T09:00:36+00:00",
+    "summary_checked_at": "2026-12-25T15:00:42+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tiền bắt đáy kéo hồi, thanh khoản vẫn rất nhỏ",
     "url": "https://vneconomy.vn/tien-bat-day-keo-hoi-thanh-khoan-van-rat-nho.htm"
