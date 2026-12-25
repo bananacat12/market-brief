@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-25T07:30:58+00:00",
+  "updated_at": "2026-12-25T08:00:42+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Dragon Capital: “Cú sốc” lãi suất đã phản ánh vào định giá, cổ phiếu đang có sức hấp dẫn riêng",
+        "url": "https://vneconomy.vn/dragon-capital-cu-soc-lai-suat-da-phan-anh-vao-dinh-gia-co-phieu-dang-co-suc-hap-dan-rieng.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-25T07:36:32+00:00",
+        "summary": "Tính đến ngày 25/11, VN-Index giảm 5,4% so với đầu năm, trong khi nhóm cổ phiếu vốn hóa trung bình giảm tới 19,3%.",
+        "tickers": []
+      },
       {
         "title": "Những cổ phiếu tăng, giảm giá đáng chú ý trên thế giới năm 2026",
         "url": "https://vneconomy.vn/nhung-co-phieu-tang-giam-gia-dang-chu-y-tren-the-gioi-nam-2026.htm",
@@ -138,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-23T16:01:25+00:00",
         "summary": "Thị trường không có nhiều cơ hội đầu tư, hầu hết các nhóm ngành vẫn trong xu hướng suy giảm, tích lũy.",
-        "tickers": []
-      },
-      {
-        "title": "Khối ngoại quay lại bán ròng",
-        "url": "https://vneconomy.vn/khoi-ngoai-quay-lai-ban-rong.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-23T15:35:36+00:00",
-        "summary": "VN-Index giảm 14 điểm, tương đương 0,86%, trong phiên giao dịch ngày 23/12, lùi sâu hơn sau nhịp hồi phục nhẹ trước đó.",
         "tickers": []
       }
     ],
