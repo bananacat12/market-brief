@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-25T14:00:41+00:00",
+  "updated_at": "2026-12-25T14:30:44+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Công ty liên quan ông Bùi Thành Nhơn bị bán giải chấp cổ phiếu Novaland",
+        "url": "https://vnexpress.net/cong-ty-lien-quan-ong-bui-thanh-nhon-bi-ban-giai-chap-co-phieu-novaland-5160320.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-25T13:40:00+00:00",
+        "summary": "Diamond Properties là một doanh nghiệp trong hệ sinh thái của nhà sáng lập Bùi Thành Nhơn .",
+        "tickers": []
+      },
       {
         "title": "Khối ngoại lại bán ròng gần 500 tỷ",
         "url": "https://vneconomy.vn/khoi-ngoai-lai-ban-rong-gan-500-ty.htm",
@@ -138,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-24T08:27:50+00:00",
         "summary": "VN-Index đóng cửa giảm tới 2,15% (-34,48 điểm) là mức giảm mạnh nhất 20 phiên.",
-        "tickers": []
-      },
-      {
-        "title": "Áp lực trả nợ gốc và các khoản vay ký quỹ đang khiến nhà đầu tư phải bán cổ phiếu dù thị giá đã giảm sâu",
-        "url": "https://vneconomy.vn/ap-luc-tra-no-goc-va-cac-khoan-vay-ky-quy-dang-khien-nha-dau-tu-phai-ban-co-phieu-du-thi-gia-da-giam-sau.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-24T06:45:25+00:00",
-        "summary": "Thanh khoản thấp có thể khiến giá cổ phiếu diễn biến bất thường, thậm chí thiếu hợp lý.",
         "tickers": []
       }
     ],
