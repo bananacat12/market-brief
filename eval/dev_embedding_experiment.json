@@ -1,0 +1,3664 @@
+{
+  "dataset_summary": {
+    "article_count": 55,
+    "gold_event_count": 50,
+    "multi_article_event_count": 5,
+    "positive_pairs": 5,
+    "market_publisher_counts": {
+      "us:VnEconomy": 9,
+      "us:VnExpress": 1,
+      "vn:VnEconomy": 35,
+      "vn:VnExpress": 10
+    },
+    "min_positive_pairs_threshold": 15,
+    "thin_sample_warning": true
+  },
+  "config": {
+    "prefix": "passage: ",
+    "hybrid_weights": {
+      "lexical": 0.5,
+      "embedding": 0.5
+    },
+    "lexical_threshold": 0.45,
+    "emb_thresholds": [
+      0.89,
+      0.91,
+      0.93,
+      0.95
+    ],
+    "hybrid_thresholds": [
+      0.55,
+      0.6,
+      0.65,
+      0.7
+    ],
+    "typo_char_threshold": 0.85,
+    "ticker_window_hours": 36.0,
+    "market_window_hours": 18.0,
+    "ticker_max_span_hours": 48.0,
+    "market_max_span_hours": 24.0,
+    "duplicate_window_minutes": 120.0,
+    "linkage": "complete",
+    "n_resamples": 1000,
+    "seed": 42
+  },
+  "sanity_check": {
+    "near_duplicate_pair": [
+      "vn-20261222-05",
+      "vn-20261222-06"
+    ],
+    "near_duplicate_cosine": 0.9916,
+    "unrelated_pair": [
+      "vn-20261223-07",
+      "us-20261217-01"
+    ],
+    "unrelated_cosine": 0.8639
+  },
+  "resource_benchmark": {
+    "repo_id": "intfloat/multilingual-e5-small",
+    "onnx_file": "onnx/model.onnx",
+    "precision": "fp32",
+    "prefix": "passage: ",
+    "embedding_dim": 384,
+    "input_names": [
+      "input_ids",
+      "attention_mask",
+      "token_type_ids"
+    ],
+    "output_names": [
+      "last_hidden_state"
+    ],
+    "model_files_mb": {
+      "onnx/model.onnx": 448.48,
+      "onnx/tokenizer.json": 16.29,
+      "config.json": 0.0,
+      "1_Pooling/config.json": 0.0
+    },
+    "total_model_mb": 464.77,
+    "venv_site_packages_mb": 173.35,
+    "cold_download_seconds": 17.449,
+    "downloaded_now": false,
+    "warm_load_seconds_runs": [
+      1.884,
+      2.346,
+      2.257
+    ],
+    "warm_load_seconds_mean": 2.163,
+    "encode_55_first_call_ms": 345.99,
+    "encode_55_steady_runs_ms": [
+      329.15,
+      327.55,
+      323.03,
+      341.88,
+      317.01
+    ],
+    "encode_55_steady_mean_ms": 327.73,
+    "encode_55_steady_median_ms": 327.55,
+    "encode_ms_per_article": 5.96,
+    "extrapolated_encode_200_ms": 1191.73,
+    "cpu_metadata": {
+      "processor": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+      "machine": "AMD64",
+      "cpu_count": 16,
+      "python_version": "3.12.6",
+      "onnxruntime_version": "1.32.0",
+      "providers": [
+        "CPUExecutionProvider"
+      ]
+    }
+  },
+  "runs": [
+    {
+      "system": "lexical",
+      "threshold": 0.45,
+      "cluster_count": 53,
+      "bcubed": {
+        "precision": 1.0,
+        "recall": 0.9454545454545454,
+        "f1": 0.9719626168224299
+      },
+      "pairwise": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 3,
+        "tn": 1480,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 2,
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714285714285715
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            1.0,
+            1.0
+          ],
+          "recall": [
+            0.9,
+            0.981818
+          ],
+          "f1": [
+            0.947368,
+            0.990826
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0,
+            1.0
+          ],
+          "f1": [
+            0.0,
+            1.0
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 1,
+          "total": 4,
+          "recall": 0.25,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "hard_negatives": {
+        "false_merges": 0,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": []
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 1.21,
+          "lex_score": 0.0094,
+          "emb_cosine": 0.8953,
+          "hybrid_score": 0.4523,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.19,
+          "lex_score": 0.2582,
+          "emb_cosine": 0.9257,
+          "hybrid_score": 0.592,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.65,
+          "lex_score": 0.2066,
+          "emb_cosine": 0.9112,
+          "hybrid_score": 0.5589,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        }
+      ],
+      "false_positives": []
+    },
+    {
+      "system": "embedding_only",
+      "threshold": 0.89,
+      "cluster_count": 34,
+      "bcubed": {
+        "precision": 0.6484848484848484,
+        "recall": 0.9636363636363636,
+        "f1": 0.7752563226247436
+      },
+      "pairwise": {
+        "tp": 3,
+        "fp": 29,
+        "fn": 2,
+        "tn": 1451,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 32,
+        "precision": 0.09375,
+        "recall": 0.6,
+        "f1": 0.16216216216216214
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            0.578788,
+            0.724242
+          ],
+          "recall": [
+            0.927273,
+            0.990909
+          ],
+          "f1": [
+            0.718446,
+            0.830292
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            0.212175
+          ],
+          "recall": [
+            0.0,
+            1.0
+          ],
+          "f1": [
+            0.0,
+            0.333333
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 2,
+          "total": 4,
+          "recall": 0.5,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "hard_negatives": {
+        "false_merges": 3,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.1875,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 2,
+            "total": 3,
+            "false_merge_rate": 0.6666666666666666
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 1,
+            "total": 3,
+            "false_merge_rate": 0.3333333333333333
+          }
+        },
+        "merged_pairs": [
+          {
+            "pair": [
+              "us-20261216-02",
+              "us-20261217-01"
+            ],
+            "category": "same_ticker_diff_event",
+            "reason": "Cùng us:NVDA (cách 25.95h, lọt blocking): phiên Mỹ 15/12 bị xả hàng vs phân tích vốn hóa 2 tháng"
+          },
+          {
+            "pair": [
+              "vn-20261222-05",
+              "vn-20261222-08"
+            ],
+            "category": "blog_vs_news_same_day",
+            "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 22/12 (cách 0.82h)"
+          },
+          {
+            "pair": [
+              "vn-20261218-02",
+              "vn-20261218-03"
+            ],
+            "category": "blog_vs_news_same_day",
+            "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 18/12 (cách 0.83h)"
+          }
+        ]
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 1.21,
+          "lex_score": 0.0094,
+          "emb_cosine": 0.8953,
+          "hybrid_score": 0.4523,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.65,
+          "lex_score": 0.2066,
+          "emb_cosine": 0.9112,
+          "hybrid_score": 0.5589,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        }
+      ],
+      "false_positives": [
+        {
+          "pair": [
+            "vn-20261223-01",
+            "vn-20261223-04"
+          ],
+          "delta_hours": 7.08,
+          "passed_blocking": true,
+          "lex_score": 0.0592,
+          "emb_cosine": 0.89,
+          "hybrid_score": 0.4746,
+          "titles": [
+            "Khối ngoại quay lại bán ròng",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261223-01",
+            "vn-20261223-05"
+          ],
+          "delta_hours": 10.64,
+          "passed_blocking": true,
+          "lex_score": 0.1799,
+          "emb_cosine": 0.9007,
+          "hybrid_score": 0.5403,
+          "titles": [
+            "Khối ngoại quay lại bán ròng",
+            "Sắc đỏ tiếp tục lan rộng, thanh khoản thấp “giật mình”"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-03"
+          ],
+          "delta_hours": 0.23,
+          "passed_blocking": true,
+          "lex_score": 0.014,
+          "emb_cosine": 0.9009,
+          "hybrid_score": 0.4575,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "Blog chứng khoán: Dòng tiền quá yếu"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261223-04",
+            "vn-20261223-05"
+          ],
+          "delta_hours": 3.56,
+          "passed_blocking": true,
+          "lex_score": 0.0169,
+          "emb_cosine": 0.9045,
+          "hybrid_score": 0.4607,
+          "titles": [
+            "VN-Index lại được “vớt” từ đáy 1600 điểm",
+            "Sắc đỏ tiếp tục lan rộng, thanh khoản thấp “giật mình”"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-03",
+            "vn-20261222-05"
+          ],
+          "delta_hours": 7.06,
+          "passed_blocking": true,
+          "lex_score": 0.0516,
+          "emb_cosine": 0.8965,
+          "hybrid_score": 0.474,
+          "titles": [
+            "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+            "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-03",
+            "vn-20261222-06"
+          ],
+          "delta_hours": 7.06,
+          "passed_blocking": true,
+          "lex_score": 0.0508,
+          "emb_cosine": 0.8984,
+          "hybrid_score": 0.4746,
+          "titles": [
+            "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+            "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-03",
+            "vn-20261222-07"
+          ],
+          "delta_hours": 7.68,
+          "passed_blocking": true,
+          "lex_score": 0.152,
+          "emb_cosine": 0.9345,
+          "hybrid_score": 0.5432,
+          "titles": [
+            "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-03",
+            "vn-20261222-08"
+          ],
+          "delta_hours": 7.88,
+          "passed_blocking": true,
+          "lex_score": 0.2207,
+          "emb_cosine": 0.9324,
+          "hybrid_score": 0.5765,
+          "titles": [
+            "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-03",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 11.32,
+          "passed_blocking": true,
+          "lex_score": 0.1334,
+          "emb_cosine": 0.9335,
+          "hybrid_score": 0.5335,
+          "titles": [
+            "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-05",
+            "vn-20261222-07"
+          ],
+          "delta_hours": 0.62,
+          "passed_blocking": true,
+          "lex_score": 0.2335,
+          "emb_cosine": 0.8996,
+          "hybrid_score": 0.5665,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-05",
+            "vn-20261222-08"
+          ],
+          "delta_hours": 0.82,
+          "passed_blocking": true,
+          "lex_score": 0.3375,
+          "emb_cosine": 0.9287,
+          "hybrid_score": 0.6331,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-05",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 4.26,
+          "passed_blocking": true,
+          "lex_score": 0.2388,
+          "emb_cosine": 0.9252,
+          "hybrid_score": 0.582,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-06",
+            "vn-20261222-07"
+          ],
+          "delta_hours": 0.62,
+          "passed_blocking": true,
+          "lex_score": 0.2315,
+          "emb_cosine": 0.9029,
+          "hybrid_score": 0.5672,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-06",
+            "vn-20261222-08"
+          ],
+          "delta_hours": 0.82,
+          "passed_blocking": true,
+          "lex_score": 0.3509,
+          "emb_cosine": 0.9298,
+          "hybrid_score": 0.6403,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-06",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 4.26,
+          "passed_blocking": true,
+          "lex_score": 0.2367,
+          "emb_cosine": 0.9277,
+          "hybrid_score": 0.5822,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 3.63,
+          "passed_blocking": true,
+          "lex_score": 0.2585,
+          "emb_cosine": 0.941,
+          "hybrid_score": 0.5997,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-08",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 3.44,
+          "passed_blocking": true,
+          "lex_score": 0.2781,
+          "emb_cosine": 0.9473,
+          "hybrid_score": 0.6127,
+          "titles": [
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-09",
+            "vn-20261222-11"
+          ],
+          "delta_hours": 3.45,
+          "passed_blocking": true,
+          "lex_score": 0.1977,
+          "emb_cosine": 0.8979,
+          "hybrid_score": 0.5478,
+          "titles": [
+            "Hơn 1,5 tỷ USD vốn ngoại chuẩn bị \"bơm\" vào thị trường, cổ phiếu nào sẽ hút tiền mạnh nhất năm 2027?",
+            "Dự báo 2027: Lợi nhuận doanh nghiệp tăng 13,1%, VN-Index có thể quay lại 1900 điểm trong nửa cuối năm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-12",
+            "vn-20261221-04"
+          ],
+          "delta_hours": 16.26,
+          "passed_blocking": true,
+          "lex_score": 0.1221,
+          "emb_cosine": 0.8911,
+          "hybrid_score": 0.5066,
+          "titles": [
+            "Cổ phiếu công nghệ Mỹ đã thực sự thoát hiểm hay chưa?",
+            "Blog chứng khoán: Nguy cơ phá đáy"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-01",
+            "vn-20261221-06"
+          ],
+          "delta_hours": 6.2,
+          "passed_blocking": true,
+          "lex_score": 0.3174,
+          "emb_cosine": 0.92,
+          "hybrid_score": 0.6187,
+          "titles": [
+            "Công ty chứng khoán nhận định gì về đáy 1600 điểm?",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-09"
+          ],
+          "delta_hours": 5.08,
+          "passed_blocking": true,
+          "lex_score": 0.3565,
+          "emb_cosine": 0.9265,
+          "hybrid_score": 0.6415,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261220-01",
+            "vn-20261219-01"
+          ],
+          "delta_hours": 13.95,
+          "passed_blocking": true,
+          "lex_score": 0.1143,
+          "emb_cosine": 0.8938,
+          "hybrid_score": 0.504,
+          "titles": [
+            "Hợp đồng Quyền chọn chỉ số: Bước tiến mới cho thị trường chứng khoán phái sinh Việt Nam",
+            "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261219-02",
+            "vn-20261218-01"
+          ],
+          "delta_hours": 11.91,
+          "passed_blocking": true,
+          "lex_score": 0.1343,
+          "emb_cosine": 0.8921,
+          "hybrid_score": 0.5132,
+          "titles": [
+            "Phó Chủ tịch Ủy ban Chứng khoán: Dự báo năm 2027 nhiều thách thức thu hút vốn ngoại",
+            "Khối ngoại bất ngờ mua ròng 142 tỷ đồng phiên cuối tuần"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261218-02",
+            "vn-20261218-03"
+          ],
+          "delta_hours": 0.83,
+          "passed_blocking": true,
+          "lex_score": 0.3859,
+          "emb_cosine": 0.9045,
+          "hybrid_score": 0.6452,
+          "titles": [
+            "Blog chứng khoán: Lực cản nặng dần",
+            "Thanh khoản sôi động, áp lực chốt lời vẫn đè nặng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261218-04",
+            "vn-20261217-01"
+          ],
+          "delta_hours": 9.58,
+          "passed_blocking": true,
+          "lex_score": 0.0942,
+          "emb_cosine": 0.9116,
+          "hybrid_score": 0.5029,
+          "titles": [
+            "Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long",
+            "Mắc kẹt vì trung bình giá cổ phiếu"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261218-05",
+            "vn-20261217-04"
+          ],
+          "delta_hours": 15.97,
+          "passed_blocking": true,
+          "lex_score": 0.1018,
+          "emb_cosine": 0.9285,
+          "hybrid_score": 0.5152,
+          "titles": [
+            "VN-Index tiếp tục giảm, vùng hỗ trợ 1630-1640 cần lưu ý",
+            "Áp lực bán tăng, cổ phiếu nhỏ bị chốt lời, VN-Index mất mốc 1650"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261217-02",
+            "vn-20261217-06"
+          ],
+          "delta_hours": 9.88,
+          "passed_blocking": true,
+          "lex_score": 0.2565,
+          "emb_cosine": 0.8921,
+          "hybrid_score": 0.5743,
+          "titles": [
+            "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
+            "Dòng tiền tiếp tục “né” cổ phiếu blue-chips"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261217-03",
+            "vn-20261217-05"
+          ],
+          "delta_hours": 4.98,
+          "passed_blocking": true,
+          "lex_score": 0.3328,
+          "emb_cosine": 0.9085,
+          "hybrid_score": 0.6206,
+          "titles": [
+            "Áp lực bán của khối ngoại còn kéo dài sang năm 2027 sau khi xả ròng gần 138 nghìn tỷ năm 2026?",
+            "Sản lượng điện khí ước tính tăng gần 80% trong năm 2027, cổ phiếu nào được gọi tên?"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "us-20261217-01",
+            "us-20261216-02"
+          ],
+          "delta_hours": 25.95,
+          "passed_blocking": true,
+          "lex_score": 0.2681,
+          "emb_cosine": 0.9076,
+          "hybrid_score": 0.5878,
+          "titles": [
+            "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng",
+            "Chứng khoán Mỹ sụt mạnh vì cổ phiếu Nvidia tiếp tục bị xả, giá dầu thô thấp nhất 4 tháng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        }
+      ]
+    },
+    {
+      "system": "embedding_only",
+      "threshold": 0.91,
+      "cluster_count": 46,
+      "bcubed": {
+        "precision": 0.8818181818181818,
+        "recall": 0.9636363636363636,
+        "f1": 0.9209135691894313
+      },
+      "pairwise": {
+        "tp": 3,
+        "fp": 9,
+        "fn": 2,
+        "tn": 1471,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 12,
+        "precision": 0.25,
+        "recall": 0.6,
+        "f1": 0.35294117647058826
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            0.818182,
+            0.936364
+          ],
+          "recall": [
+            0.927273,
+            0.990909
+          ],
+          "f1": [
+            0.879475,
+            0.956554
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            0.538462
+          ],
+          "recall": [
+            0.0,
+            1.0
+          ],
+          "f1": [
+            0.0,
+            0.631579
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 2,
+          "total": 4,
+          "recall": 0.5,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "hard_negatives": {
+        "false_merges": 0,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": []
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 1.21,
+          "lex_score": 0.0094,
+          "emb_cosine": 0.8953,
+          "hybrid_score": 0.4523,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.65,
+          "lex_score": 0.2066,
+          "emb_cosine": 0.9112,
+          "hybrid_score": 0.5589,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        }
+      ],
+      "false_positives": [
+        {
+          "pair": [
+            "vn-20261222-03",
+            "vn-20261222-07"
+          ],
+          "delta_hours": 7.68,
+          "passed_blocking": true,
+          "lex_score": 0.152,
+          "emb_cosine": 0.9345,
+          "hybrid_score": 0.5432,
+          "titles": [
+            "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-03",
+            "vn-20261222-08"
+          ],
+          "delta_hours": 7.88,
+          "passed_blocking": true,
+          "lex_score": 0.2207,
+          "emb_cosine": 0.9324,
+          "hybrid_score": 0.5765,
+          "titles": [
+            "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-03",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 11.32,
+          "passed_blocking": true,
+          "lex_score": 0.1334,
+          "emb_cosine": 0.9335,
+          "hybrid_score": 0.5335,
+          "titles": [
+            "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 3.63,
+          "passed_blocking": true,
+          "lex_score": 0.2585,
+          "emb_cosine": 0.941,
+          "hybrid_score": 0.5997,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-08",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 3.44,
+          "passed_blocking": true,
+          "lex_score": 0.2781,
+          "emb_cosine": 0.9473,
+          "hybrid_score": 0.6127,
+          "titles": [
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-01",
+            "vn-20261221-06"
+          ],
+          "delta_hours": 6.2,
+          "passed_blocking": true,
+          "lex_score": 0.3174,
+          "emb_cosine": 0.92,
+          "hybrid_score": 0.6187,
+          "titles": [
+            "Công ty chứng khoán nhận định gì về đáy 1600 điểm?",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-09"
+          ],
+          "delta_hours": 5.08,
+          "passed_blocking": true,
+          "lex_score": 0.3565,
+          "emb_cosine": 0.9265,
+          "hybrid_score": 0.6415,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261218-04",
+            "vn-20261217-01"
+          ],
+          "delta_hours": 9.58,
+          "passed_blocking": true,
+          "lex_score": 0.0942,
+          "emb_cosine": 0.9116,
+          "hybrid_score": 0.5029,
+          "titles": [
+            "Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long",
+            "Mắc kẹt vì trung bình giá cổ phiếu"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261218-05",
+            "vn-20261217-04"
+          ],
+          "delta_hours": 15.97,
+          "passed_blocking": true,
+          "lex_score": 0.1018,
+          "emb_cosine": 0.9285,
+          "hybrid_score": 0.5152,
+          "titles": [
+            "VN-Index tiếp tục giảm, vùng hỗ trợ 1630-1640 cần lưu ý",
+            "Áp lực bán tăng, cổ phiếu nhỏ bị chốt lời, VN-Index mất mốc 1650"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        }
+      ]
+    },
+    {
+      "system": "embedding_only",
+      "threshold": 0.93,
+      "cluster_count": 51,
+      "bcubed": {
+        "precision": 0.9636363636363636,
+        "recall": 0.9454545454545454,
+        "f1": 0.9544588744588743
+      },
+      "pairwise": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 3,
+        "tn": 1478,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 4,
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1": 0.4444444444444445
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            0.927273,
+            0.990909
+          ],
+          "recall": [
+            0.9,
+            0.981818
+          ],
+          "f1": [
+            0.91818,
+            0.981734
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0,
+            1.0
+          ],
+          "f1": [
+            0.0,
+            0.8
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 1,
+          "total": 4,
+          "recall": 0.25,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "hard_negatives": {
+        "false_merges": 0,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": []
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 1.21,
+          "lex_score": 0.0094,
+          "emb_cosine": 0.8953,
+          "hybrid_score": 0.4523,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.19,
+          "lex_score": 0.2582,
+          "emb_cosine": 0.9257,
+          "hybrid_score": 0.592,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.65,
+          "lex_score": 0.2066,
+          "emb_cosine": 0.9112,
+          "hybrid_score": 0.5589,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        }
+      ],
+      "false_positives": [
+        {
+          "pair": [
+            "vn-20261222-03",
+            "vn-20261222-07"
+          ],
+          "delta_hours": 7.68,
+          "passed_blocking": true,
+          "lex_score": 0.152,
+          "emb_cosine": 0.9345,
+          "hybrid_score": 0.5432,
+          "titles": [
+            "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-08",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 3.44,
+          "passed_blocking": true,
+          "lex_score": 0.2781,
+          "emb_cosine": 0.9473,
+          "hybrid_score": 0.6127,
+          "titles": [
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        }
+      ]
+    },
+    {
+      "system": "embedding_only",
+      "threshold": 0.95,
+      "cluster_count": 54,
+      "bcubed": {
+        "precision": 1.0,
+        "recall": 0.9272727272727272,
+        "f1": 0.9622641509433962
+      },
+      "pairwise": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 4,
+        "tn": 1480,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 1,
+        "precision": 1.0,
+        "recall": 0.2,
+        "f1": 0.33333333333333337
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            1.0,
+            1.0
+          ],
+          "recall": [
+            0.881818,
+            0.963636
+          ],
+          "f1": [
+            0.937198,
+            0.981481
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0,
+            0.666667
+          ],
+          "f1": [
+            0.0,
+            0.8
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 0,
+          "total": 4,
+          "recall": 0.0,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "hard_negatives": {
+        "false_merges": 0,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": []
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 1.21,
+          "lex_score": 0.0094,
+          "emb_cosine": 0.8953,
+          "hybrid_score": 0.4523,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.19,
+          "lex_score": 0.2582,
+          "emb_cosine": 0.9257,
+          "hybrid_score": 0.592,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.65,
+          "lex_score": 0.2066,
+          "emb_cosine": 0.9112,
+          "hybrid_score": 0.5589,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "us-20261218-01",
+            "us-20261218-02"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.37,
+          "lex_score": 0.6921,
+          "emb_cosine": 0.9488,
+          "hybrid_score": 0.8204,
+          "titles": [
+            "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
+            "Giá dầu, chứng khoán Mỹ cùng tăng mạnh"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        }
+      ],
+      "false_positives": []
+    },
+    {
+      "system": "hybrid",
+      "threshold": 0.55,
+      "cluster_count": 42,
+      "bcubed": {
+        "precision": 0.7909090909090909,
+        "recall": 0.9454545454545454,
+        "f1": 0.8613041408852927
+      },
+      "pairwise": {
+        "tp": 2,
+        "fp": 14,
+        "fn": 3,
+        "tn": 1466,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 16,
+        "precision": 0.125,
+        "recall": 0.4,
+        "f1": 0.19047619047619047
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            0.727273,
+            0.859091
+          ],
+          "recall": [
+            0.9,
+            0.981818
+          ],
+          "f1": [
+            0.812742,
+            0.908579
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            0.3
+          ],
+          "recall": [
+            0.0,
+            1.0
+          ],
+          "f1": [
+            0.0,
+            0.4
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 1,
+          "total": 4,
+          "recall": 0.25,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "hard_negatives": {
+        "false_merges": 2,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.125,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 1,
+            "total": 3,
+            "false_merge_rate": 0.3333333333333333
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 1,
+            "total": 3,
+            "false_merge_rate": 0.3333333333333333
+          }
+        },
+        "merged_pairs": [
+          {
+            "pair": [
+              "us-20261216-02",
+              "us-20261217-01"
+            ],
+            "category": "same_ticker_diff_event",
+            "reason": "Cùng us:NVDA (cách 25.95h, lọt blocking): phiên Mỹ 15/12 bị xả hàng vs phân tích vốn hóa 2 tháng"
+          },
+          {
+            "pair": [
+              "vn-20261218-02",
+              "vn-20261218-03"
+            ],
+            "category": "blog_vs_news_same_day",
+            "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 18/12 (cách 0.83h)"
+          }
+        ]
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 1.21,
+          "lex_score": 0.0094,
+          "emb_cosine": 0.8953,
+          "hybrid_score": 0.4523,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.19,
+          "lex_score": 0.2582,
+          "emb_cosine": 0.9257,
+          "hybrid_score": 0.592,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.65,
+          "lex_score": 0.2066,
+          "emb_cosine": 0.9112,
+          "hybrid_score": 0.5589,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        }
+      ],
+      "false_positives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-05"
+          ],
+          "delta_hours": 4.77,
+          "passed_blocking": true,
+          "lex_score": 0.2277,
+          "emb_cosine": 0.8959,
+          "hybrid_score": 0.5618,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "Sắc đỏ tiếp tục lan rộng, thanh khoản thấp “giật mình”"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-05",
+            "vn-20261222-07"
+          ],
+          "delta_hours": 0.62,
+          "passed_blocking": true,
+          "lex_score": 0.2335,
+          "emb_cosine": 0.8996,
+          "hybrid_score": 0.5665,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-05",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 4.26,
+          "passed_blocking": true,
+          "lex_score": 0.2388,
+          "emb_cosine": 0.9252,
+          "hybrid_score": 0.582,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-06",
+            "vn-20261222-07"
+          ],
+          "delta_hours": 0.62,
+          "passed_blocking": true,
+          "lex_score": 0.2315,
+          "emb_cosine": 0.9029,
+          "hybrid_score": 0.5672,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-06",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 4.26,
+          "passed_blocking": true,
+          "lex_score": 0.2367,
+          "emb_cosine": 0.9277,
+          "hybrid_score": 0.5822,
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-10"
+          ],
+          "delta_hours": 3.63,
+          "passed_blocking": true,
+          "lex_score": 0.2585,
+          "emb_cosine": 0.941,
+          "hybrid_score": 0.5997,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-08",
+            "vn-20261221-01"
+          ],
+          "delta_hours": 17.87,
+          "passed_blocking": true,
+          "lex_score": 0.3958,
+          "emb_cosine": 0.919,
+          "hybrid_score": 0.6574,
+          "titles": [
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+            "Công ty chứng khoán nhận định gì về đáy 1600 điểm?"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-09",
+            "vn-20261221-02"
+          ],
+          "delta_hours": 16.29,
+          "passed_blocking": true,
+          "lex_score": 0.2384,
+          "emb_cosine": 0.8886,
+          "hybrid_score": 0.5635,
+          "titles": [
+            "Hơn 1,5 tỷ USD vốn ngoại chuẩn bị \"bơm\" vào thị trường, cổ phiếu nào sẽ hút tiền mạnh nhất năm 2027?",
+            "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-09"
+          ],
+          "delta_hours": 5.08,
+          "passed_blocking": true,
+          "lex_score": 0.3565,
+          "emb_cosine": 0.9265,
+          "hybrid_score": 0.6415,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-06",
+            "vn-20261221-08"
+          ],
+          "delta_hours": 3.42,
+          "passed_blocking": true,
+          "lex_score": 0.2382,
+          "emb_cosine": 0.8965,
+          "hybrid_score": 0.5674,
+          "titles": [
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm",
+            "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261218-01",
+            "vn-20261218-04"
+          ],
+          "delta_hours": 5.05,
+          "passed_blocking": true,
+          "lex_score": 0.2187,
+          "emb_cosine": 0.8827,
+          "hybrid_score": 0.5507,
+          "titles": [
+            "Khối ngoại bất ngờ mua ròng 142 tỷ đồng phiên cuối tuần",
+            "Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261218-02",
+            "vn-20261218-03"
+          ],
+          "delta_hours": 0.83,
+          "passed_blocking": true,
+          "lex_score": 0.3859,
+          "emb_cosine": 0.9045,
+          "hybrid_score": 0.6452,
+          "titles": [
+            "Blog chứng khoán: Lực cản nặng dần",
+            "Thanh khoản sôi động, áp lực chốt lời vẫn đè nặng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261217-02",
+            "vn-20261217-03"
+          ],
+          "delta_hours": 2.35,
+          "passed_blocking": true,
+          "lex_score": 0.4199,
+          "emb_cosine": 0.9071,
+          "hybrid_score": 0.6635,
+          "titles": [
+            "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
+            "Áp lực bán của khối ngoại còn kéo dài sang năm 2027 sau khi xả ròng gần 138 nghìn tỷ năm 2026?"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "us-20261217-01",
+            "us-20261216-02"
+          ],
+          "delta_hours": 25.95,
+          "passed_blocking": true,
+          "lex_score": 0.2681,
+          "emb_cosine": 0.9076,
+          "hybrid_score": 0.5878,
+          "titles": [
+            "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng",
+            "Chứng khoán Mỹ sụt mạnh vì cổ phiếu Nvidia tiếp tục bị xả, giá dầu thô thấp nhất 4 tháng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        }
+      ]
+    },
+    {
+      "system": "hybrid",
+      "threshold": 0.6,
+      "cluster_count": 49,
+      "bcubed": {
+        "precision": 0.9272727272727272,
+        "recall": 0.9454545454545454,
+        "f1": 0.9362753751103267
+      },
+      "pairwise": {
+        "tp": 2,
+        "fp": 4,
+        "fn": 3,
+        "tn": 1476,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 6,
+        "precision": 0.3333333333333333,
+        "recall": 0.4,
+        "f1": 0.3636363636363636
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            0.881591,
+            0.972727
+          ],
+          "recall": [
+            0.9,
+            0.981818
+          ],
+          "f1": [
+            0.899137,
+            0.967994
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            0.75
+          ],
+          "recall": [
+            0.0,
+            1.0
+          ],
+          "f1": [
+            0.0,
+            0.706092
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 1,
+          "total": 4,
+          "recall": 0.25,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "hard_negatives": {
+        "false_merges": 1,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0625,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 1,
+            "total": 3,
+            "false_merge_rate": 0.3333333333333333
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": [
+          {
+            "pair": [
+              "vn-20261218-02",
+              "vn-20261218-03"
+            ],
+            "category": "blog_vs_news_same_day",
+            "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 18/12 (cách 0.83h)"
+          }
+        ]
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 1.21,
+          "lex_score": 0.0094,
+          "emb_cosine": 0.8953,
+          "hybrid_score": 0.4523,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.19,
+          "lex_score": 0.2582,
+          "emb_cosine": 0.9257,
+          "hybrid_score": 0.592,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.65,
+          "lex_score": 0.2066,
+          "emb_cosine": 0.9112,
+          "hybrid_score": 0.5589,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        }
+      ],
+      "false_positives": [
+        {
+          "pair": [
+            "vn-20261222-08",
+            "vn-20261221-01"
+          ],
+          "delta_hours": 17.87,
+          "passed_blocking": true,
+          "lex_score": 0.3958,
+          "emb_cosine": 0.919,
+          "hybrid_score": 0.6574,
+          "titles": [
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+            "Công ty chứng khoán nhận định gì về đáy 1600 điểm?"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-09"
+          ],
+          "delta_hours": 5.08,
+          "passed_blocking": true,
+          "lex_score": 0.3565,
+          "emb_cosine": 0.9265,
+          "hybrid_score": 0.6415,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261218-02",
+            "vn-20261218-03"
+          ],
+          "delta_hours": 0.83,
+          "passed_blocking": true,
+          "lex_score": 0.3859,
+          "emb_cosine": 0.9045,
+          "hybrid_score": 0.6452,
+          "titles": [
+            "Blog chứng khoán: Lực cản nặng dần",
+            "Thanh khoản sôi động, áp lực chốt lời vẫn đè nặng"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261217-02",
+            "vn-20261217-03"
+          ],
+          "delta_hours": 2.35,
+          "passed_blocking": true,
+          "lex_score": 0.4199,
+          "emb_cosine": 0.9071,
+          "hybrid_score": 0.6635,
+          "titles": [
+            "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
+            "Áp lực bán của khối ngoại còn kéo dài sang năm 2027 sau khi xả ròng gần 138 nghìn tỷ năm 2026?"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        }
+      ]
+    },
+    {
+      "system": "hybrid",
+      "threshold": 0.65,
+      "cluster_count": 51,
+      "bcubed": {
+        "precision": 0.9636363636363636,
+        "recall": 0.9454545454545454,
+        "f1": 0.9544588744588743
+      },
+      "pairwise": {
+        "tp": 2,
+        "fp": 2,
+        "fn": 3,
+        "tn": 1478,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 4,
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1": 0.4444444444444445
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            0.927273,
+            0.990909
+          ],
+          "recall": [
+            0.9,
+            0.981818
+          ],
+          "f1": [
+            0.922167,
+            0.981481
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0,
+            1.0
+          ],
+          "f1": [
+            0.0,
+            0.8
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 1,
+          "total": 4,
+          "recall": 0.25,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "hard_negatives": {
+        "false_merges": 0,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": []
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 1.21,
+          "lex_score": 0.0094,
+          "emb_cosine": 0.8953,
+          "hybrid_score": 0.4523,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.19,
+          "lex_score": 0.2582,
+          "emb_cosine": 0.9257,
+          "hybrid_score": 0.592,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.65,
+          "lex_score": 0.2066,
+          "emb_cosine": 0.9112,
+          "hybrid_score": 0.5589,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        }
+      ],
+      "false_positives": [
+        {
+          "pair": [
+            "vn-20261222-08",
+            "vn-20261221-01"
+          ],
+          "delta_hours": 17.87,
+          "passed_blocking": true,
+          "lex_score": 0.3958,
+          "emb_cosine": 0.919,
+          "hybrid_score": 0.6574,
+          "titles": [
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+            "Công ty chứng khoán nhận định gì về đáy 1600 điểm?"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261217-02",
+            "vn-20261217-03"
+          ],
+          "delta_hours": 2.35,
+          "passed_blocking": true,
+          "lex_score": 0.4199,
+          "emb_cosine": 0.9071,
+          "hybrid_score": 0.6635,
+          "titles": [
+            "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ",
+            "Áp lực bán của khối ngoại còn kéo dài sang năm 2027 sau khi xả ròng gần 138 nghìn tỷ năm 2026?"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ]
+        }
+      ]
+    },
+    {
+      "system": "hybrid",
+      "threshold": 0.7,
+      "cluster_count": 53,
+      "bcubed": {
+        "precision": 1.0,
+        "recall": 0.9454545454545454,
+        "f1": 0.9719626168224299
+      },
+      "pairwise": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 3,
+        "tn": 1480,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 2,
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714285714285715
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            1.0,
+            1.0
+          ],
+          "recall": [
+            0.9,
+            0.981818
+          ],
+          "f1": [
+            0.947368,
+            0.990826
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0,
+            1.0
+          ],
+          "f1": [
+            0.0,
+            1.0
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 1,
+          "total": 4,
+          "recall": 0.25,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "hard_negatives": {
+        "false_merges": 0,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": []
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 1.21,
+          "lex_score": 0.0094,
+          "emb_cosine": 0.8953,
+          "hybrid_score": 0.4523,
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.19,
+          "lex_score": 0.2582,
+          "emb_cosine": 0.9257,
+          "hybrid_score": 0.592,
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "cause": "score_below_threshold",
+          "delta_hours": 0.65,
+          "lex_score": 0.2066,
+          "emb_cosine": 0.9112,
+          "hybrid_score": 0.5589,
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ]
+        }
+      ],
+      "false_positives": []
+    }
+  ],
+  "positive_pairs_scores": [
+    {
+      "pair": [
+        "us-20261218-01",
+        "us-20261218-02"
+      ],
+      "delta_hours": 0.37,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.6902,
+      "word_sim": 0.6934,
+      "lex_score": 0.6921,
+      "emb_cosine": 0.9488,
+      "hybrid_score": 0.8204,
+      "titles": [
+        "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
+        "Giá dầu, chứng khoán Mỹ cùng tăng mạnh"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnExpress"
+      ],
+      "slice": "cross_publisher_same_event"
+    },
+    {
+      "pair": [
+        "vn-20261222-07",
+        "vn-20261222-08"
+      ],
+      "delta_hours": 0.19,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.4142,
+      "word_sim": 0.1543,
+      "lex_score": 0.2582,
+      "emb_cosine": 0.9257,
+      "hybrid_score": 0.592,
+      "titles": [
+        "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+        "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+      ],
+      "publishers": [
+        "VnExpress",
+        "VnEconomy"
+      ],
+      "slice": "cross_publisher_same_event"
+    },
+    {
+      "pair": [
+        "vn-20261221-05",
+        "vn-20261221-06"
+      ],
+      "delta_hours": 0.65,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3397,
+      "word_sim": 0.1179,
+      "lex_score": 0.2066,
+      "emb_cosine": 0.9112,
+      "hybrid_score": 0.5589,
+      "titles": [
+        "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+        "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+      ],
+      "publishers": [
+        "VnExpress",
+        "VnEconomy"
+      ],
+      "slice": "cross_publisher_same_event"
+    },
+    {
+      "pair": [
+        "vn-20261223-02",
+        "vn-20261223-04"
+      ],
+      "delta_hours": 1.21,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.0234,
+      "word_sim": 0.0,
+      "lex_score": 0.0094,
+      "emb_cosine": 0.8953,
+      "hybrid_score": 0.4523,
+      "titles": [
+        "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+        "VN-Index lại được “vớt” từ đáy 1600 điểm"
+      ],
+      "publishers": [
+        "VnExpress",
+        "VnEconomy"
+      ],
+      "slice": "cross_publisher_same_event"
+    },
+    {
+      "pair": [
+        "vn-20261222-05",
+        "vn-20261222-06"
+      ],
+      "delta_hours": 0.0,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.8854,
+      "word_sim": 0.8,
+      "lex_score": 0.8341,
+      "emb_cosine": 0.9916,
+      "hybrid_score": 0.9129,
+      "titles": [
+        "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+        "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "slice": "same_publisher_duplicate"
+    }
+  ],
+  "hard_negative_pairs_scores": [
+    {
+      "pair": [
+        "us-20261219-01",
+        "us-20261218-02"
+      ],
+      "delta_hours": 25.12,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.8519,
+      "word_sim": 0.8165,
+      "lex_score": 0.8307,
+      "emb_cosine": 0.9702,
+      "hybrid_score": 0.9004,
+      "titles": [
+        "Cả chứng khoán Mỹ và giá dầu cùng tăng mạnh tuần này",
+        "Giá dầu, chứng khoán Mỹ cùng tăng mạnh"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnExpress"
+      ],
+      "category": "adjacent_trading_day",
+      "reason": "Chứng khoán Mỹ và giá dầu tăng mạnh phiên 17/12 (đăng 18/12) vs phiên 18/12 & tổng kết tuần (đăng 19/12)"
+    },
+    {
+      "pair": [
+        "vn-20261221-04",
+        "vn-20261218-02"
+      ],
+      "delta_hours": 71.78,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.0609,
+      "word_sim": 0.0,
+      "lex_score": 0.0243,
+      "emb_cosine": 0.9548,
+      "hybrid_score": 0.4895,
+      "titles": [
+        "Blog chứng khoán: Nguy cơ phá đáy",
+        "Blog chứng khoán: Lực cản nặng dần"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "same_series_diff_day",
+      "reason": "Cùng tiền tố series 'Blog chứng khoán:' nhưng khác phiên 18/12 vs 21/12"
+    },
+    {
+      "pair": [
+        "vn-20261218-01",
+        "vn-20261217-02"
+      ],
+      "delta_hours": 22.71,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.4992,
+      "word_sim": 0.3814,
+      "lex_score": 0.4285,
+      "emb_cosine": 0.9463,
+      "hybrid_score": 0.6874,
+      "titles": [
+        "Khối ngoại bất ngờ mua ròng 142 tỷ đồng phiên cuối tuần",
+        "Khối ngoại tiếp tục xả hàng, bán ròng 744 tỷ"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "opposite_direction_flow",
+      "reason": "Khối ngoại bán ròng 744 tỷ phiên 17/12 vs bất ngờ mua ròng 142 tỷ phiên 18/12"
+    },
+    {
+      "pair": [
+        "vn-20261222-08",
+        "vn-20261221-06"
+      ],
+      "delta_hours": 24.07,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.3985,
+      "word_sim": 0.252,
+      "lex_score": 0.3106,
+      "emb_cosine": 0.9442,
+      "hybrid_score": 0.6274,
+      "titles": [
+        "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+        "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "adjacent_trading_day",
+      "reason": "VN-Index đáy 1600 phiên 21/12 vs phiên 22/12 khác ranh giới ngày giao dịch"
+    },
+    {
+      "pair": [
+        "vn-20261223-04",
+        "vn-20261222-08"
+      ],
+      "delta_hours": 23.99,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.4575,
+      "word_sim": 0.4364,
+      "lex_score": 0.4449,
+      "emb_cosine": 0.9417,
+      "hybrid_score": 0.6933,
+      "titles": [
+        "VN-Index lại được “vớt” từ đáy 1600 điểm",
+        "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "adjacent_trading_day",
+      "reason": "VN-Index đáy 1600 phiên 22/12 vs phiên 23/12 khác ranh giới ngày giao dịch"
+    },
+    {
+      "pair": [
+        "vn-20261222-02",
+        "vn-20261221-02"
+      ],
+      "delta_hours": 25.77,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.486,
+      "word_sim": 0.3482,
+      "lex_score": 0.4033,
+      "emb_cosine": 0.9386,
+      "hybrid_score": 0.671,
+      "titles": [
+        "Khối ngoại gây ấn tượng khi bất ngờ mua ròng gần 400 tỷ",
+        "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "opposite_direction_flow",
+      "reason": "Khối ngoại bán ròng hơn 700 tỷ phiên 21/12 vs bất ngờ mua ròng gần 400 tỷ phiên 22/12"
+    },
+    {
+      "pair": [
+        "vn-20261222-05",
+        "vn-20261221-04"
+      ],
+      "delta_hours": 23.92,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.2357,
+      "word_sim": 0.2582,
+      "lex_score": 0.2492,
+      "emb_cosine": 0.929,
+      "hybrid_score": 0.5891,
+      "titles": [
+        "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+        "Blog chứng khoán: Nguy cơ phá đáy"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "same_series_diff_day",
+      "reason": "Cùng tiền tố series 'Blog chứng khoán:' nhưng khác phiên 21/12 vs 22/12"
+    },
+    {
+      "pair": [
+        "vn-20261222-05",
+        "vn-20261222-08"
+      ],
+      "delta_hours": 0.82,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3367,
+      "word_sim": 0.3381,
+      "lex_score": 0.3375,
+      "emb_cosine": 0.9287,
+      "hybrid_score": 0.6331,
+      "titles": [
+        "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+        "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "blog_vs_news_same_day",
+      "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 22/12 (cách 0.82h)"
+    },
+    {
+      "pair": [
+        "us-20261223-01",
+        "us-20261222-01"
+      ],
+      "delta_hours": 23.52,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.4359,
+      "word_sim": 0.2357,
+      "lex_score": 0.3158,
+      "emb_cosine": 0.9266,
+      "hybrid_score": 0.6212,
+      "titles": [
+        "Chứng khoán Mỹ mất điểm vì cổ phiếu chip lại bị xả, giá dầu leo thang mạnh",
+        "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "adjacent_trading_day",
+      "reason": "Chứng khoán Mỹ và giá dầu phiên thứ Hai 21/12 vs phiên thứ Ba 22/12"
+    },
+    {
+      "pair": [
+        "vn-20261223-01",
+        "vn-20261222-02"
+      ],
+      "delta_hours": 23.18,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.5495,
+      "word_sim": 0.3873,
+      "lex_score": 0.4522,
+      "emb_cosine": 0.9158,
+      "hybrid_score": 0.684,
+      "titles": [
+        "Khối ngoại quay lại bán ròng",
+        "Khối ngoại gây ấn tượng khi bất ngờ mua ròng gần 400 tỷ"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "opposite_direction_flow",
+      "reason": "Khối ngoại mua ròng gần 400 tỷ phiên 22/12 vs quay lại bán ròng phiên 23/12"
+    },
+    {
+      "pair": [
+        "vn-20261223-03",
+        "vn-20261222-05"
+      ],
+      "delta_hours": 24.15,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.0886,
+      "word_sim": 0.0,
+      "lex_score": 0.0354,
+      "emb_cosine": 0.9127,
+      "hybrid_score": 0.4741,
+      "titles": [
+        "Blog chứng khoán: Dòng tiền quá yếu",
+        "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "same_series_diff_day",
+      "reason": "Cùng tiền tố series 'Blog chứng khoán:' nhưng khác phiên 22/12 vs 23/12"
+    },
+    {
+      "pair": [
+        "us-20261217-01",
+        "us-20261216-02"
+      ],
+      "delta_hours": 25.95,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3687,
+      "word_sim": 0.201,
+      "lex_score": 0.2681,
+      "emb_cosine": 0.9076,
+      "hybrid_score": 0.5878,
+      "titles": [
+        "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng",
+        "Chứng khoán Mỹ sụt mạnh vì cổ phiếu Nvidia tiếp tục bị xả, giá dầu thô thấp nhất 4 tháng"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "same_ticker_diff_event",
+      "reason": "Cùng us:NVDA (cách 25.95h, lọt blocking): phiên Mỹ 15/12 bị xả hàng vs phân tích vốn hóa 2 tháng"
+    },
+    {
+      "pair": [
+        "vn-20261218-02",
+        "vn-20261218-03"
+      ],
+      "delta_hours": 0.83,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.417,
+      "word_sim": 0.3651,
+      "lex_score": 0.3859,
+      "emb_cosine": 0.9045,
+      "hybrid_score": 0.6452,
+      "titles": [
+        "Blog chứng khoán: Lực cản nặng dần",
+        "Thanh khoản sôi động, áp lực chốt lời vẫn đè nặng"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "blog_vs_news_same_day",
+      "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 18/12 (cách 0.83h)"
+    },
+    {
+      "pair": [
+        "us-20261219-02",
+        "us-20261217-01"
+      ],
+      "delta_hours": 45.88,
+      "passed_blocking": false,
+      "date_conflict": false,
+      "char_sim": 0.1966,
+      "word_sim": 0.0,
+      "lex_score": 0.0786,
+      "emb_cosine": 0.8976,
+      "hybrid_score": 0.4881,
+      "titles": [
+        "Các nghị sĩ Quốc hội Mỹ đang nắm bao nhiêu cổ phiếu Nvidia?",
+        "Nvidia mất gần một nửa giá trị vốn hóa thị trường chỉ sau hơn hai tháng"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "same_ticker_diff_event",
+      "reason": "Cùng us:NVDA nhưng khác sự kiện: vốn hóa giảm gần nửa vs nghị sĩ Mỹ kê khai nắm giữ cổ phiếu"
+    },
+    {
+      "pair": [
+        "vn-20261222-02",
+        "vn-20261222-09"
+      ],
+      "delta_hours": 9.48,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.2384,
+      "word_sim": 0.1667,
+      "lex_score": 0.1954,
+      "emb_cosine": 0.8856,
+      "hybrid_score": 0.5405,
+      "titles": [
+        "Khối ngoại gây ấn tượng khi bất ngờ mua ròng gần 400 tỷ",
+        "Hơn 1,5 tỷ USD vốn ngoại chuẩn bị \"bơm\" vào thị trường, cổ phiếu nào sẽ hút tiền mạnh nhất năm 2027?"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "same_ticker_diff_event",
+      "reason": "Cùng vn:FPT từ tickers.py v2 (cách 9.48h, lọt blocking): dự báo vốn ETF FTSE 2027 vs khối ngoại mua ròng phiên 22/12"
+    },
+    {
+      "pair": [
+        "vn-20261223-03",
+        "vn-20261223-04"
+      ],
+      "delta_hours": 0.98,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.0,
+      "word_sim": 0.0,
+      "lex_score": 0.0,
+      "emb_cosine": 0.8735,
+      "hybrid_score": 0.4367,
+      "titles": [
+        "Blog chứng khoán: Dòng tiền quá yếu",
+        "VN-Index lại được “vớt” từ đáy 1600 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ],
+      "category": "blog_vs_news_same_day",
+      "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 23/12 (cách 0.98h)"
+    }
+  ],
+  "top_blocked_negatives": [
+    {
+      "pair": [
+        "vn-20261222-08",
+        "vn-20261222-10"
+      ],
+      "delta_hours": 3.44,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.4638,
+      "word_sim": 0.1543,
+      "lex_score": 0.2781,
+      "emb_cosine": 0.9473,
+      "hybrid_score": 0.6127,
+      "titles": [
+        "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+        "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261222-07",
+        "vn-20261222-10"
+      ],
+      "delta_hours": 3.63,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3962,
+      "word_sim": 0.1667,
+      "lex_score": 0.2585,
+      "emb_cosine": 0.941,
+      "hybrid_score": 0.5997,
+      "titles": [
+        "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+        "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+      ],
+      "publishers": [
+        "VnExpress",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261222-03",
+        "vn-20261222-07"
+      ],
+      "delta_hours": 7.68,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.38,
+      "word_sim": 0.0,
+      "lex_score": 0.152,
+      "emb_cosine": 0.9345,
+      "hybrid_score": 0.5432,
+      "titles": [
+        "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+        "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnExpress"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261222-03",
+        "vn-20261222-10"
+      ],
+      "delta_hours": 11.32,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3336,
+      "word_sim": 0.0,
+      "lex_score": 0.1334,
+      "emb_cosine": 0.9335,
+      "hybrid_score": 0.5335,
+      "titles": [
+        "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+        "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261222-03",
+        "vn-20261222-08"
+      ],
+      "delta_hours": 7.88,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3375,
+      "word_sim": 0.1429,
+      "lex_score": 0.2207,
+      "emb_cosine": 0.9324,
+      "hybrid_score": 0.5765,
+      "titles": [
+        "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
+        "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261223-04",
+        "vn-20261222-03"
+      ],
+      "delta_hours": 16.11,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.2982,
+      "word_sim": 0.0,
+      "lex_score": 0.1193,
+      "emb_cosine": 0.9312,
+      "hybrid_score": 0.5253,
+      "titles": [
+        "VN-Index lại được “vớt” từ đáy 1600 điểm",
+        "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261222-06",
+        "vn-20261222-08"
+      ],
+      "delta_hours": 0.82,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3701,
+      "word_sim": 0.3381,
+      "lex_score": 0.3509,
+      "emb_cosine": 0.9298,
+      "hybrid_score": 0.6403,
+      "titles": [
+        "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
+        "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261222-05",
+        "vn-20261222-08"
+      ],
+      "delta_hours": 0.82,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3367,
+      "word_sim": 0.3381,
+      "lex_score": 0.3375,
+      "emb_cosine": 0.9287,
+      "hybrid_score": 0.6331,
+      "titles": [
+        "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+        "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261218-05",
+        "vn-20261217-04"
+      ],
+      "delta_hours": 15.97,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.2546,
+      "word_sim": 0.0,
+      "lex_score": 0.1018,
+      "emb_cosine": 0.9285,
+      "hybrid_score": 0.5152,
+      "titles": [
+        "VN-Index tiếp tục giảm, vùng hỗ trợ 1630-1640 cần lưu ý",
+        "Áp lực bán tăng, cổ phiếu nhỏ bị chốt lời, VN-Index mất mốc 1650"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261222-06",
+        "vn-20261222-10"
+      ],
+      "delta_hours": 4.26,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3178,
+      "word_sim": 0.1826,
+      "lex_score": 0.2367,
+      "emb_cosine": 0.9277,
+      "hybrid_score": 0.5822,
+      "titles": [
+        "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
+        "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261221-05",
+        "vn-20261221-09"
+      ],
+      "delta_hours": 5.08,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.4806,
+      "word_sim": 0.2739,
+      "lex_score": 0.3565,
+      "emb_cosine": 0.9265,
+      "hybrid_score": 0.6415,
+      "titles": [
+        "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+        "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?"
+      ],
+      "publishers": [
+        "VnExpress",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261222-05",
+        "vn-20261222-10"
+      ],
+      "delta_hours": 4.26,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.323,
+      "word_sim": 0.1826,
+      "lex_score": 0.2388,
+      "emb_cosine": 0.9252,
+      "hybrid_score": 0.582,
+      "titles": [
+        "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+        "Cổ phiếu trụ ép VN-Index rơi sát mốc 1600 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261221-01",
+        "vn-20261221-06"
+      ],
+      "delta_hours": 6.2,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.3853,
+      "word_sim": 0.2722,
+      "lex_score": 0.3174,
+      "emb_cosine": 0.92,
+      "hybrid_score": 0.6187,
+      "titles": [
+        "Công ty chứng khoán nhận định gì về đáy 1600 điểm?",
+        "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261222-08",
+        "vn-20261221-01"
+      ],
+      "delta_hours": 17.87,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.5265,
+      "word_sim": 0.3086,
+      "lex_score": 0.3958,
+      "emb_cosine": 0.919,
+      "hybrid_score": 0.6574,
+      "titles": [
+        "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
+        "Công ty chứng khoán nhận định gì về đáy 1600 điểm?"
+      ],
+      "publishers": [
+        "VnEconomy",
+        "VnEconomy"
+      ]
+    },
+    {
+      "pair": [
+        "vn-20261218-04",
+        "vn-20261217-01"
+      ],
+      "delta_hours": 9.58,
+      "passed_blocking": true,
+      "date_conflict": false,
+      "char_sim": 0.2354,
+      "word_sim": 0.0,
+      "lex_score": 0.0942,
+      "emb_cosine": 0.9116,
+      "hybrid_score": 0.5029,
+      "titles": [
+        "Nhà đầu tư bắt đáy cổ phiếu Dược Cửu Long",
+        "Mắc kẹt vì trung bình giá cổ phiếu"
+      ],
+      "publishers": [
+        "VnExpress",
+        "VnExpress"
+      ]
+    }
+  ]
+}

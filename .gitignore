@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+eval/local/
+eval/snapshots_local/
+eval/fulltext/
+eval/*.local.jsonl
+benchmark.json
+.env
+.venv-eval/

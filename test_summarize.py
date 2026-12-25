@@ -1,8 +1,17 @@
 import unittest
+from contextlib import redirect_stdout
 from datetime import datetime, timedelta, timezone
-from unittest.mock import patch
+from io import StringIO
+from unittest.mock import MagicMock, patch
 
-from summarize import SUMMARY_REVISION, source_match, summarize_articles
+from summarize import (
+    FETCH_HEADERS,
+    SUMMARY_REVISION,
+    article_paragraphs,
+    fetch_article,
+    source_match,
+    summarize_articles,
+)
 
 
 class SourceMatchTests(unittest.TestCase):
@@ -73,4 +82,137 @@ class IncrementalSummaryTests(unittest.TestCase):
         summarize_articles({"vn": [item]}, {}, self.now)
         summarize_articles({"vn": [item]}, {item["url"]: item}, self.now + timedelta(minutes=10))
         fetch.assert_called_once()
+        load.assert_not_called()
+
+    def test_article_paragraphs_sends_user_agent_header(self):
+        html = (
+            '<html><head><meta property="og:description" content="Tóm tắt mở đầu."></head>'
+            '<body><article class="fck_detail">'
+            '<p class="Normal">Đoạn nội dung thứ nhất đủ dài để kiểm tra.</p>'
+            '<p class="Normal">Đoạn nội dung thứ hai đủ dài để kiểm tra.</p>'
+            "</article></body></html>"
+        ).encode("utf-8")
+        mock_response = MagicMock()
+        mock_response.__enter__.return_value = mock_response
+        mock_response.url = "https://vnexpress.net/test-article-123.html"
+        mock_response.iter_content.return_value = [html]
+        mock_response.raise_for_status.return_value = None
+
+        with patch("requests.get", return_value=mock_response) as mock_get:
+            paragraphs = article_paragraphs("https://vnexpress.net/test-article-123.html")
+
+        self.assertEqual(len(paragraphs), 3)
+        mock_get.assert_called_once_with(
+            "https://vnexpress.net/test-article-123.html",
+            headers=FETCH_HEADERS,
+            timeout=(5, 8),
+            stream=True,
+        )
+        self.assertTrue(FETCH_HEADERS["User-Agent"])
+
+    def test_fetch_article_logs_http_status_and_error_details_for_vnexpress(self):
+        article = {
+            "url": "https://vnexpress.net/test-403.html",
+            "publisher": "VnExpress",
+        }
+        err = OSError("403 Client Error: Forbidden")
+        err.response = MagicMock(status_code=403)
+
+        buf = StringIO()
+        with patch("summarize.article_paragraphs", side_effect=err), redirect_stdout(buf):
+            result = fetch_article(article)
+        self.assertIsNone(result)
+        log = buf.getvalue()
+        self.assertIn("VnExpress", log)
+        self.assertIn("OSError", log)
+        self.assertIn("status=403", log)
+        self.assertIn(article["url"], log)
+
+        buf2 = StringIO()
+        with patch(
+            "summarize.article_paragraphs", side_effect=ValueError("Article body unavailable")
+        ), redirect_stdout(buf2):
+            result2 = fetch_article(article)
+        self.assertIsNone(result2)
+        log2 = buf2.getvalue()
+        self.assertIn("VnExpress", log2)
+        self.assertIn("ValueError", log2)
+        self.assertIn("Article body unavailable", log2)
+        self.assertIn(article["url"], log2)
+
+    def test_fetch_article_reraises_import_error_after_logging(self):
+        article = {
+            "url": "https://vnexpress.net/test-import.html",
+            "publisher": "VnExpress",
+        }
+        buf = StringIO()
+        with patch(
+            "summarize.article_paragraphs", side_effect=ImportError("No module named 'bs4'")
+        ), redirect_stdout(buf):
+            with self.assertRaises(ImportError):
+                fetch_article(article)
+        log = buf.getvalue()
+        self.assertIn("VnExpress", log)
+        self.assertIn("ImportError", log)
+        self.assertIn("No module named 'bs4'", log)
+
+    @patch("summarize.load_model")
+    @patch.dict("os.environ", {"HF_TOKEN": "dummy", "BARTPHO_BUNDLE_KEY": "dummy"})
+    def test_import_error_during_recheck_preserves_verified_summaries(self, load):
+        checked_at = (self.now - timedelta(hours=7)).isoformat()
+        saved = dict(
+            self.article,
+            publisher="VnEconomy",
+            summary=self.excerpt,
+            summary_revision=SUMMARY_REVISION,
+            summary_checked_at=checked_at,
+        )
+        retained_item = {
+            "url": saved["url"],
+            "title": saved["title"],
+            "publisher": saved["publisher"],
+            "published_at": saved["published_at"],
+        }
+        fresh_item = {
+            "url": "https://vnexpress.net/fresh-news.html",
+            "title": "Tin mới VnExpress",
+            "publisher": "VnExpress",
+            "published_at": self.now.isoformat(),
+        }
+        buf = StringIO()
+        with patch(
+            "summarize.article_paragraphs", side_effect=ImportError("No module named 'requests'")
+        ), redirect_stdout(buf):
+            summarize_articles(
+                {"vn": [retained_item, fresh_item]},
+                {saved["url"]: saved},
+                self.now,
+            )
+
+        self.assertEqual(retained_item["summary"], self.excerpt)
+        self.assertEqual(retained_item["summary_revision"], SUMMARY_REVISION)
+        self.assertEqual(retained_item["summary_checked_at"], checked_at)
+        self.assertNotIn("summary_to_recheck", retained_item)
+        self.assertNotIn("summary_retry_at", fresh_item)
+        self.assertIn("skipping 6h recheck", buf.getvalue())
+        load.assert_not_called()
+
+    @patch("summarize.load_model")
+    @patch.dict("os.environ", {"HF_TOKEN": "dummy", "BARTPHO_BUNDLE_KEY": "dummy"})
+    def test_import_error_on_pending_articles_skips_retry_backoff_and_model(self, load):
+        fresh_item = {
+            "url": "https://vnexpress.net/fresh-only.html",
+            "title": "Tin mới VnExpress",
+            "publisher": "VnExpress",
+            "published_at": self.now.isoformat(),
+        }
+        buf = StringIO()
+        with patch(
+            "summarize.article_paragraphs", side_effect=ImportError("No module named 'bs4'")
+        ), redirect_stdout(buf):
+            summarize_articles({"vn": [fresh_item]}, {}, self.now)
+
+        self.assertNotIn("summary_retry_at", fresh_item)
+        self.assertNotIn("summary", fresh_item)
+        self.assertIn("Source reader unavailable", buf.getvalue())
         load.assert_not_called()

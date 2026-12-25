@@ -1,0 +1,776 @@
+{
+  "dataset_summary": {
+    "article_count": 55,
+    "gold_event_count": 50,
+    "multi_article_event_count": 5,
+    "positive_pairs": 5,
+    "market_publisher_counts": {
+      "us:VnEconomy": 9,
+      "us:VnExpress": 1,
+      "vn:VnEconomy": 35,
+      "vn:VnExpress": 10
+    },
+    "min_positive_pairs_threshold": 15,
+    "thin_sample_warning": true
+  },
+  "tier1_tickers": {
+    "tickers_version": "v2",
+    "coverage": {
+      "numerator": 8,
+      "denominator": 55,
+      "rate": 0.14545454545454545
+    },
+    "by_market": {
+      "us": {
+        "numerator": 4,
+        "denominator": 10,
+        "rate": 0.4
+      },
+      "vn": {
+        "numerator": 4,
+        "denominator": 45,
+        "rate": 0.08888888888888889
+      }
+    },
+    "quality": null
+  },
+  "config": {
+    "threshold": 0.45,
+    "typo_char_threshold": 0.85,
+    "multi_ticker_threshold": 0.6,
+    "ticker_window_hours": 36.0,
+    "market_window_hours": 18.0,
+    "duplicate_window_minutes": 120.0,
+    "linkage": "average",
+    "n_resamples": 1000,
+    "seed": 42
+  },
+  "systems": {
+    "all_singleton": {
+      "cluster_count": 55,
+      "bcubed": {
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523
+      },
+      "pairwise": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "tn": 1480,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            1.0,
+            1.0
+          ],
+          "recall": [
+            0.854545,
+            0.954545
+          ],
+          "f1": [
+            0.921569,
+            0.976744
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0
+          ],
+          "f1": [
+            0.0,
+            0.0
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 0,
+          "total": 1,
+          "recall": 0.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 0,
+          "total": 4,
+          "recall": 0.0,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "blocking_recall": {
+        "numerator": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "fn_causes": {
+        "title_vocab_mismatch": 5
+      },
+      "paraphrase_fn_share": {
+        "numerator": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "us-20261218-01",
+            "us-20261218-02"
+          ],
+          "titles": [
+            "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
+            "Giá dầu, chứng khoán Mỹ cùng tăng mạnh"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.37,
+          "passed_blocking": true,
+          "char_sim": 0.6902,
+          "word_sim": 0.6934,
+          "score": 0.6921,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.65,
+          "passed_blocking": true,
+          "char_sim": 0.3397,
+          "word_sim": 0.1179,
+          "score": 0.2066,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261222-05",
+            "vn-20261222-06"
+          ],
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+            "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.0,
+          "passed_blocking": true,
+          "char_sim": 0.8854,
+          "word_sim": 0.8,
+          "score": 0.8341,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.19,
+          "passed_blocking": true,
+          "char_sim": 0.4142,
+          "word_sim": 0.1543,
+          "score": 0.2582,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 1.21,
+          "passed_blocking": true,
+          "char_sim": 0.0234,
+          "word_sim": 0.0,
+          "score": 0.0094,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        }
+      ],
+      "false_positives": [],
+      "hard_negatives": {
+        "false_merges": 0,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": []
+      }
+    },
+    "exact_match": {
+      "cluster_count": 55,
+      "bcubed": {
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523
+      },
+      "pairwise": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "tn": 1480,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            1.0,
+            1.0
+          ],
+          "recall": [
+            0.854545,
+            0.954545
+          ],
+          "f1": [
+            0.921569,
+            0.976744
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            0.0
+          ],
+          "recall": [
+            0.0,
+            0.0
+          ],
+          "f1": [
+            0.0,
+            0.0
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 0,
+          "total": 1,
+          "recall": 0.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 0,
+          "total": 4,
+          "recall": 0.0,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "blocking_recall": {
+        "numerator": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "fn_causes": {
+        "title_vocab_mismatch": 5
+      },
+      "paraphrase_fn_share": {
+        "numerator": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "us-20261218-01",
+            "us-20261218-02"
+          ],
+          "titles": [
+            "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
+            "Giá dầu, chứng khoán Mỹ cùng tăng mạnh"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnExpress"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.37,
+          "passed_blocking": true,
+          "char_sim": 0.6902,
+          "word_sim": 0.6934,
+          "score": 0.6921,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.65,
+          "passed_blocking": true,
+          "char_sim": 0.3397,
+          "word_sim": 0.1179,
+          "score": 0.2066,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261222-05",
+            "vn-20261222-06"
+          ],
+          "titles": [
+            "Blog chứng khoán: Có cầu bắt đáy quanh 1600 điểm",
+            "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm"
+          ],
+          "publishers": [
+            "VnEconomy",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.0,
+          "passed_blocking": true,
+          "char_sim": 0.8854,
+          "word_sim": 0.8,
+          "score": 0.8341,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.19,
+          "passed_blocking": true,
+          "char_sim": 0.4142,
+          "word_sim": 0.1543,
+          "score": 0.2582,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 1.21,
+          "passed_blocking": true,
+          "char_sim": 0.0234,
+          "word_sim": 0.0,
+          "score": 0.0094,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        }
+      ],
+      "false_positives": [],
+      "hard_negatives": {
+        "false_merges": 0,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": []
+      }
+    },
+    "lexical": {
+      "cluster_count": 53,
+      "bcubed": {
+        "precision": 1.0,
+        "recall": 0.9454545454545454,
+        "f1": 0.9719626168224299
+      },
+      "pairwise": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 3,
+        "tn": 1480,
+        "positive_pairs": 5,
+        "predicted_positive_pairs": 2,
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714285714285715
+      },
+      "bootstrap_ci_95": {
+        "bcubed": {
+          "precision": [
+            1.0,
+            1.0
+          ],
+          "recall": [
+            0.9,
+            0.981818
+          ],
+          "f1": [
+            0.947368,
+            0.990826
+          ]
+        },
+        "pairwise": {
+          "precision": [
+            0.0,
+            1.0
+          ],
+          "recall": [
+            0.0,
+            1.0
+          ],
+          "f1": [
+            0.0,
+            1.0
+          ]
+        },
+        "n_resamples": 1000,
+        "seed": 42,
+        "alpha": 0.05
+      },
+      "positive_slices": {
+        "same_publisher_duplicate": {
+          "tp": 1,
+          "total": 1,
+          "recall": 1.0,
+          "blocking_passed": 1,
+          "blocking_recall": 1.0
+        },
+        "cross_publisher_same_event": {
+          "tp": 1,
+          "total": 4,
+          "recall": 0.25,
+          "blocking_passed": 4,
+          "blocking_recall": 1.0
+        },
+        "same_publisher_other": {
+          "tp": 0,
+          "total": 0,
+          "recall": 0.0,
+          "blocking_passed": 0,
+          "blocking_recall": 0.0
+        }
+      },
+      "blocking_recall": {
+        "numerator": 5,
+        "denominator": 5,
+        "rate": 1.0
+      },
+      "fn_causes": {
+        "title_vocab_mismatch": 3
+      },
+      "paraphrase_fn_share": {
+        "numerator": 3,
+        "denominator": 3,
+        "rate": 1.0
+      },
+      "false_negatives": [
+        {
+          "pair": [
+            "vn-20261221-05",
+            "vn-20261221-06"
+          ],
+          "titles": [
+            "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
+            "Áp lực bán tháo tăng vọt, VN-Index tìm về đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.65,
+          "passed_blocking": true,
+          "char_sim": 0.3397,
+          "word_sim": 0.1179,
+          "score": 0.2066,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261222-07",
+            "vn-20261222-08"
+          ],
+          "titles": [
+            "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
+            "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 0.19,
+          "passed_blocking": true,
+          "char_sim": 0.4142,
+          "word_sim": 0.1543,
+          "score": 0.2582,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        },
+        {
+          "pair": [
+            "vn-20261223-02",
+            "vn-20261223-04"
+          ],
+          "titles": [
+            "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
+            "VN-Index lại được “vớt” từ đáy 1600 điểm"
+          ],
+          "publishers": [
+            "VnExpress",
+            "VnEconomy"
+          ],
+          "tickers": [
+            [],
+            []
+          ],
+          "delta_hours": 1.21,
+          "passed_blocking": true,
+          "char_sim": 0.0234,
+          "word_sim": 0.0,
+          "score": 0.0094,
+          "date_conflict": false,
+          "same_gold": true,
+          "same_pred": false,
+          "cause": "title_vocab_mismatch"
+        }
+      ],
+      "false_positives": [],
+      "hard_negatives": {
+        "false_merges": 0,
+        "total_pairs": 16,
+        "skipped_pairs": 0,
+        "false_merge_rate": 0.0,
+        "by_category": {
+          "adjacent_trading_day": {
+            "false_merges": 0,
+            "total": 4,
+            "false_merge_rate": 0.0
+          },
+          "blog_vs_news_same_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "opposite_direction_flow": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_series_diff_day": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          },
+          "same_ticker_diff_event": {
+            "false_merges": 0,
+            "total": 3,
+            "false_merge_rate": 0.0
+          }
+        },
+        "merged_pairs": []
+      }
+    }
+  }
+}

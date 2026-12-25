@@ -1,0 +1,16 @@
+{"article_a_id": "vn-20261222-08", "article_b_id": "vn-20261223-04", "category": "adjacent_trading_day", "reason": "VN-Index đáy 1600 phiên 22/12 vs phiên 23/12 khác ranh giới ngày giao dịch"}
+{"article_a_id": "vn-20261221-06", "article_b_id": "vn-20261222-08", "category": "adjacent_trading_day", "reason": "VN-Index đáy 1600 phiên 21/12 vs phiên 22/12 khác ranh giới ngày giao dịch"}
+{"article_a_id": "us-20261218-02", "article_b_id": "us-20261219-01", "category": "adjacent_trading_day", "reason": "Chứng khoán Mỹ và giá dầu tăng mạnh phiên 17/12 (đăng 18/12) vs phiên 18/12 & tổng kết tuần (đăng 19/12)"}
+{"article_a_id": "us-20261222-01", "article_b_id": "us-20261223-01", "category": "adjacent_trading_day", "reason": "Chứng khoán Mỹ và giá dầu phiên thứ Hai 21/12 vs phiên thứ Ba 22/12"}
+{"article_a_id": "us-20261217-01", "article_b_id": "us-20261219-02", "category": "same_ticker_diff_event", "reason": "Cùng us:NVDA nhưng khác sự kiện: vốn hóa giảm gần nửa vs nghị sĩ Mỹ kê khai nắm giữ cổ phiếu"}
+{"article_a_id": "us-20261216-02", "article_b_id": "us-20261217-01", "category": "same_ticker_diff_event", "reason": "Cùng us:NVDA (cách 25.95h, lọt blocking): phiên Mỹ 15/12 bị xả hàng vs phân tích vốn hóa 2 tháng"}
+{"article_a_id": "vn-20261222-09", "article_b_id": "vn-20261222-02", "category": "same_ticker_diff_event", "reason": "Cùng vn:FPT từ tickers.py v2 (cách 9.48h, lọt blocking): dự báo vốn ETF FTSE 2027 vs khối ngoại mua ròng phiên 22/12"}
+{"article_a_id": "vn-20261221-04", "article_b_id": "vn-20261222-05", "category": "same_series_diff_day", "reason": "Cùng tiền tố series 'Blog chứng khoán:' nhưng khác phiên 21/12 vs 22/12"}
+{"article_a_id": "vn-20261222-05", "article_b_id": "vn-20261223-03", "category": "same_series_diff_day", "reason": "Cùng tiền tố series 'Blog chứng khoán:' nhưng khác phiên 22/12 vs 23/12"}
+{"article_a_id": "vn-20261218-02", "article_b_id": "vn-20261221-04", "category": "same_series_diff_day", "reason": "Cùng tiền tố series 'Blog chứng khoán:' nhưng khác phiên 18/12 vs 21/12"}
+{"article_a_id": "vn-20261222-05", "article_b_id": "vn-20261222-08", "category": "blog_vs_news_same_day", "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 22/12 (cách 0.82h)"}
+{"article_a_id": "vn-20261218-02", "article_b_id": "vn-20261218-03", "category": "blog_vs_news_same_day", "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 18/12 (cách 0.83h)"}
+{"article_a_id": "vn-20261223-03", "article_b_id": "vn-20261223-04", "category": "blog_vs_news_same_day", "reason": "Bài bình luận Blog chứng khoán vs bản tin chốt phiên VN-Index cùng ngày 23/12 (cách 0.98h)"}
+{"article_a_id": "vn-20261222-02", "article_b_id": "vn-20261223-01", "category": "opposite_direction_flow", "reason": "Khối ngoại mua ròng gần 400 tỷ phiên 22/12 vs quay lại bán ròng phiên 23/12"}
+{"article_a_id": "vn-20261221-02", "article_b_id": "vn-20261222-02", "category": "opposite_direction_flow", "reason": "Khối ngoại bán ròng hơn 700 tỷ phiên 21/12 vs bất ngờ mua ròng gần 400 tỷ phiên 22/12"}
+{"article_a_id": "vn-20261217-02", "article_b_id": "vn-20261218-01", "category": "opposite_direction_flow", "reason": "Khối ngoại bán ròng 744 tỷ phiên 17/12 vs bất ngờ mua ròng 142 tỷ phiên 18/12"}

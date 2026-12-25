@@ -5,7 +5,9 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "6,16,26,36,46,56 * * * *"
+    # Unified 30-minute cadence matching template.html and README.md
+    # (keep any external scheduler calling workflow_dispatch aligned to 30m).
+    - cron: "*/30 * * * *"
 
 concurrency:
   group: pages
@@ -24,8 +26,13 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-      - name: Test source matching
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test Python suite
         run: python -m unittest
+      - name: Test JavaScript suite
+        run: node --test test_*.js
       - name: Install source reader
         continue-on-error: true
         timeout-minutes: 2
@@ -46,7 +53,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/index.html site/bulletin.json site/tickers.json summary-cache.json
+          git add site/index.html site/bulletin.json site/tickers.json site/health.json summary-cache.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh market bulletin'
             git push origin HEAD:main

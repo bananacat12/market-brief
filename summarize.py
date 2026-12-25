@@ -10,6 +10,7 @@ import re
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+import threading
 from unicodedata import normalize
 from urllib.parse import urlsplit
 from zipfile import ZipFile
@@ -17,10 +18,13 @@ from zipfile import ZipFile
 
 SUMMARY_REVISION = "bartpho-lora-evidence-v2"
 RECHECK_INTERVAL = timedelta(hours=6)
+RECHECK_GRACE_PERIOD = timedelta(hours=24)
 MAX_EXCERPT_WORDS = 25
 MAX_SENTENCE_CANDIDATES = 12
+_LAST_FETCH_ERROR = threading.local()
 ADAPTER_BUNDLE = Path(__file__).parent / "model" / "bartpho.enc"
 ADAPTER_CONTEXT = b"market-brief adapter v1"
+FETCH_HEADERS = {"User-Agent": "VN-US Market Brief (public article verifier)"}
 DATA_SELECTORS = {
     "vneconomy.vn": ".article-layout.main-detail-page p",
     "vnexpress.net": "article.fck_detail p.Normal",
@@ -88,7 +92,7 @@ def article_paragraphs(url):
 
     host = urlsplit(url).hostname
     selector = DATA_SELECTORS[host]
-    with requests.get(url, timeout=(5, 8), stream=True) as response:
+    with requests.get(url, headers=FETCH_HEADERS, timeout=(5, 8), stream=True) as response:
         response.raise_for_status()
         final = urlsplit(response.url)
         if final.scheme != "https" or final.hostname not in (host, f"www.{host}"):
@@ -108,12 +112,131 @@ def article_paragraphs(url):
     return list(dict.fromkeys(p for p in paragraphs if p))
 
 
+def classify_fetch_error(error):
+    """Classify article fetch exceptions into (category, status_code, is_transient)."""
+    if isinstance(error, ImportError):
+        return "import_error", None, False
+    status = getattr(getattr(error, "response", None), "status_code", None)
+    if not isinstance(status, int):
+        status = None
+    if status == 429:
+        return "http_429", status, True
+    if status is not None and 500 <= status < 600:
+        return "http_5xx", status, True
+    if status is not None and 400 <= status < 500:
+        return "http_4xx", status, False
+    name = type(error).__name__.lower()
+    message = str(error).lower()
+    if isinstance(error, TimeoutError) or "timeout" in name or "timed out" in message:
+        return "timeout", status, True
+    if isinstance(error, OSError):
+        return "network_error", status, True
+    if isinstance(error, ValueError):
+        if "unavailable" in message:
+            return "selector_empty", status, False
+        if "redirect" in message:
+            return "redirect_error", status, False
+        if "limit" in message:
+            return "size_limit", status, False
+        return "parse_error", status, False
+    if isinstance(error, KeyError):
+        return "unsupported_host", status, False
+    return "unknown_error", status, False
+
+
+def _format_fetch_error(article, error):
+    url = article.get("url", "")
+    publisher = article.get("publisher") or urlsplit(url).hostname or "unknown"
+    status = getattr(getattr(error, "response", None), "status_code", None)
+    status_part = f", status={status}" if status is not None else ""
+    detail = str(error).strip()
+    detail_part = f" - {detail}" if detail else ""
+    return f"Article could not be fetched [{publisher}] ({type(error).__name__}{status_part}): {url}{detail_part}"
+
+
+def _build_fetch_error_info(article, error):
+    url = article.get("url", "")
+    publisher = article.get("publisher") or urlsplit(url).hostname or "unknown"
+    category, status_code, is_transient = classify_fetch_error(error)
+    return {
+        "url": url,
+        "publisher": publisher,
+        "category": category,
+        "status_code": status_code,
+        "transient": is_transient,
+        "error_type": type(error).__name__,
+        "detail": str(error).strip(),
+    }
+
+
 def fetch_article(article):
+    _LAST_FETCH_ERROR.info = None
     try:
         return article_paragraphs(article["url"])
-    except (ImportError, KeyError, ValueError, OSError):
-        print(f'Article could not be fetched: {article["url"]}')
+    except ImportError as error:
+        _LAST_FETCH_ERROR.info = _build_fetch_error_info(article, error)
+        print(_format_fetch_error(article, error))
+        raise
+    except (KeyError, ValueError, OSError) as error:
+        _LAST_FETCH_ERROR.info = _build_fetch_error_info(article, error)
+        print(_format_fetch_error(article, error))
         return None
+
+
+def _fetch_article_with_meta(article):
+    _LAST_FETCH_ERROR.info = None
+    paragraphs = fetch_article(article)
+    err_info = getattr(_LAST_FETCH_ERROR, "info", None)
+    return paragraphs, err_info
+
+
+def _record_fetch_error(stats, article, err_info, phase):
+    url = article.get("url", "")
+    publisher = article.get("publisher") or urlsplit(url).hostname or "unknown"
+    if err_info is None:
+        entry = {
+            "url": url,
+            "publisher": publisher,
+            "category": "unknown_error",
+            "status_code": None,
+            "transient": False,
+            "error_type": "UnknownError",
+            "detail": "",
+            "phase": phase,
+        }
+    else:
+        entry = dict(err_info, phase=phase)
+        publisher = entry.get("publisher") or publisher
+    stats["fetch_errors"].append(entry)
+    pub_counts = stats["publisher_fetch_errors"].setdefault(publisher, {})
+    category = entry["category"]
+    pub_counts[category] = pub_counts.get(category, 0) + 1
+
+
+def _new_summarize_stats():
+    return {
+        "reader_unavailable": False,
+        "credentials_unavailable": False,
+        "inference_error": None,
+        "fetch_errors": [],
+        "publisher_fetch_errors": {},
+        "recheck_total": 0,
+        "recheck_verified": 0,
+        "recheck_content_changed": 0,
+        "recheck_transient_preserved": 0,
+        "recheck_transient_expired": 0,
+        "recheck_permanent_failed": 0,
+        "recheck_skipped_reader_unavailable": 0,
+        "pending_total": 0,
+        "pending_fetched": 0,
+        "pending_fetch_failed": 0,
+        "pending_gate_rejected": 0,
+        "pending_runtime_failed": 0,
+        "pending_summarized": 0,
+        "runtime_failed_urls": [],
+        "fetch_failed_urls": [],
+        "gate_rejected_urls": [],
+    }
 
 
 def load_model(adapter, token):
@@ -192,18 +315,26 @@ def install_cpu_inference():
 
 def summarize_articles(markets, prior_by_url, now):
     """Run inference once per article URL and periodically validate its saved evidence."""
+    stats = _new_summarize_stats()
     pending = []
     retained = []
     for articles in markets.values():
         for article in articles:
             prior = dict(prior_by_url.get(article["url"], {}))
-            for key in ("summary", "summary_revision", "summary_checked_at", "summary_to_recheck", "summary_retry_at"):
+            for key in (
+                "summary",
+                "summary_revision",
+                "summary_checked_at",
+                "summary_to_recheck",
+                "summary_recheck_error_since",
+                "summary_retry_at",
+            ):
                 article.pop(key, None)
             if prior.get("summary_revision"):
                 article["summary_revision"] = prior["summary_revision"]
                 if prior["title"] != article["title"] or prior["published_at"] != article["published_at"]:
                     continue
-                for key in ("summary", "summary_checked_at", "summary_to_recheck"):
+                for key in ("summary", "summary_checked_at", "summary_to_recheck", "summary_recheck_error_since"):
                     if key in prior:
                         article[key] = prior[key]
                 candidate = prior.get("summary") or prior.get("summary_to_recheck")
@@ -217,35 +348,101 @@ def summarize_articles(markets, prior_by_url, now):
             else:
                 pending.append(article)
 
+    stats["recheck_total"] = len(retained)
+    stats["pending_total"] = len(pending)
+
+    reader_unavailable = False
     if retained:
         with ThreadPoolExecutor(max_workers=6) as pool:
-            fetched = pool.map(fetch_article, (article for article, _ in retained))
-            for (article, candidate), paragraphs in zip(retained, fetched, strict=True):
-                article["summary_checked_at"] = now.isoformat()
-                article.pop("summary_to_recheck", None)
-                article["summary"] = None
-                if paragraphs and source_match(article["title"], candidate, sentences(paragraphs)) == candidate:
-                    article["summary"] = candidate
-                elif not paragraphs:
-                    article["summary_to_recheck"] = candidate
+            try:
+                fetched = list(pool.map(_fetch_article_with_meta, (article for article, _ in retained)))
+            except ImportError as error:
+                reader_unavailable = True
+                stats["reader_unavailable"] = True
+                stats["recheck_skipped_reader_unavailable"] = len(retained)
+                print(
+                    f"Source reader unavailable ({error}); skipping 6h recheck to preserve verified summaries."
+                )
+            else:
+                for (article, candidate), (paragraphs, err_info) in zip(retained, fetched, strict=True):
+                    if paragraphs:
+                        article["summary_checked_at"] = now.isoformat()
+                        article.pop("summary_to_recheck", None)
+                        article.pop("summary_recheck_error_since", None)
+                        if source_match(article["title"], candidate, sentences(paragraphs)) == candidate:
+                            article["summary"] = candidate
+                            stats["recheck_verified"] += 1
+                        else:
+                            article["summary"] = None
+                            stats["recheck_content_changed"] += 1
+                            stats["gate_rejected_urls"].append(article["url"])
+                        continue
+
+                    _record_fetch_error(stats, article, err_info, phase="recheck")
+                    is_transient = bool(err_info and err_info.get("transient"))
+                    had_live_summary = bool(article.get("summary"))
+                    if is_transient and had_live_summary:
+                        error_since_raw = article.get("summary_recheck_error_since") or now.isoformat()
+                        elapsed = now - datetime.fromisoformat(error_since_raw)
+                        if elapsed < RECHECK_GRACE_PERIOD:
+                            article["summary"] = candidate
+                            article["summary_recheck_error_since"] = error_since_raw
+                            article.pop("summary_to_recheck", None)
+                            stats["recheck_transient_preserved"] += 1
+                        else:
+                            article["summary"] = None
+                            article["summary_to_recheck"] = candidate
+                            article["summary_checked_at"] = now.isoformat()
+                            article.pop("summary_recheck_error_since", None)
+                            stats["recheck_transient_expired"] += 1
+                            stats["fetch_failed_urls"].append(article["url"])
+                    else:
+                        article["summary"] = None
+                        article["summary_checked_at"] = now.isoformat()
+                        article.pop("summary_recheck_error_since", None)
+                        status_code = err_info.get("status_code") if err_info else None
+                        if status_code in (404, 410):
+                            article.pop("summary_to_recheck", None)
+                        else:
+                            article["summary_to_recheck"] = candidate
+                        stats["recheck_permanent_failed"] += 1
+                        stats["fetch_failed_urls"].append(article["url"])
 
     token, key = os.environ.get("HF_TOKEN"), os.environ.get("BARTPHO_BUNDLE_KEY")
     if not pending:
         print("No unprocessed articles; BARTpho skipped.")
-        return
+        return stats
+    if reader_unavailable:
+        stats["fetch_failed_urls"].extend(article["url"] for article in pending)
+        print("Source reader unavailable; fresh articles use headline links.")
+        return stats
     if not token or not key:
+        stats["credentials_unavailable"] = True
+        stats["pending_runtime_failed"] = len(pending)
+        stats["runtime_failed_urls"].extend(article["url"] for article in pending)
         print("BARTpho credentials unavailable; fresh articles use headline links.")
-        return
+        return stats
     work = []
     with ThreadPoolExecutor(max_workers=6) as pool:
-        for article, paragraphs in zip(pending, pool.map(fetch_article, pending), strict=True):
+        try:
+            fetched_pending = list(pool.map(_fetch_article_with_meta, pending))
+        except ImportError as error:
+            stats["reader_unavailable"] = True
+            stats["fetch_failed_urls"].extend(article["url"] for article in pending)
+            print(f"Source reader unavailable ({error}); fresh articles use headline links.")
+            return stats
+        for article, (paragraphs, err_info) in zip(pending, fetched_pending, strict=True):
             if paragraphs:
                 work.append((article, paragraphs))
             else:
+                _record_fetch_error(stats, article, err_info, phase="pending")
                 article["summary_retry_at"] = (now + RECHECK_INTERVAL).isoformat()
+                stats["pending_fetch_failed"] += 1
+                stats["fetch_failed_urls"].append(article["url"])
+    stats["pending_fetched"] = len(work)
     if not work:
         print("No usable body for unprocessed articles; BARTpho skipped.")
-        return
+        return stats
     if os.environ.get("MARKET_BRIEF_INSTALL_INFERENCE") == "1":
         install_cpu_inference()
     with TemporaryDirectory() as tmp:
@@ -254,12 +451,21 @@ def summarize_articles(markets, prior_by_url, now):
         torch, tokenizer, model = load_model(root, token)
         accepted = 0
         for article, paragraphs in work:
-            article["summary_revision"] = SUMMARY_REVISION
-            article["summary_checked_at"] = now.isoformat()
             try:
-                article["summary"] = generate(torch, tokenizer, model, paragraphs, article["title"])
+                generated = generate(torch, tokenizer, model, paragraphs, article["title"])
             except (RuntimeError, ValueError) as error:
                 print(f'Inference failed ({type(error).__name__}): {article["url"]}')
+                stats["pending_runtime_failed"] += 1
+                stats["runtime_failed_urls"].append(article["url"])
                 continue
-            accepted += bool(article["summary"])
+            article["summary_revision"] = SUMMARY_REVISION
+            article["summary_checked_at"] = now.isoformat()
+            article["summary"] = generated
+            if generated:
+                accepted += 1
+                stats["pending_summarized"] += 1
+            else:
+                stats["pending_gate_rejected"] += 1
+                stats["gate_rejected_urls"].append(article["url"])
         print(f"BARTpho completed: {accepted} verified summaries out of {len(work)} candidates.")
+    return stats

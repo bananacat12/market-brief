@@ -7,6 +7,7 @@ import re
 from unicodedata import normalize
 
 
+TICKERS_VERSION = "v2"
 VALID_EXCHANGES = {
     "vn": {"HOSE", "HNX", "UPCOM"},
     "us": {"NASDAQ", "NYSE", "AMEX"},
@@ -30,12 +31,24 @@ EXCHANGE_PREFIX_RE = re.compile(
 DOLLAR_SYMBOL_RE = re.compile(r"(?<![\w$])\$(?P<symbol>[A-Z0-9]{1,6})(?!\w)")
 PREFIX_STOCK_CONTEXT = re.compile(
     r"(?<!\w)(?:mã\s+cổ\s+phiếu|mã\s+ck|cổ\s+phiếu|mã|cp|doanh\s+nghiệp|tập\s+đoàn|ctcp|công\s+ty)"
-    r"(?:\s+[A-Z0-9]{2,6}\s*(?:,|/|và|&))*\s*$",
+    r"(?:\s+(?-i:[A-Z0-9]{2,6})\s*(?:,|/|và|&))*\s*$",
+    re.I,
+)
+PREFIX_ENUM_STOCK_CONTEXT = re.compile(
+    r"(?<!\w)(?:mã\s+cổ\s+phiếu|mã\s+ck|cổ\s+phiếu|các\s+mã)\b[^.;:—–]{0,80}?"
+    r"\b(?:gồm(?:\s+có)?|bao\s+gồm|như|kể\s+đến|đơn\s+cử)(?:\s*:\s*|\s+)"
+    r"(?:(?-i:[A-Z0-9]{2,6})\s*(?:,|/|&|\bvà\b)\s*)*$",
     re.I,
 )
 SUFFIX_STOCK_CONTEXT = re.compile(
-    r"^(?:\s*(?:,|/|và|&)\s*[A-Z0-9]{2,6})*\s+"
-    r"(?:(?:cùng|đều)\s+)?(?:nằm\s+trong\s+nhóm\s+cổ\s+phiếu|là\s+cổ\s+phiếu|cổ\s+phiếu|"
+    r"^(?:\s*(?:,|/|và|&)\s*(?-i:[A-Z0-9]{2,6}))*\s+"
+    r"(?:(?:cùng|đều|cũng)\s+)?(?:"
+    r"nằm\s+trong\s+nhóm\s+(?:cổ\s+phiếu|hỗ\s+trợ\s+chỉ\s+số|dẫn\s+dắt(?:\s+(?:chỉ\s+số|thị\s+trường))?|"
+    r"kéo\s+(?:tăng|giảm|chỉ\s+số)|gây\s+áp\s+lực|hút\s+(?:tiền|dòng\s+tiền)|được\s+mua\s+ròng|bị\s+bán\s+ròng)|"
+    r"hỗ\s+trợ\s+chỉ\s+số|dẫn\s+dắt\s+(?:chỉ\s+số|thị\s+trường)|"
+    r"là\s+cổ\s+phiếu|cổ\s+phiếu|"
+    r"(?:được|bị)\s+(?:kéo\s+(?:lên|tăng|xanh|trần|giá|chỉ\s+số)|đạp(?:\s+(?:sàn|giảm|đỏ|mạnh))?|"
+    r"bán\s+tháo|bán\s+mạnh|bán\s+ròng|mua\s+ròng|gom\s+mạnh|xả(?:\s+(?:mạnh|hàng))?|chốt\s+lời|bắt\s+đáy)|"
     r"tăng\s+trần|giảm\s+sàn|tăng|giảm|đóng\s+cửa|mở\s+cửa|"
     r"bán\s+ròng|mua\s+ròng|chốt\s+lời|bắt\s+đáy|điều\s+chỉnh|"
     r"lập\s+đỉnh|lập\s+đáy|phục\s+hồi|bị\s+xả|chia\s+cổ\s+tức|"
@@ -154,8 +167,8 @@ def _split_clauses(segment):
                 continue
             left_tokens = part[start:idx].rstrip().split()
             right_tokens = part[idx + 1 :].lstrip().split()
-            left_word = left_tokens[-1] if left_tokens else ""
-            right_word = right_tokens[0] if right_tokens else ""
+            left_word = left_tokens[-1].lstrip("(") if left_tokens else ""
+            right_word = right_tokens[0].rstrip(",.;:)") if right_tokens else ""
             if TICKER_TOKEN_RE.match(left_word) and TICKER_TOKEN_RE.match(right_word):
                 continue
             chunk = part[start:idx]
@@ -229,7 +242,11 @@ def _match_segment(segment, article_market, compiled, by_symbol, matched):
                     break
                 before = clause[: hit.start()]
                 after = clause[hit.end() :]
-                if PREFIX_STOCK_CONTEXT.search(before) or SUFFIX_STOCK_CONTEXT.search(after):
+                if (
+                    PREFIX_STOCK_CONTEXT.search(before)
+                    or PREFIX_ENUM_STOCK_CONTEXT.search(before)
+                    or SUFFIX_STOCK_CONTEXT.search(after)
+                ):
                     matched.add(key)
                     break
 

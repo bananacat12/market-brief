@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 from build import render_group
 from summarize import SUMMARY_REVISION, summarize_articles
-from tickers import load_registry, tag_article, tag_articles, validate_registry
+from tickers import TICKERS_VERSION, load_registry, tag_article, tag_articles, validate_registry
 
 
 class TickerTaggingTests(unittest.TestCase):
@@ -22,6 +22,7 @@ class TickerTaggingTests(unittest.TestCase):
         return tag_article(article, self.registry)
 
     def test_exact_registry_counts_and_no_yeg(self):
+        self.assertEqual(TICKERS_VERSION, "v2")
         vn = [item for item in self.registry if item["market"] == "vn"]
         us = [item for item in self.registry if item["market"] == "us"]
         self.assertEqual(len(vn), 10)
@@ -246,6 +247,42 @@ class TickerTaggingTests(unittest.TestCase):
         self.assertIn('href="ticker.html?market=vn&amp;symbol=DCL"', html)
         self.assertIn("DCL · HOSE", html)
         self.assertEqual(html.count('class="ticker-chip"'), 1)
+
+    def test_v2_context_fixes_enumeration_group_support_and_vic(self):
+        self.assertEqual(
+            self.tag(
+                "vn",
+                'Hơn 1,5 tỷ USD vốn ngoại chuẩn bị "bơm" vào thị trường',
+                "Các cổ phiếu khác cũng có giá trị giải ngân đáng chú ý gồm VPB, MSN, VNM, VCB và FPT.",
+            ),
+            ["vn:FPT", "vn:VCB", "vn:VNM"],
+        )
+        self.assertEqual(
+            self.tag(
+                "vn",
+                "Khối ngoại gây ấn tượng khi bất ngờ mua ròng gần 400 tỷ",
+                "MBB, VPB, FPT, DMX, KLB, MWG và SSI cũng nằm trong nhóm hỗ trợ chỉ số.",
+            ),
+            ["vn:FPT", "vn:MWG", "vn:SSI"],
+        )
+        self.assertEqual(
+            self.tag(
+                "vn",
+                "Blog chứng khoán: Nguy cơ phá đáy",
+                "Ngay cả khi VIC được kéo lên phút chót cũng không thể xoay chuyển cục diện.",
+            ),
+            ["vn:VIC"],
+        )
+
+    def test_v2_context_negative_guards(self):
+        cases = [
+            ("vn", "Khách sạn VIC được kéo dài thời gian ưu đãi cuối năm"),
+            ("vn", "Mã giảm giá cho khách hàng gồm VIC và FPT"),
+            ("vn", "Hội thảo tài chính có VIC, FPT và VNM cùng tham gia"),
+        ]
+        for market, title in cases:
+            with self.subTest(market=market, title=title):
+                self.assertEqual(self.tag(market, title), [])
 
 
 if __name__ == "__main__":
