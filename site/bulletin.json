@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-25T06:00:45+00:00",
+  "updated_at": "2026-12-25T06:30:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Những cổ phiếu tăng, giảm giá đáng chú ý trên thế giới năm 2026",
+        "url": "https://vneconomy.vn/nhung-co-phieu-tang-giam-gia-dang-chu-y-tren-the-gioi-nam-2026.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-25T06:20:20+00:00",
+        "summary": "Ở chiều ngược lại, các hãng ô tô châu Âu chịu sức ép khi doanh số tại Trung Quốc suy giảm.",
+        "tickers": []
+      },
       {
         "title": "Lợi nhuận ngành xây dựng: Cổ phiếu nào dẫn đầu tăng trưởng?",
         "url": "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm",
@@ -139,18 +148,18 @@
         "published_at": "2026-12-23T15:35:36+00:00",
         "summary": "VN-Index giảm 14 điểm, tương đương 0,86%, trong phiên giao dịch ngày 23/12, lùi sâu hơn sau nhịp hồi phục nhẹ trước đó.",
         "tickers": []
-      },
-      {
-        "title": "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
-        "url": "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-23T09:43:19+00:00",
-        "summary": "Sự thận trọng của nhà đầu tư, đặc biệt cá nhân trong nước, khiến thanh khoản thị trường suy yếu nhanh chóng.",
-        "tickers": []
       }
     ],
     "us": [
+      {
+        "title": "Phố Wall chia rẽ về chiến lược đầu tư 2027 sau một năm đầy cú sốc",
+        "url": "https://vneconomy.vn/pho-wall-chia-re-ve-chien-luoc-dau-tu-2027-sau-mot-nam-day-cu-soc.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-25T06:20:48+00:00",
+        "summary": "Bởi vậy, không ngạc nhiên khi các dự báo của Phố Wall về giai đoạn tới có sự chênh lệch lớn.",
+        "tickers": []
+      },
       {
         "title": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
         "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm",
