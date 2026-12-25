@@ -76,7 +76,6 @@
     "summary": "Một đợt bắt đáy chiều nay đã tạo hiệu quả phục hồi giá khá tốt.",
     "summary_checked_at": "2026-12-23T22:13:09+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
-    "tickers": [],
     "title": "Blog chứng khoán: Có cầu bắt đáy quay 1600 điểm",
     "url": "https://vneconomy.vn/blog-chung-khoan-co-cau-bat-day-quay-1600-diem.htm"
   },
@@ -117,7 +116,6 @@
     "summary": "Dow Jones tăng 1,2% cả tuần, S&P 500 tăng 3,3% và Nasdaq tăng 5,5%.",
     "summary_checked_at": "2026-12-24T23:00:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
-    "tickers": [],
     "title": "Cả chứng khoán Mỹ và giá dầu cùng tăng mạnh tuần này",
     "url": "https://vneconomy.vn/ca-chung-khoan-my-va-gia-dau-cung-tang-manh-tuan-nay-1311033.htm"
   },
@@ -148,9 +146,6 @@
     "summary": "Tổng giá trị cổ phiếu Nvidia mà nhóm 9 nghị sĩ này kê khai nằm trong khoảng từ 1,5 triệu đến 7 triệu USD.",
     "summary_checked_at": "2026-12-24T23:00:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
-    "tickers": [
-      "us:NVDA"
-    ],
     "title": "Các nghị sĩ Quốc hội Mỹ đang nắm bao nhiêu cổ phiếu Nvidia?",
     "url": "https://vneconomy.vn/cac-nghi-si-quoc-hoi-my-dang-nam-bao-nhieu-co-phieu-nvidia.htm"
   },
@@ -201,7 +196,6 @@
     "summary": "Chỉ số Dow Jones tăng 1.057,37 điểm, tương đương tăng 2,21%, đạt 48.973,79 điểm.",
     "summary_checked_at": "2026-12-24T23:00:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
-    "tickers": [],
     "title": "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
     "url": "https://vneconomy.vn/chung-khoan-my-tang-bung-no-nho-co-phieu-cong-nghe-duoc-mua-manh-gia-dau-tang-4.htm"
   },
@@ -216,11 +210,11 @@
     "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm"
   },
   "https://vneconomy.vn/co-phieu-cong-nghe-my-da-thuc-su-thoat-hiem-hay-chua.htm": {
-    "market": "vn",
+    "market": "us",
     "published_at": "2026-12-22T01:41:25+00:00",
     "publisher": "VnEconomy",
     "summary": "Theo tờ báo Financial Times, thị trường chứng hoán Mỹ hiện đứng giữa hai luồng tín hiệu trái chiều.",
-    "summary_checked_at": "2026-12-23T08:30:40+00:00",
+    "summary_checked_at": "2026-12-25T04:29:43+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Cổ phiếu công nghệ Mỹ đã thực sự thoát hiểm hay chưa?",
     "url": "https://vneconomy.vn/co-phieu-cong-nghe-my-da-thuc-su-thoat-hiem-hay-chua.htm"
@@ -482,7 +476,6 @@
     "summary": "Việt Nam cần làm gì để biến thỏa thuận này thành lợi thế lâu dài trong thu hút FDI?",
     "summary_checked_at": "2026-12-22T03:00:52+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
-    "tickers": [],
     "title": "Thuế quan không phải yếu tố chi phối xuất khẩu, FDI và chứng khoán Việt Nam",
     "url": "https://vneconomy.vn/thue-quan-khong-phai-yeu-to-chi-phoi-xuat-khau-fdi-va-chung-khoan-viet-nam.htm"
   },
@@ -600,7 +593,6 @@
     "summary_checked_at": "2026-12-24T23:00:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "summary_to_recheck": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
-    "tickers": [],
     "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
     "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html"
   },

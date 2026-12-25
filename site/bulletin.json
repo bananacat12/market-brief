@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:00:38+00:00",
+  "updated_at": "2026-12-25T04:29:43+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -28,7 +28,9 @@
         "market": "vn",
         "published_at": "2026-12-25T00:37:10+00:00",
         "summary": "CTG, GVR và HPG cũng nằm trong nhóm kéo giảm chỉ số.",
-        "tickers": []
+        "tickers": [
+          "vn:HPG"
+        ]
       },
       {
         "title": "Lãnh đạo Kafi dự chi hơn 14 tỷ đồng mua cổ phiếu ESOP",
@@ -197,6 +199,15 @@
         "market": "us",
         "published_at": "2026-12-22T01:56:23+00:00",
         "summary": "Chỉ số Dow Jones tăng 225,20 điểm, tương đương tăng 0,45%, đạt 49.799,83 điểm.",
+        "tickers": []
+      },
+      {
+        "title": "Cổ phiếu công nghệ Mỹ đã thực sự thoát hiểm hay chưa?",
+        "url": "https://vneconomy.vn/co-phieu-cong-nghe-my-da-thuc-su-thoat-hiem-hay-chua.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-22T01:41:25+00:00",
+        "summary": "Theo tờ báo Financial Times, thị trường chứng hoán Mỹ hiện đứng giữa hai luồng tín hiệu trái chiều.",
         "tickers": []
       },
       {
