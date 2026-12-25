@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-25T09:00:36+00:00",
+  "updated_at": "2026-12-25T09:32:08+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Blog chứng khoán: Liệu có nhịp nảy “chốt NAV”?",
+        "url": "https://vneconomy.vn/blog-chung-khoan-lieu-co-nhip-nay-chot-nav.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-25T09:25:17+00:00",
+        "summary": "Một đợt mua vào khá chủ động trong phiên chiều nay giúp cổ phiếu và điểm số hồi lên.",
+        "tickers": []
+      },
+      {
+        "title": "Dòng tiền tìm đến cổ phiếu thép",
+        "url": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-25T08:45:42+00:00",
+        "summary": "Lực mua dồn vào nhóm thép trong phiên chiều, đẩy NKG lên trần, HSG và HPG đảo chiều tăng khi VN-Index chỉ nhích 2 điểm.",
+        "tickers": []
+      },
       {
         "title": "Tiền bắt đáy kéo hồi, thanh khoản vẫn rất nhỏ",
         "url": "https://vneconomy.vn/tien-bat-day-keo-hoi-thanh-khoan-van-rat-nho.htm",
@@ -129,24 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-24T03:13:04+00:00",
         "summary": "Điện than đang có nhiều lợi thế nhờ giá đầu vào chỉ tăng nhẹ và nguồn than được bảo đảm.",
-        "tickers": []
-      },
-      {
-        "title": "Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead",
-        "url": "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-24T03:09:41+00:00",
-        "summary": "Mirae Asset cho rằng NAB nhiều khả năng rời rổ.",
-        "tickers": []
-      },
-      {
-        "title": "Cổ phiếu đắt nhất sàn cao gấp hàng nghìn lần mã rẻ",
-        "url": "https://vnexpress.net/co-phieu-dat-nhat-san-cao-gap-hang-nghin-lan-ma-re-5159413.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-23T22:00:00+00:00",
-        "summary": "Sự phân hóa về thị giá cũng xuất hiện ở nhiều thị trường quốc tế.",
         "tickers": []
       }
     ],
