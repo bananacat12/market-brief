@@ -7,30 +7,30 @@
     "max_records": 336
   },
   "latest": {
-    "started_at": "2026-12-25T11:42:22+00:00",
-    "finished_at": "2026-12-25T11:42:24+00:00",
+    "started_at": "2026-12-25T12:00:42+00:00",
+    "finished_at": "2026-12-25T12:00:44+00:00",
     "status": "healthy",
     "degraded_reasons": [],
     "duration_sec": {
-      "rss": 1.931,
+      "rss": 2.193,
       "summarize": 0.0,
-      "render": 0.007,
-      "total": 1.939
+      "render": 0.012,
+      "total": 2.207
     },
     "freshness": {
-      "updated_at": "2026-12-25T11:42:24+00:00",
+      "updated_at": "2026-12-25T12:00:44+00:00",
       "newest_article_at": "2026-12-25T11:24:50+00:00",
-      "newest_article_age_sec": 1054.0,
+      "newest_article_age_sec": 2154.0,
       "by_market": {
         "vn": {
           "count": 16,
           "newest_article_at": "2026-12-25T11:24:50+00:00",
-          "newest_article_age_sec": 1054.0
+          "newest_article_age_sec": 2154.0
         },
         "us": {
           "count": 9,
           "newest_article_at": "2026-12-25T06:20:48+00:00",
-          "newest_article_age_sec": 19296.0
+          "newest_article_age_sec": 20396.0
         }
       }
     },
@@ -1647,6 +1647,101 @@
             "count": 9,
             "newest_article_at": "2026-12-25T06:20:48+00:00",
             "newest_article_age_sec": 19296.0
+          }
+        }
+      },
+      "rss_feeds": [
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/chung-khoan.rss",
+          "section": "stocks",
+          "ok": true,
+          "article_count": 30,
+          "error": null
+        },
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/kinh-te-the-gioi.rss",
+          "section": "world",
+          "ok": true,
+          "article_count": 7,
+          "error": null
+        },
+        {
+          "publisher": "VnExpress",
+          "url": "https://vnexpress.net/rss/kinh-doanh.rss",
+          "section": "business",
+          "ok": true,
+          "article_count": 7,
+          "error": null
+        }
+      ],
+      "unavailable_feeds": [],
+      "html_fetch_errors": {
+        "total": 0,
+        "by_publisher": {},
+        "samples": []
+      },
+      "nlp": {
+        "total_articles": 25,
+        "summarized_count": 25,
+        "prior_summarized_count": 25,
+        "reader_unavailable": false,
+        "credentials_unavailable": false,
+        "inference_error": null,
+        "fallback": {
+          "total": 0,
+          "rate": 0.0,
+          "buckets": {
+            "fetch_error": 0,
+            "gate_reject": 0,
+            "runtime_error": 0
+          }
+        },
+        "ticker_coverage": {
+          "tagged_articles": 4,
+          "total_articles": 25,
+          "rate": 0.16,
+          "by_market": {
+            "vn": {
+              "tagged": 1,
+              "total": 16,
+              "rate": 0.0625
+            },
+            "us": {
+              "tagged": 3,
+              "total": 9,
+              "rate": 0.3333
+            }
+          }
+        }
+      }
+    },
+    {
+      "started_at": "2026-12-25T12:00:42+00:00",
+      "finished_at": "2026-12-25T12:00:44+00:00",
+      "status": "healthy",
+      "degraded_reasons": [],
+      "duration_sec": {
+        "rss": 2.193,
+        "summarize": 0.0,
+        "render": 0.012,
+        "total": 2.207
+      },
+      "freshness": {
+        "updated_at": "2026-12-25T12:00:44+00:00",
+        "newest_article_at": "2026-12-25T11:24:50+00:00",
+        "newest_article_age_sec": 2154.0,
+        "by_market": {
+          "vn": {
+            "count": 16,
+            "newest_article_at": "2026-12-25T11:24:50+00:00",
+            "newest_article_age_sec": 2154.0
+          },
+          "us": {
+            "count": 9,
+            "newest_article_at": "2026-12-25T06:20:48+00:00",
+            "newest_article_age_sec": 20396.0
           }
         }
       },
