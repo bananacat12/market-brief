@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-25T11:00:41+00:00",
+  "updated_at": "2026-12-25T11:30:38+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Chứng khoán Kafi: Lãnh đạo đăng ký mua 1,5 triệu cổ phiếu ESOP",
+        "url": "https://vneconomy.vn/chung-khoan-kafi-lanh-dao-dang-ky-mua-15-trieu-co-phieu-esop.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-25T11:24:50+00:00",
+        "summary": "Áp lực bán lan rộng trên nhiều nhóm ngành, trong đó có nhóm cổ phiếu chứng khoán.",
+        "tickers": []
+      },
       {
         "title": "Blog chứng khoán: Liệu có nhịp nảy “chốt NAV”?",
         "url": "https://vneconomy.vn/blog-chung-khoan-lieu-co-nhip-nay-chot-nav.htm",
@@ -138,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-24T04:57:31+00:00",
         "summary": "Không chỉ vậy, cả rổ VN30 chỉ có 5 mã xanh nhưng tới 24 mã đỏ, trong đó 17 mã giảm quá 1%.",
-        "tickers": []
-      },
-      {
-        "title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
-        "url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-24T03:13:04+00:00",
-        "summary": "Điện than đang có nhiều lợi thế nhờ giá đầu vào chỉ tăng nhẹ và nguồn than được bảo đảm.",
         "tickers": []
       }
     ],
