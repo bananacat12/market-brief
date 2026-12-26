@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:30:41+00:00",
+  "updated_at": "2026-12-26T02:50:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -219,26 +219,6 @@
         "published_at": "2026-12-22T01:41:25+00:00",
         "summary": "Theo tờ báo Financial Times, thị trường chứng hoán Mỹ hiện đứng giữa hai luồng tín hiệu trái chiều.",
         "tickers": []
-      },
-      {
-        "title": "Cả chứng khoán Mỹ và giá dầu cùng tăng mạnh tuần này",
-        "url": "https://vneconomy.vn/ca-chung-khoan-my-va-gia-dau-cung-tang-manh-tuan-nay-1311033.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-19T02:08:18+00:00",
-        "summary": "Dow Jones tăng 1,2% cả tuần, S&P 500 tăng 3,3% và Nasdaq tăng 5,5%.",
-        "tickers": []
-      },
-      {
-        "title": "Các nghị sĩ Quốc hội Mỹ đang nắm bao nhiêu cổ phiếu Nvidia?",
-        "url": "https://vneconomy.vn/cac-nghi-si-quoc-hoi-my-dang-nam-bao-nhieu-co-phieu-nvidia.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-19T01:32:35+00:00",
-        "summary": "Tổng giá trị cổ phiếu Nvidia mà nhóm 9 nghị sĩ này kê khai nằm trong khoảng từ 1,5 triệu đến 7 triệu USD.",
-        "tickers": [
-          "us:NVDA"
-        ]
       }
     ]
   }
