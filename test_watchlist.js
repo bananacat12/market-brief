@@ -204,6 +204,25 @@ function getAllText(node) {
   return text.replace(/\s+/g, " ").trim();
 }
 
+function createFrozenDate(fixedDate) {
+  const RealDate = Date;
+  const fixedMs = fixedDate.getTime();
+  function FrozenDate(...args) {
+    if (!new.target) {
+      return new RealDate(fixedMs).toString();
+    }
+    if (args.length === 0) {
+      return new RealDate(fixedMs);
+    }
+    return new RealDate(...args);
+  }
+  FrozenDate.prototype = RealDate.prototype;
+  FrozenDate.now = () => fixedMs;
+  FrozenDate.parse = RealDate.parse;
+  FrozenDate.UTC = RealDate.UTC;
+  return FrozenDate;
+}
+
 function createMockApp(options) {
   const opts = options || {};
   const page = opts.page || "home";
@@ -328,7 +347,7 @@ function createMockApp(options) {
     URL,
     URLSearchParams,
     Intl,
-    Date,
+    Date: createFrozenDate(NOW_DATE),
     Set,
     Map,
     Array,

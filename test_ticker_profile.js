@@ -204,6 +204,25 @@ const FIXTURE_ARTICLES = [
   },
 ];
 
+function createFrozenDate(fixedDate) {
+  const RealDate = Date;
+  const fixedMs = fixedDate.getTime();
+  function FrozenDate(...args) {
+    if (!new.target) {
+      return new RealDate(fixedMs).toString();
+    }
+    if (args.length === 0) {
+      return new RealDate(fixedMs);
+    }
+    return new RealDate(...args);
+  }
+  FrozenDate.prototype = RealDate.prototype;
+  FrozenDate.now = () => fixedMs;
+  FrozenDate.parse = RealDate.parse;
+  FrozenDate.UTC = RealDate.UTC;
+  return FrozenDate;
+}
+
 function createProfileDomEnvironment(searchString, options = {}) {
   function makeEl(tag, id) {
     const listeners = {};
@@ -336,7 +355,7 @@ function createProfileDomEnvironment(searchString, options = {}) {
 
   const code = fs.readFileSync(path.join(__dirname, "site", "app.js"), "utf8");
   const sandbox = {
-    Date,
+    Date: createFrozenDate(NOW_DATE),
     Intl,
     URL,
     URLSearchParams,
