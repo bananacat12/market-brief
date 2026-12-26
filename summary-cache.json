@@ -144,7 +144,7 @@
     "published_at": "2026-12-25T11:24:50+00:00",
     "publisher": "VnEconomy",
     "summary": "Áp lực bán lan rộng trên nhiều nhóm ngành, trong đó có nhóm cổ phiếu chứng khoán.",
-    "summary_checked_at": "2026-12-26T12:00:38+00:00",
+    "summary_checked_at": "2026-12-26T18:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Kafi: Lãnh đạo đăng ký mua 1,5 triệu cổ phiếu ESOP",
     "url": "https://vneconomy.vn/chung-khoan-kafi-lanh-dao-dang-ky-mua-15-trieu-co-phieu-esop.htm"
@@ -174,7 +174,7 @@
     "published_at": "2026-12-22T01:56:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones tăng 225,20 điểm, tương đương tăng 0,45%, đạt 49.799,83 điểm.",
-    "summary_checked_at": "2026-12-26T12:00:38+00:00",
+    "summary_checked_at": "2026-12-26T18:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên",
     "url": "https://vneconomy.vn/chung-khoan-my-tang-bon-phien-lien-tiep-gia-dau-giu-da-di-len.htm"
@@ -244,7 +244,7 @@
     "published_at": "2026-12-24T09:27:13+00:00",
     "publisher": "VnEconomy",
     "summary": "Trước giao dịch, ông Kiệt sở hữu hơn 623.000 cổ phiếu KDH.",
-    "summary_checked_at": "2026-12-26T12:00:38+00:00",
+    "summary_checked_at": "2026-12-26T18:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
     "url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm"
@@ -532,7 +532,7 @@
     "published_at": "2026-12-24T08:55:56+00:00",
     "publisher": "VnExpress",
     "summary": "VIC và VHM gây sức ép lớn nhất khi lần lượt giảm 1,7% và 3,3%, lấy đi tổng cộng 9,7 điểm của VN-Index.",
-    "summary_checked_at": "2026-12-26T12:00:38+00:00",
+    "summary_checked_at": "2026-12-26T18:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán giảm 34 điểm xuống thấp nhất hơn 16 tháng",
     "url": "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html"
@@ -587,6 +587,16 @@
     "summary_to_recheck": "VN-Index là chỉ số phản ánh biến động giá các cổ phiếu niêm yết trên HoSE, được tính theo phương pháp vốn hóa thị trường.",
     "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
     "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html"
+  },
+  "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html": {
+    "market": "vn",
+    "published_at": "2026-12-26T17:05:00+00:00",
+    "publisher": "VnExpress",
+    "summary": "Chốt phiên giao dịch ngày 25/12, VN-Index đạt 1.573 điểm, giảm gần 12% sau một năm, về vùng thấp nhất trong 16 tháng qua.",
+    "summary_checked_at": "2026-12-26T18:00:39+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "HoSE bổ sung 22 cổ phiếu HNX vào bảng chính từ 28/12",
+    "url": "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html"
   },
   "https://vnexpress.net/lpbank-lay-y-kien-co-dong-ve-tang-von-dieu-le-5159097.html": {
     "market": "vn",

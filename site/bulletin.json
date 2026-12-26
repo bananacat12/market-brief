@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-26T17:30:43+00:00",
+  "updated_at": "2026-12-26T18:00:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "HoSE bổ sung 22 cổ phiếu HNX vào bảng chính từ 28/12",
+        "url": "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-26T17:05:00+00:00",
+        "summary": "Chốt phiên giao dịch ngày 25/12, VN-Index đạt 1.573 điểm, giảm gần 12% sau một năm, về vùng thấp nhất trong 16 tháng qua.",
+        "tickers": []
+      },
       {
         "title": "Công ty liên quan ông Bùi Thành Nhơn bị bán giải chấp cổ phiếu Novaland",
         "url": "https://vnexpress.net/cong-ty-lien-quan-ong-bui-thanh-nhon-bi-ban-giai-chap-co-phieu-novaland-5160320.html",
@@ -138,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-24T08:55:56+00:00",
         "summary": "VIC và VHM gây sức ép lớn nhất khi lần lượt giảm 1,7% và 3,3%, lấy đi tổng cộng 9,7 điểm của VN-Index.",
-        "tickers": []
-      },
-      {
-        "title": "Bán tháo ồ ạt, VN-Index xuống thấp nhất 17 tháng",
-        "url": "https://vneconomy.vn/ban-thao-o-at-vn-index-xuong-thap-nhat-17-thang.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-24T08:27:50+00:00",
-        "summary": "VN-Index đóng cửa giảm tới 2,15% (-34,48 điểm) là mức giảm mạnh nhất 20 phiên.",
         "tickers": []
       }
     ],
