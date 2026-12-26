@@ -189,16 +189,6 @@
     "title": "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên",
     "url": "https://vneconomy.vn/chung-khoan-my-tang-bon-phien-lien-tiep-gia-dau-giu-da-di-len.htm"
   },
-  "https://vneconomy.vn/chung-khoan-my-tang-bung-no-nho-co-phieu-cong-nghe-duoc-mua-manh-gia-dau-tang-4.htm": {
-    "market": "us",
-    "published_at": "2026-12-18T01:23:43+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Chỉ số Dow Jones tăng 1.057,37 điểm, tương đương tăng 2,21%, đạt 48.973,79 điểm.",
-    "summary_checked_at": "2026-12-24T23:00:41+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Chứng khoán Mỹ tăng bùng nổ nhờ cổ phiếu công nghệ được mua mạnh, giá dầu tăng 4%",
-    "url": "https://vneconomy.vn/chung-khoan-my-tang-bung-no-nho-co-phieu-cong-nghe-duoc-mua-manh-gia-dau-tang-4.htm"
-  },
   "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm": {
     "market": "us",
     "published_at": "2026-12-25T01:49:57+00:00",
@@ -616,17 +606,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền tìm đến cổ phiếu thép",
     "url": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html"
-  },
-  "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html": {
-    "market": "us",
-    "published_at": "2026-12-18T01:01:14+00:00",
-    "publisher": "VnExpress",
-    "summary": null,
-    "summary_checked_at": "2026-12-24T23:00:41+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "summary_to_recheck": "Tính chung từ đầu năm, S&P 500 và Nasdaq đều đã tăng 5%, còn DJIA lên thêm 2%.",
-    "title": "Giá dầu, chứng khoán Mỹ cùng tăng mạnh",
-    "url": "https://vnexpress.net/gia-dau-chung-khoan-my-cung-tang-manh-5157425.html"
   },
   "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html": {
     "market": "vn",
