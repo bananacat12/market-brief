@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-27T04:00:39+00:00",
+  "updated_at": "2026-12-27T04:30:40+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Thị trường thiếu động lực dẫn dắt, thanh khoản vẫn èo uột, khối ngoại tiếp tục bán ròng tuần qua",
+        "url": "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-27T04:04:13+00:00",
+        "summary": "Về đóng góp vào VN-Index, ngân hàng và bất động sản chiếm 57% mức giảm của chỉ số trong tuần.",
+        "tickers": []
+      },
       {
         "title": "Hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi tiết kiệm",
         "url": "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html",
@@ -138,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-24T09:27:13+00:00",
         "summary": "Trước giao dịch, ông Kiệt sở hữu hơn 623.000 cổ phiếu KDH.",
-        "tickers": []
-      },
-      {
-        "title": "Blog chứng khoán: Bảng điện đỏ lòe, Noel quá “buốt”",
-        "url": "https://vneconomy.vn/blog-chung-khoan-bang-dien-do-loe-noel-qua-buot.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-24T09:18:35+00:00",
-        "summary": "An ủi duy nhất là phái sinh vẫn có thể kiếm được trong xu hướng giảm của thị trường cơ sở.",
         "tickers": []
       }
     ],

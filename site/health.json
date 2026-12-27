@@ -7,30 +7,30 @@
     "max_records": 336
   },
   "latest": {
-    "started_at": "2026-12-27T04:00:39+00:00",
-    "finished_at": "2026-12-27T04:00:43+00:00",
+    "started_at": "2026-12-27T04:30:40+00:00",
+    "finished_at": "2026-12-27T04:32:00+00:00",
     "status": "healthy",
     "degraded_reasons": [],
     "duration_sec": {
-      "rss": 2.029,
-      "summarize": 1.76,
-      "render": 0.009,
-      "total": 3.801
+      "rss": 1.465,
+      "summarize": 78.831,
+      "render": 0.01,
+      "total": 80.309
     },
     "freshness": {
-      "updated_at": "2026-12-27T04:00:43+00:00",
-      "newest_article_at": "2026-12-26T23:00:00+00:00",
-      "newest_article_age_sec": 18043.0,
+      "updated_at": "2026-12-27T04:32:00+00:00",
+      "newest_article_at": "2026-12-27T04:04:13+00:00",
+      "newest_article_age_sec": 1667.0,
       "by_market": {
         "vn": {
           "count": 16,
-          "newest_article_at": "2026-12-26T23:00:00+00:00",
-          "newest_article_age_sec": 18043.0
+          "newest_article_at": "2026-12-27T04:04:13+00:00",
+          "newest_article_age_sec": 1667.0
         },
         "us": {
           "count": 7,
           "newest_article_at": "2026-12-25T06:20:48+00:00",
-          "newest_article_age_sec": 164395.0
+          "newest_article_age_sec": 166272.0
         }
       }
     },
@@ -40,7 +40,7 @@
         "url": "https://vneconomy.vn/chung-khoan.rss",
         "section": "stocks",
         "ok": true,
-        "article_count": 28,
+        "article_count": 29,
         "error": null
       },
       {
@@ -56,7 +56,7 @@
         "url": "https://vnexpress.net/rss/kinh-doanh.rss",
         "section": "business",
         "ok": true,
-        "article_count": 7,
+        "article_count": 6,
         "error": null
       }
     ],
@@ -9940,6 +9940,101 @@
           "section": "business",
           "ok": true,
           "article_count": 7,
+          "error": null
+        }
+      ],
+      "unavailable_feeds": [],
+      "html_fetch_errors": {
+        "total": 0,
+        "by_publisher": {},
+        "samples": []
+      },
+      "nlp": {
+        "total_articles": 23,
+        "summarized_count": 23,
+        "prior_summarized_count": 23,
+        "reader_unavailable": false,
+        "credentials_unavailable": false,
+        "inference_error": null,
+        "fallback": {
+          "total": 0,
+          "rate": 0.0,
+          "buckets": {
+            "fetch_error": 0,
+            "gate_reject": 0,
+            "runtime_error": 0
+          }
+        },
+        "ticker_coverage": {
+          "tagged_articles": 3,
+          "total_articles": 23,
+          "rate": 0.1304,
+          "by_market": {
+            "vn": {
+              "tagged": 1,
+              "total": 16,
+              "rate": 0.0625
+            },
+            "us": {
+              "tagged": 2,
+              "total": 7,
+              "rate": 0.2857
+            }
+          }
+        }
+      }
+    },
+    {
+      "started_at": "2026-12-27T04:30:40+00:00",
+      "finished_at": "2026-12-27T04:32:00+00:00",
+      "status": "healthy",
+      "degraded_reasons": [],
+      "duration_sec": {
+        "rss": 1.465,
+        "summarize": 78.831,
+        "render": 0.01,
+        "total": 80.309
+      },
+      "freshness": {
+        "updated_at": "2026-12-27T04:32:00+00:00",
+        "newest_article_at": "2026-12-27T04:04:13+00:00",
+        "newest_article_age_sec": 1667.0,
+        "by_market": {
+          "vn": {
+            "count": 16,
+            "newest_article_at": "2026-12-27T04:04:13+00:00",
+            "newest_article_age_sec": 1667.0
+          },
+          "us": {
+            "count": 7,
+            "newest_article_at": "2026-12-25T06:20:48+00:00",
+            "newest_article_age_sec": 166272.0
+          }
+        }
+      },
+      "rss_feeds": [
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/chung-khoan.rss",
+          "section": "stocks",
+          "ok": true,
+          "article_count": 29,
+          "error": null
+        },
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/kinh-te-the-gioi.rss",
+          "section": "world",
+          "ok": true,
+          "article_count": 5,
+          "error": null
+        },
+        {
+          "publisher": "VnExpress",
+          "url": "https://vnexpress.net/rss/kinh-doanh.rss",
+          "section": "business",
+          "ok": true,
+          "article_count": 6,
           "error": null
         }
       ],
