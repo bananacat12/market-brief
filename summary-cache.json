@@ -354,7 +354,7 @@
     "published_at": "2026-12-27T05:00:36+00:00",
     "publisher": "VnEconomy",
     "summary": "Ở nhóm quỹ thụ động, mức giảm có sự khác biệt giữa các sản phẩm.",
-    "summary_checked_at": "2026-12-27T11:30:38+00:00",
+    "summary_checked_at": "2026-12-27T17:30:42+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Một năm đầu tư đầy sóng gió: 103 quỹ cổ phiếu đồng loạt thua lỗ trong tháng 11/2026, cả năm bốc hơi hơn 13%",
     "url": "https://vneconomy.vn/mot-nam-dau-tu-day-song-gio-103-quy-co-phieu-dong-loat-thua-lo-trong-thang-112026-ca-nam-boc-hoi-hon-13.htm"
@@ -434,7 +434,7 @@
     "published_at": "2026-12-25T08:38:01+00:00",
     "publisher": "VnEconomy",
     "summary": "Thanh khoản khớp lệnh HoSE chiều nay tăng 41% so với buổi sáng và VN-Index được các trụ đẩy vượt tham chiếu.",
-    "summary_checked_at": "2026-12-27T11:30:38+00:00",
+    "summary_checked_at": "2026-12-27T17:30:42+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tiền bắt đáy kéo hồi, thanh khoản vẫn rất nhỏ",
     "url": "https://vneconomy.vn/tien-bat-day-keo-hoi-thanh-khoan-van-rat-nho.htm"
@@ -464,7 +464,7 @@
     "published_at": "2026-12-27T05:01:07+00:00",
     "publisher": "VnEconomy",
     "summary": "Kết phiên ngày 25/12, VN-Index tăng 2,03 điểm, đóng cửa tại 1573,14 điểm.",
-    "summary_checked_at": "2026-12-27T11:30:38+00:00",
+    "summary_checked_at": "2026-12-27T17:30:42+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index hồi phục nhẹ, nhà đầu tư thận trọng trước áp lực giảm",
     "url": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nha-dau-tu-than-trong-truoc-ap-luc-giam.htm"
@@ -508,14 +508,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Vùng 1600 điểm vẫn đứng vững, thanh khoản thấp là rủi ro",
     "url": "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm"
-  },
-  "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html": {
-    "market": "vn",
-    "published_at": "2026-12-19T17:13:43+00:00",
-    "publisher": "VnExpress",
-    "summary_retry_at": "2026-12-22T09:00:52+00:00",
-    "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
-    "url": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html"
   },
   "https://vnexpress.net/chung-khoan-giam-34-diem-xuong-thap-nhat-hon-16-thang-5159796.html": {
     "market": "vn",
