@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-27T04:30:40+00:00",
+  "updated_at": "2026-12-27T05:00:42+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Một năm đầu tư đầy sóng gió: 103 quỹ cổ phiếu đồng loạt thua lỗ trong tháng 11/2026, cả năm bốc hơi hơn 13%",
+        "url": "https://vneconomy.vn/mot-nam-dau-tu-day-song-gio-103-quy-co-phieu-dong-loat-thua-lo-trong-thang-112026-ca-nam-boc-hoi-hon-13.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-27T05:00:36+00:00",
+        "summary": "Ở nhóm quỹ thụ động, mức giảm có sự khác biệt giữa các sản phẩm.",
+        "tickers": []
+      },
       {
         "title": "Thị trường thiếu động lực dẫn dắt, thanh khoản vẫn èo uột, khối ngoại tiếp tục bán ròng tuần qua",
         "url": "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm",
@@ -138,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-24T11:13:03+00:00",
         "summary": "Động thái này diễn ra trong bối cảnh cổ phiếu KAI ghi nhận nhịp phục hồi tích cực trong những phiên giao dịch cuối năm.",
-        "tickers": []
-      },
-      {
-        "title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
-        "url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-24T09:27:13+00:00",
-        "summary": "Trước giao dịch, ông Kiệt sở hữu hơn 623.000 cổ phiếu KDH.",
         "tickers": []
       }
     ],
