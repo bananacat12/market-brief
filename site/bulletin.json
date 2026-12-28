@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-28T06:30:41+00:00",
+  "updated_at": "2026-12-28T07:00:38+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Hơn một phần tư cổ phiếu Bảng chính HoSE dưới mệnh giá",
+        "url": "https://vnexpress.net/hon-mot-phan-tu-co-phieu-bang-chinh-hose-duoi-menh-gia-5160951.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-28T06:38:39+00:00",
+        "summary": "Từ hôm nay, Sở Giao dịch Chứng khoán TP HCM (HoSE) tiếp nhận 299 cổ phiếu từ Sở Giao dịch Chứng khoán Hà Nội (HNX).",
+        "tickers": []
+      },
       {
         "title": "Dòng tiền quá yếu, cổ phiếu HNX chuyển sàn khó thay đổi cục diện điểm số",
         "url": "https://vneconomy.vn/dong-tien-qua-yeu-co-phieu-hnx-chuyen-san-kho-thay-doi-cuc-dien-diem-so.htm",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-25T08:38:01+00:00",
         "summary": "Thanh khoản khớp lệnh HoSE chiều nay tăng 41% so với buổi sáng và VN-Index được các trụ đẩy vượt tham chiếu.",
-        "tickers": []
-      },
-      {
-        "title": "Dragon Capital: “Cú sốc” lãi suất đã phản ánh vào định giá, cổ phiếu đang có sức hấp dẫn riêng",
-        "url": "https://vneconomy.vn/dragon-capital-cu-soc-lai-suat-da-phan-anh-vao-dinh-gia-co-phieu-dang-co-suc-hap-dan-rieng.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-25T07:36:32+00:00",
-        "summary": "Tính đến ngày 25/11, VN-Index giảm 5,4% so với đầu năm, trong khi nhóm cổ phiếu vốn hóa trung bình giảm tới 19,3%.",
         "tickers": []
       }
     ],
