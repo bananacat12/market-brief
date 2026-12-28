@@ -289,6 +289,16 @@
     "title": "Khối ngoại bất ngờ gom hàng",
     "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm"
   },
+  "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong.htm": {
+    "market": "vn",
+    "published_at": "2026-12-28T15:11:01+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Giao dịch khối ngoại là điểm sáng hiếm hoi trong phiên hôm nay khi mua ròng 116,4 tỷ đồng.",
+    "summary_checked_at": "2026-12-28T15:30:38+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Khối ngoại bất ngờ mua ròng",
+    "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong.htm"
+  },
   "https://vneconomy.vn/khoi-ngoai-gay-an-tuong-khi-bat-ngo-mua-rong-gan-400-ty.htm": {
     "market": "vn",
     "published_at": "2026-12-22T16:24:43+00:00",
@@ -424,7 +434,7 @@
     "published_at": "2026-12-28T08:37:14+00:00",
     "publisher": "VnEconomy",
     "summary": "Sức ép lớn dồn lên VN-Index chiều nay vẫn chủ đạo đến từ các blue-chips VN30.",
-    "summary_checked_at": "2026-12-28T09:00:39+00:00",
+    "summary_checked_at": "2026-12-28T15:30:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Nhu cầu “thoát hàng” tăng mạnh, cổ phiếu giảm la liệt, 70 mã kịch sàn",
     "url": "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm"
@@ -458,6 +468,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Sắc đỏ tiếp tục lan rộng, thanh khoản thấp “giật mình”",
     "url": "https://vneconomy.vn/sac-do-tiep-tuc-lan-rong-thanh-khoan-thap-giat-minh.htm"
+  },
+  "https://vneconomy.vn/sunshine-group-vao-bang-prime-board-cua-hose-von-hoa-gan-23-ty-usd-don-chu-ky-ban-giao-hang-chuc-ngan-san-pham-trong-3-nam-toi.htm": {
+    "market": "vn",
+    "published_at": "2026-12-28T15:13:25+00:00",
+    "publisher": "VnEconomy",
+    "summary": null,
+    "summary_checked_at": "2026-12-28T15:30:38+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Sunshine Group vào bảng Prime Board của HoSE: Vốn hóa gần 2,3 tỷ USD, đón chu kỳ bàn giao hàng chục ngàn sản phẩm trong 3 năm tới",
+    "url": "https://vneconomy.vn/sunshine-group-vao-bang-prime-board-cua-hose-von-hoa-gan-23-ty-usd-don-chu-ky-ban-giao-hang-chuc-ngan-san-pham-trong-3-nam-toi.htm"
   },
   "https://vneconomy.vn/thi-truong-chan-nan-vn-index-chinh-thuc-thung-moc-1600-diem.htm": {
     "market": "vn",
@@ -498,6 +518,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
     "url": "https://vneconomy.vn/vn-index-dao-chieu-hoi-tu-day-1600-diem-co-phieu-chung-khoan-dan-nhip.htm"
+  },
+  "https://vneconomy.vn/vn-index-giam-manh-rui-ro-dieu-chinh-ve-1500-diem.htm": {
+    "market": "vn",
+    "published_at": "2026-12-28T15:09:46+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Kết phiên ngày 28/12, VN-Index giảm 16,20 điểm, đóng cửa tại 1556,94 điểm.",
+    "summary_checked_at": "2026-12-28T15:30:38+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "VN-Index giảm mạnh, rủi ro điều chỉnh về 1500 điểm",
+    "url": "https://vneconomy.vn/vn-index-giam-manh-rui-ro-dieu-chinh-ve-1500-diem.htm"
   },
   "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nha-dau-tu-than-trong-truoc-ap-luc-giam.htm": {
     "market": "vn",
@@ -564,7 +594,7 @@
     "published_at": "2026-12-28T02:11:40+00:00",
     "publisher": "VnExpress",
     "summary": "Một số nhóm đáng lưu ý bao gồm ngân hàng, thép và bán lẻ.",
-    "summary_checked_at": "2026-12-28T09:00:39+00:00",
+    "summary_checked_at": "2026-12-28T15:30:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán có thể phục hồi sau tuần giảm sâu",
     "url": "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html"

@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-28T15:00:38+00:00",
+  "updated_at": "2026-12-28T15:30:38+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Sunshine Group vào bảng Prime Board của HoSE: Vốn hóa gần 2,3 tỷ USD, đón chu kỳ bàn giao hàng chục ngàn sản phẩm trong 3 năm tới",
+        "url": "https://vneconomy.vn/sunshine-group-vao-bang-prime-board-cua-hose-von-hoa-gan-23-ty-usd-don-chu-ky-ban-giao-hang-chuc-ngan-san-pham-trong-3-nam-toi.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-28T15:13:25+00:00",
+        "summary": null,
+        "tickers": []
+      },
+      {
+        "title": "Khối ngoại bất ngờ mua ròng",
+        "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-28T15:11:01+00:00",
+        "summary": "Giao dịch khối ngoại là điểm sáng hiếm hoi trong phiên hôm nay khi mua ròng 116,4 tỷ đồng.",
+        "tickers": []
+      },
+      {
+        "title": "VN-Index giảm mạnh, rủi ro điều chỉnh về 1500 điểm",
+        "url": "https://vneconomy.vn/vn-index-giam-manh-rui-ro-dieu-chinh-ve-1500-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-28T15:09:46+00:00",
+        "summary": "Kết phiên ngày 28/12, VN-Index giảm 16,20 điểm, đóng cửa tại 1556,94 điểm.",
+        "tickers": []
+      },
       {
         "title": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
         "url": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm",
@@ -118,33 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-27T05:00:36+00:00",
         "summary": "Ở nhóm quỹ thụ động, mức giảm có sự khác biệt giữa các sản phẩm.",
-        "tickers": []
-      },
-      {
-        "title": "Thị trường thiếu động lực dẫn dắt, thanh khoản vẫn èo uột, khối ngoại tiếp tục bán ròng tuần qua",
-        "url": "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-27T04:04:13+00:00",
-        "summary": "Về đóng góp vào VN-Index, ngân hàng và bất động sản chiếm 57% mức giảm của chỉ số trong tuần.",
-        "tickers": []
-      },
-      {
-        "title": "Hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi tiết kiệm",
-        "url": "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-26T23:00:00+00:00",
-        "summary": "UPCoM chiếm một nửa danh sách, nhưng 101 trong 144 mã không khớp lệnh phiên 25/12.",
-        "tickers": []
-      },
-      {
-        "title": "HoSE bổ sung 22 cổ phiếu HNX vào bảng chính từ 28/12",
-        "url": "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-26T17:05:00+00:00",
-        "summary": "Chốt phiên giao dịch ngày 25/12, VN-Index đạt 1.573 điểm, giảm gần 12% sau một năm, về vùng thấp nhất trong 16 tháng qua.",
         "tickers": []
       }
     ],
