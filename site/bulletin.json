@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-28T01:30:41+00:00",
+  "updated_at": "2026-12-28T02:00:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "DNSE góp mặt trong nhóm cổ phiếu Bảng chính của Hose",
+        "url": "https://vnexpress.net/dnse-gop-mat-trong-nhom-co-phieu-bang-chinh-cua-hose-5160736.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-28T01:00:00+00:00",
+        "summary": "Công ty cổ phần Chứng khoán DNSE (mã DSE) thuộc nhóm cổ phiếu đáp ứng các tiêu chí phân loại.",
+        "tickers": []
+      },
       {
         "title": "VN-Index hồi phục nhẹ, nhà đầu tư thận trọng trước áp lực giảm",
         "url": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nha-dau-tu-than-trong-truoc-ap-luc-giam.htm",
@@ -137,17 +146,6 @@
         "published_at": "2026-12-25T00:37:32+00:00",
         "summary": "Kết phiên ngày 24/12, VN-Index giảm mạnh 34,48 điểm, tương ứng giảm 2,15% về 1571,11 điểm.",
         "tickers": []
-      },
-      {
-        "title": "Khối ngoại bất ngờ gom hàng",
-        "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-25T00:37:10+00:00",
-        "summary": "CTG, GVR và HPG cũng nằm trong nhóm kéo giảm chỉ số.",
-        "tickers": [
-          "vn:HPG"
-        ]
       }
     ],
     "us": [
