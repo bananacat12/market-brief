@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-28T08:30:40+00:00",
+  "updated_at": "2026-12-28T09:00:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Nhu cầu “thoát hàng” tăng mạnh, cổ phiếu giảm la liệt, 70 mã kịch sàn",
+        "url": "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-28T08:37:14+00:00",
+        "summary": "Sức ép lớn dồn lên VN-Index chiều nay vẫn chủ đạo đến từ các blue-chips VN30.",
+        "tickers": []
+      },
       {
         "title": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAGL",
         "url": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-25T13:18:59+00:00",
         "summary": "Sau khi sụt giảm mạnh trong phiên giao dịch hôm qua, tâm lý nhà đầu tư phần nào được cải thiện trong phiên hôm nay.",
-        "tickers": []
-      },
-      {
-        "title": "Chứng khoán Kafi: Lãnh đạo đăng ký mua 1,5 triệu cổ phiếu ESOP",
-        "url": "https://vneconomy.vn/chung-khoan-kafi-lanh-dao-dang-ky-mua-15-trieu-co-phieu-esop.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-25T11:24:50+00:00",
-        "summary": "Áp lực bán lan rộng trên nhiều nhóm ngành, trong đó có nhóm cổ phiếu chứng khoán.",
         "tickers": []
       }
     ],
