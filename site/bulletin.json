@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-28T07:30:40+00:00",
+  "updated_at": "2026-12-28T08:00:40+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAGL",
+        "url": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-28T07:38:25+00:00",
+        "summary": "Tính cả người có liên quan, nhóm cổ đông của bầu Đức hiện nắm hơn 391,45 triệu cổ phiếu HAG, tương đương 30,88% vốn.",
+        "tickers": []
+      },
+      {
+        "title": "Một năm đầy biến động tại thị trường chứng khoán “nóng” nhất thế giới",
+        "url": "https://vneconomy.vn/mot-nam-day-bien-dong-tai-thi-truong-chung-khoan-nong-nhat-the-gioi.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-28T07:36:31+00:00",
+        "summary": "Ngành chip giữ vị trí then chốt đối với cả nền kinh tế và thị trường chứng khoán Hàn Quốc.",
+        "tickers": []
+      },
+      {
+        "title": "10,2 triệu tỷ tiền gửi trước ngã rẽ quý 1/2027: Tiếp tục gửi với lãi suất hạ nhiệt hay mua cổ phiếu giá rẻ?",
+        "url": "https://vneconomy.vn/102-trieu-ty-tien-gui-truoc-nga-re-quy-12027-tiep-tuc-gui-voi-lai-suat-ha-nhiet-hay-mua-co-phieu-gia-re.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-28T07:31:18+00:00",
+        "summary": "Chốt tuần, Vn-Index giảm -70,19 điểm (-4,27%) còn 1.573,14 điểm.",
+        "tickers": []
+      },
       {
         "title": "Hơn một phần tư cổ phiếu Bảng chính HoSE dưới mệnh giá",
         "url": "https://vnexpress.net/hon-mot-phan-tu-co-phieu-bang-chinh-hose-duoi-menh-gia-5160951.html",
@@ -118,33 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-25T11:24:50+00:00",
         "summary": "Áp lực bán lan rộng trên nhiều nhóm ngành, trong đó có nhóm cổ phiếu chứng khoán.",
-        "tickers": []
-      },
-      {
-        "title": "Blog chứng khoán: Liệu có nhịp nảy “chốt NAV”?",
-        "url": "https://vneconomy.vn/blog-chung-khoan-lieu-co-nhip-nay-chot-nav.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-25T09:25:17+00:00",
-        "summary": "Một đợt mua vào khá chủ động trong phiên chiều nay giúp cổ phiếu và điểm số hồi lên.",
-        "tickers": []
-      },
-      {
-        "title": "Dòng tiền tìm đến cổ phiếu thép",
-        "url": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-25T08:45:42+00:00",
-        "summary": "Lực mua dồn vào nhóm thép trong phiên chiều, đẩy NKG lên trần, HSG và HPG đảo chiều tăng khi VN-Index chỉ nhích 2 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Tiền bắt đáy kéo hồi, thanh khoản vẫn rất nhỏ",
-        "url": "https://vneconomy.vn/tien-bat-day-keo-hoi-thanh-khoan-van-rat-nho.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-25T08:38:01+00:00",
-        "summary": "Thanh khoản khớp lệnh HoSE chiều nay tăng 41% so với buổi sáng và VN-Index được các trụ đẩy vượt tham chiếu.",
         "tickers": []
       }
     ],

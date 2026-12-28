@@ -1,4 +1,14 @@
 {
+  "https://vneconomy.vn/102-trieu-ty-tien-gui-truoc-nga-re-quy-12027-tiep-tuc-gui-voi-lai-suat-ha-nhiet-hay-mua-co-phieu-gia-re.htm": {
+    "market": "vn",
+    "published_at": "2026-12-28T07:31:18+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Chốt tuần, Vn-Index giảm -70,19 điểm (-4,27%) còn 1.573,14 điểm.",
+    "summary_checked_at": "2026-12-28T08:00:40+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "10,2 triệu tỷ tiền gửi trước ngã rẽ quý 1/2027: Tiếp tục gửi với lãi suất hạ nhiệt hay mua cổ phiếu giá rẻ?",
+    "url": "https://vneconomy.vn/102-trieu-ty-tien-gui-truoc-nga-re-quy-12027-tiep-tuc-gui-voi-lai-suat-ha-nhiet-hay-mua-co-phieu-gia-re.htm"
+  },
   "https://vneconomy.vn/299-ma-co-phieu-hnx-chinh-thuc-chuyen-sang-hose.htm": {
     "market": "vn",
     "published_at": "2026-12-28T04:39:18+00:00",
@@ -369,6 +379,16 @@
     "title": "Một năm đầu tư đầy sóng gió: 103 quỹ cổ phiếu đồng loạt thua lỗ trong tháng 11/2026, cả năm bốc hơi hơn 13%",
     "url": "https://vneconomy.vn/mot-nam-dau-tu-day-song-gio-103-quy-co-phieu-dong-loat-thua-lo-trong-thang-112026-ca-nam-boc-hoi-hon-13.htm"
   },
+  "https://vneconomy.vn/mot-nam-day-bien-dong-tai-thi-truong-chung-khoan-nong-nhat-the-gioi.htm": {
+    "market": "vn",
+    "published_at": "2026-12-28T07:36:31+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Ngành chip giữ vị trí then chốt đối với cả nền kinh tế và thị trường chứng khoán Hàn Quốc.",
+    "summary_checked_at": "2026-12-28T08:00:40+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Một năm đầy biến động tại thị trường chứng khoán “nóng” nhất thế giới",
+    "url": "https://vneconomy.vn/mot-nam-day-bien-dong-tai-thi-truong-chung-khoan-nong-nhat-the-gioi.htm"
+  },
   "https://vneconomy.vn/nam-2026-tien-mat-la-vua-quy-dau-tu-khoe-thang-vn-index-nho-mang-tien-di-gui-tiet-kiem.htm": {
     "market": "vn",
     "published_at": "2026-12-21T12:39:35+00:00",
@@ -509,6 +529,16 @@
     "title": "Vùng 1600 điểm vẫn đứng vững, thanh khoản thấp là rủi ro",
     "url": "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm"
   },
+  "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html": {
+    "market": "vn",
+    "published_at": "2026-12-28T07:38:25+00:00",
+    "publisher": "VnExpress",
+    "summary": "Tính cả người có liên quan, nhóm cổ đông của bầu Đức hiện nắm hơn 391,45 triệu cổ phiếu HAG, tương đương 30,88% vốn.",
+    "summary_checked_at": "2026-12-28T08:00:40+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAGL",
+    "url": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html"
+  },
   "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html": {
     "market": "vn",
     "published_at": "2026-12-28T02:11:40+00:00",
@@ -564,7 +594,7 @@
     "published_at": "2026-12-28T01:00:00+00:00",
     "publisher": "VnExpress",
     "summary": "Công ty cổ phần Chứng khoán DNSE (mã DSE) thuộc nhóm cổ phiếu đáp ứng các tiêu chí phân loại.",
-    "summary_checked_at": "2026-12-28T02:00:39+00:00",
+    "summary_checked_at": "2026-12-28T08:00:40+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "DNSE góp mặt trong nhóm cổ phiếu Bảng chính của Hose",
     "url": "https://vnexpress.net/dnse-gop-mat-trong-nhom-co-phieu-bang-chinh-cua-hose-5160736.html"
