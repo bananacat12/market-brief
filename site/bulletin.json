@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-28T02:30:41+00:00",
+  "updated_at": "2026-12-28T02:36:11+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Chứng khoán có thể phục hồi sau tuần giảm sâu",
+        "url": "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-28T02:11:40+00:00",
+        "summary": "Một số nhóm đáng lưu ý bao gồm ngân hàng, thép và bán lẻ.",
+        "tickers": []
+      },
       {
         "title": "DNSE góp mặt trong nhóm cổ phiếu Bảng chính của Hose",
         "url": "https://vnexpress.net/dnse-gop-mat-trong-nhom-co-phieu-bang-chinh-cua-hose-5160736.html",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-25T03:17:51+00:00",
         "summary": "Bên cạnh đó, biên lợi nhuận gộp toàn ngành có thể cải thiện trong các quý tới khi giá nguyên vật liệu hạ nhiệt.",
-        "tickers": []
-      },
-      {
-        "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
-        "url": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-25T00:37:32+00:00",
-        "summary": "Kết phiên ngày 24/12, VN-Index giảm mạnh 34,48 điểm, tương ứng giảm 2,15% về 1571,11 điểm.",
         "tickers": []
       }
     ],
