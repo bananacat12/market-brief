@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-28T09:30:41+00:00",
+  "updated_at": "2026-12-28T10:00:40+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
+        "url": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-28T09:35:59+00:00",
+        "summary": "Chênh lệch rộng trên thị trường phái sinh đã tạo cơ hội Short.",
+        "tickers": []
+      },
       {
         "title": "Hơn 70 cổ phiếu chạm sàn phiên đầu tuần",
         "url": "https://vnexpress.net/hon-70-co-phieu-cham-san-phien-dau-tuan-5161109.html",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-26T17:05:00+00:00",
         "summary": "Chốt phiên giao dịch ngày 25/12, VN-Index đạt 1.573 điểm, giảm gần 12% sau một năm, về vùng thấp nhất trong 16 tháng qua.",
-        "tickers": []
-      },
-      {
-        "title": "Công ty liên quan ông Bùi Thành Nhơn bị bán giải chấp cổ phiếu Novaland",
-        "url": "https://vnexpress.net/cong-ty-lien-quan-ong-bui-thanh-nhon-bi-ban-giai-chap-co-phieu-novaland-5160320.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-25T13:40:00+00:00",
-        "summary": "Diamond Properties là một doanh nghiệp trong hệ sinh thái của nhà sáng lập Bùi Thành Nhơn .",
         "tickers": []
       }
     ],
