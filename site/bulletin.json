@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-28T04:30:40+00:00",
+  "updated_at": "2026-12-28T05:00:37+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "299 mã cổ phiếu HNX chính thức chuyển sang HOSE",
+        "url": "https://vneconomy.vn/299-ma-co-phieu-hnx-chinh-thuc-chuyen-sang-hose.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-28T04:39:18+00:00",
+        "summary": "Hồ Chí Minh (HOSE) tổ chức Lễ tiếp nhận cổ phiếu niêm yết từ Sở Giao dịch Chứng khoán Hà Nội (HNX).",
+        "tickers": []
+      },
       {
         "title": "Chứng khoán có thể phục hồi sau tuần giảm sâu",
         "url": "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-25T06:20:20+00:00",
         "summary": "Ở chiều ngược lại, các hãng ô tô châu Âu chịu sức ép khi doanh số tại Trung Quốc suy giảm.",
-        "tickers": []
-      },
-      {
-        "title": "Lợi nhuận ngành xây dựng: Cổ phiếu nào dẫn đầu tăng trưởng?",
-        "url": "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-25T03:17:51+00:00",
-        "summary": "Bên cạnh đó, biên lợi nhuận gộp toàn ngành có thể cải thiện trong các quý tới khi giá nguyên vật liệu hạ nhiệt.",
         "tickers": []
       }
     ],
