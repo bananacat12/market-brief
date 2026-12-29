@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-29T15:30:43+00:00",
+  "updated_at": "2026-12-29T16:01:06+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "VN-Index hồi phục tích cực, có cơ hội thử thách mốc 1600 điểm",
+        "url": "https://vneconomy.vn/vn-index-hoi-phuc-tich-cuc-co-co-hoi-thu-thach-moc-1600-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-29T15:42:00+00:00",
+        "summary": "Kết phiên ngày 29/12, VN-Index tăng 14,72 điểm, đóng cửa tại 1571,66 điểm.",
+        "tickers": []
+      },
       {
         "title": "Chủ tịch Novaland có thể bị bán giải chấp hơn 5 triệu cổ phiếu",
         "url": "https://vnexpress.net/chu-tich-novaland-co-the-bi-ban-giai-chap-hon-5-trieu-co-phieu-5161597.html",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-28T09:35:59+00:00",
         "summary": "Chênh lệch rộng trên thị trường phái sinh đã tạo cơ hội Short.",
-        "tickers": []
-      },
-      {
-        "title": "Hơn 70 cổ phiếu chạm sàn phiên đầu tuần",
-        "url": "https://vnexpress.net/hon-70-co-phieu-cham-san-phien-dau-tuan-5161109.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-28T08:54:29+00:00",
-        "summary": "Áp lực bán dồn dập khiến hơn 70 cổ phiếu mất hết biên độ trong phiên đầu tuần, còn VN-Index xuống thấp nhất 17 tháng.",
         "tickers": []
       }
     ],
