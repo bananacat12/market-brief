@@ -1,11 +1,17 @@
 {
-  "updated_at": "2026-12-29T15:00:42+00:00",
-  "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss",
-    "https://vneconomy.vn/kinh-te-the-gioi.rss"
-  ],
+  "updated_at": "2026-12-29T15:30:43+00:00",
+  "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Chủ tịch Novaland có thể bị bán giải chấp hơn 5 triệu cổ phiếu",
+        "url": "https://vnexpress.net/chu-tich-novaland-co-the-bi-ban-giai-chap-hon-5-trieu-co-phieu-5161597.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-29T14:43:37+00:00",
+        "summary": "Ông Quân trực tiếp sở hữu gần 81 triệu cổ phiếu NVL, tương đương khoảng 3,36% vốn doanh nghiệp.",
+        "tickers": []
+      },
       {
         "title": "Khối ngoại bất ngờ bắt đáy, mua ròng 550 tỷ trong phiên hôm nay",
         "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-bat-day-mua-rong-550-ty-trong-phien-hom-nay.htm",
@@ -139,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-28T08:54:29+00:00",
         "summary": "Áp lực bán dồn dập khiến hơn 70 cổ phiếu mất hết biên độ trong phiên đầu tuần, còn VN-Index xuống thấp nhất 17 tháng.",
-        "tickers": []
-      },
-      {
-        "title": "Nhu cầu “thoát hàng” tăng mạnh, cổ phiếu giảm la liệt, 70 mã kịch sàn",
-        "url": "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-28T08:37:14+00:00",
-        "summary": "Sức ép lớn dồn lên VN-Index chiều nay vẫn chủ đạo đến từ các blue-chips VN30.",
         "tickers": []
       }
     ],
