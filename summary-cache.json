@@ -164,7 +164,7 @@
     "published_at": "2026-12-29T01:47:18+00:00",
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 57,23 điểm, tương đương giảm 0,11%, còn 50.481,92 điểm.",
-    "summary_checked_at": "2026-12-29T02:00:40+00:00",
+    "summary_checked_at": "2026-12-29T08:00:40+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm"
@@ -348,6 +348,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay",
     "url": "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm"
+  },
+  "https://vneconomy.vn/lai-suat-cao-diem-ten-loat-co-phieu-phong-thu-co-tuc-hai-chu-so-tien-mat-nhieu.htm": {
+    "market": "vn",
+    "published_at": "2026-12-29T07:40:57+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Cụ thể, tiêu chí lựa chọn cổ phiếu của MBS dựa trên hai yếu tố chính.",
+    "summary_checked_at": "2026-12-29T08:00:40+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
+    "url": "https://vneconomy.vn/lai-suat-cao-diem-ten-loat-co-phieu-phong-thu-co-tuc-hai-chu-so-tien-mat-nhieu.htm"
   },
   "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm": {
     "market": "vn",
