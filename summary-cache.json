@@ -4,7 +4,7 @@
     "published_at": "2026-12-29T02:20:07+00:00",
     "publisher": "VnEconomy",
     "summary": "Dấu mốc nâng hạng có ý nghĩa vượt ra ngoài một sự thay đổi về phân loại thị trường.",
-    "summary_checked_at": "2026-12-29T02:31:03+00:00",
+    "summary_checked_at": "2026-12-29T09:00:42+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
     "url": "https://vneconomy.vn/10-su-kien-chung-khoan-noi-bat-2026-buoc-ngoat-nang-hang-va-nhung-nghich-ly-thi-truong.htm"
@@ -208,6 +208,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Cổ phiếu công nghệ Mỹ đã thực sự thoát hiểm hay chưa?",
     "url": "https://vneconomy.vn/co-phieu-cong-nghe-my-da-thuc-su-thoat-hiem-hay-chua.htm"
+  },
+  "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm": {
+    "market": "vn",
+    "published_at": "2026-12-29T08:34:59+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Dẫn dắt thị trường đi lên chiều nay là nhóm cổ phiếu blue-chips VN30 và tâm điểm là nhóm ngân hàng.",
+    "summary_checked_at": "2026-12-29T09:00:42+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Cổ phiếu ngân hàng phục hồi ấn tượng, khối ngoại mua ròng gần 560 tỷ",
+    "url": "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm"
   },
   "https://vneconomy.vn/co-phieu-tru-ep-vn-index-roi-sat-moc-1600-diem.htm": {
     "market": "vn",
@@ -449,6 +459,16 @@
     "title": "Ngày mai, 23/12/2026, là ngày giao dịch cuối cùng tại sàn HNX của 299 cổ phiếu",
     "url": "https://vneconomy.vn/ngay-mai-23122026-la-ngay-giao-dich-cuoi-cung-tai-san-hnx-cua-299-co-phieu.htm"
   },
+  "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm": {
+    "market": "us",
+    "published_at": "2026-12-29T08:36:14+00:00",
+    "publisher": "VnEconomy",
+    "summary": "TỐC ĐỘ TĂNG TRƯỞNG LỢI NHUẬN SẼ CHẬM LẠI ĐẾN MỨC NÀO?",
+    "summary_checked_at": "2026-12-29T09:00:42+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Nhà đầu tư chứng khoán Mỹ đối mặt 3 câu hỏi lớn trong năm 2027",
+    "url": "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm"
+  },
   "https://vneconomy.vn/nhu-cau-thoat-hang-tang-manh-co-phieu-giam-la-liet-70-ma-kich-san.htm": {
     "market": "vn",
     "published_at": "2026-12-28T08:37:14+00:00",
@@ -468,6 +488,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Những cổ phiếu tăng, giảm giá đáng chú ý trên thế giới năm 2026",
     "url": "https://vneconomy.vn/nhung-co-phieu-tang-giam-gia-dang-chu-y-tren-the-gioi-nam-2026.htm"
+  },
+  "https://vneconomy.vn/nhung-du-bao-trai-nguoc-ve-dinh-va-day-cua-vn-index-nam-2027.htm": {
+    "market": "vn",
+    "published_at": "2026-12-29T08:41:19+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Khi đó, VN-Index có thể giảm về vùng 1.500–1.600 điểm, tương ứng hệ số giá trên lợi nhuận 10,2–10,9 lần.",
+    "summary_checked_at": "2026-12-29T09:00:42+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Những dự báo trái ngược về đỉnh và đáy của VN-Index năm 2027",
+    "url": "https://vneconomy.vn/nhung-du-bao-trai-nguoc-ve-dinh-va-day-cua-vn-index-nam-2027.htm"
   },
   "https://vneconomy.vn/pho-wall-chia-re-ve-chien-luoc-dau-tu-2027-sau-mot-nam-day-cu-soc.htm": {
     "market": "us",
@@ -549,6 +579,16 @@
     "title": "Tiền bắt đáy kéo hồi, thanh khoản vẫn rất nhỏ",
     "url": "https://vneconomy.vn/tien-bat-day-keo-hoi-thanh-khoan-van-rat-nho.htm"
   },
+  "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm": {
+    "market": "us",
+    "published_at": "2026-12-29T08:36:56+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
+    "summary_checked_at": "2026-12-29T09:00:42+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
+    "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
+  },
   "https://vneconomy.vn/vn-index-dao-chieu-hoi-tu-day-1600-diem-co-phieu-chung-khoan-dan-nhip.htm": {
     "market": "vn",
     "published_at": "2026-12-22T08:31:45+00:00",
@@ -624,7 +664,7 @@
     "published_at": "2026-12-28T07:38:25+00:00",
     "publisher": "VnExpress",
     "summary": "Tính cả người có liên quan, nhóm cổ đông của bầu Đức hiện nắm hơn 391,45 triệu cổ phiếu HAG, tương đương 30,88% vốn.",
-    "summary_checked_at": "2026-12-29T02:31:03+00:00",
+    "summary_checked_at": "2026-12-29T09:00:42+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAGL",
     "url": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html"
@@ -658,6 +698,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán khớp lệnh thấp nhất một năm rưỡi",
     "url": "https://vnexpress.net/chung-khoan-khop-lenh-thap-nhat-mot-nam-ruoi-5159401.html"
+  },
+  "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html": {
+    "market": "vn",
+    "published_at": "2026-12-29T08:43:12+00:00",
+    "publisher": "VnExpress",
+    "summary": "VN-Index đóng cửa ở 1.571 điểm, gần mức cao nhất ngày và lấy lại gần hết số điểm đã mất hôm qua.",
+    "summary_checked_at": "2026-12-29T09:00:42+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
+    "url": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html"
   },
   "https://vnexpress.net/co-phieu-dat-nhat-san-cao-gap-hang-nghin-lan-ma-re-5159413.html": {
     "market": "vn",

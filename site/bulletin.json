@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-29T08:30:47+00:00",
+  "updated_at": "2026-12-29T09:00:42+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
+        "url": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-29T08:43:12+00:00",
+        "summary": "VN-Index đóng cửa ở 1.571 điểm, gần mức cao nhất ngày và lấy lại gần hết số điểm đã mất hôm qua.",
+        "tickers": []
+      },
+      {
+        "title": "Những dự báo trái ngược về đỉnh và đáy của VN-Index năm 2027",
+        "url": "https://vneconomy.vn/nhung-du-bao-trai-nguoc-ve-dinh-va-day-cua-vn-index-nam-2027.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-29T08:41:19+00:00",
+        "summary": "Khi đó, VN-Index có thể giảm về vùng 1.500–1.600 điểm, tương ứng hệ số giá trên lợi nhuận 10,2–10,9 lần.",
+        "tickers": []
+      },
+      {
+        "title": "Cổ phiếu ngân hàng phục hồi ấn tượng, khối ngoại mua ròng gần 560 tỷ",
+        "url": "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-29T08:34:59+00:00",
+        "summary": "Dẫn dắt thị trường đi lên chiều nay là nhóm cổ phiếu blue-chips VN30 và tâm điểm là nhóm ngân hàng.",
+        "tickers": []
+      },
       {
         "title": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
         "url": "https://vneconomy.vn/lai-suat-cao-diem-ten-loat-co-phieu-phong-thu-co-tuc-hai-chu-so-tien-mat-nhieu.htm",
@@ -119,36 +146,27 @@
         "published_at": "2026-12-28T07:38:25+00:00",
         "summary": "Tính cả người có liên quan, nhóm cổ đông của bầu Đức hiện nắm hơn 391,45 triệu cổ phiếu HAG, tương đương 30,88% vốn.",
         "tickers": []
-      },
-      {
-        "title": "Một năm đầy biến động tại thị trường chứng khoán “nóng” nhất thế giới",
-        "url": "https://vneconomy.vn/mot-nam-day-bien-dong-tai-thi-truong-chung-khoan-nong-nhat-the-gioi.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-28T07:36:31+00:00",
-        "summary": "Ngành chip giữ vị trí then chốt đối với cả nền kinh tế và thị trường chứng khoán Hàn Quốc.",
-        "tickers": []
-      },
-      {
-        "title": "10,2 triệu tỷ tiền gửi trước ngã rẽ quý 1/2027: Tiếp tục gửi với lãi suất hạ nhiệt hay mua cổ phiếu giá rẻ?",
-        "url": "https://vneconomy.vn/102-trieu-ty-tien-gui-truoc-nga-re-quy-12027-tiep-tuc-gui-voi-lai-suat-ha-nhiet-hay-mua-co-phieu-gia-re.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-28T07:31:18+00:00",
-        "summary": "Chốt tuần, Vn-Index giảm -70,19 điểm (-4,27%) còn 1.573,14 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Hơn một phần tư cổ phiếu Bảng chính HoSE dưới mệnh giá",
-        "url": "https://vnexpress.net/hon-mot-phan-tu-co-phieu-bang-chinh-hose-duoi-menh-gia-5160951.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-28T06:38:39+00:00",
-        "summary": "Từ hôm nay, Sở Giao dịch Chứng khoán TP HCM (HoSE) tiếp nhận 299 cổ phiếu từ Sở Giao dịch Chứng khoán Hà Nội (HNX).",
-        "tickers": []
       }
     ],
     "us": [
+      {
+        "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
+        "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-29T08:36:56+00:00",
+        "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
+        "tickers": []
+      },
+      {
+        "title": "Nhà đầu tư chứng khoán Mỹ đối mặt 3 câu hỏi lớn trong năm 2027",
+        "url": "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-29T08:36:14+00:00",
+        "summary": "TỐC ĐỘ TĂNG TRƯỞNG LỢI NHUẬN SẼ CHẬM LẠI ĐẾN MỨC NÀO?",
+        "tickers": []
+      },
       {
         "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
         "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm",
