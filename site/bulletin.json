@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-29T13:00:57+00:00",
+  "updated_at": "2026-12-29T13:30:43+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Khối ngoại bất ngờ bắt đáy, mua ròng 550 tỷ trong phiên hôm nay",
+        "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-bat-day-mua-rong-550-ty-trong-phien-hom-nay.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-29T13:06:15+00:00",
+        "summary": "Lực cầu bắt đáy hoạt động khá tích cực trong phiên hôm nay, tập trung vào nhóm cổ phiếu blue-chip, giúp giá phục hồi mạnh.",
+        "tickers": []
+      },
       {
         "title": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
         "url": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-28T08:37:14+00:00",
         "summary": "Sức ép lớn dồn lên VN-Index chiều nay vẫn chủ đạo đến từ các blue-chips VN30.",
-        "tickers": []
-      },
-      {
-        "title": "Bầu Đức đăng ký mua 50 triệu cổ phiếu HAGL",
-        "url": "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-28T07:38:25+00:00",
-        "summary": "Tính cả người có liên quan, nhóm cổ đông của bầu Đức hiện nắm hơn 391,45 triệu cổ phiếu HAG, tương đương 30,88% vốn.",
         "tickers": []
       }
     ],
