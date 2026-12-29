@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-29T02:00:40+00:00",
+  "updated_at": "2026-12-29T02:31:03+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
+        "url": "https://vneconomy.vn/10-su-kien-chung-khoan-noi-bat-2026-buoc-ngoat-nang-hang-va-nhung-nghich-ly-thi-truong.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-29T02:20:07+00:00",
+        "summary": "Dấu mốc nâng hạng có ý nghĩa vượt ra ngoài một sự thay đổi về phân loại thị trường.",
+        "tickers": []
+      },
       {
         "title": "Sunshine Group vào bảng Prime Board của HoSE: Vốn hóa gần 2,3 tỷ USD, đón chu kỳ bàn giao hàng chục ngàn sản phẩm trong 3 năm tới",
         "url": "https://vneconomy.vn/sunshine-group-vao-bang-prime-board-cua-hose-von-hoa-gan-23-ty-usd-don-chu-ky-ban-giao-hang-chuc-ngan-san-pham-trong-3-nam-toi.htm",
@@ -136,15 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-27T05:01:07+00:00",
         "summary": "Kết phiên ngày 25/12, VN-Index tăng 2,03 điểm, đóng cửa tại 1573,14 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Một năm đầu tư đầy sóng gió: 103 quỹ cổ phiếu đồng loạt thua lỗ trong tháng 11/2026, cả năm bốc hơi hơn 13%",
-        "url": "https://vneconomy.vn/mot-nam-dau-tu-day-song-gio-103-quy-co-phieu-dong-loat-thua-lo-trong-thang-112026-ca-nam-boc-hoi-hon-13.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-27T05:00:36+00:00",
-        "summary": "Ở nhóm quỹ thụ động, mức giảm có sự khác biệt giữa các sản phẩm.",
         "tickers": []
       }
     ],
