@@ -99,16 +99,6 @@
     "title": "Blog chứng khoán: Liệu có nhịp nảy “chốt NAV”?",
     "url": "https://vneconomy.vn/blog-chung-khoan-lieu-co-nhip-nay-chot-nav.htm"
   },
-  "https://vneconomy.vn/blog-chung-khoan-nguy-co-pha-day.htm": {
-    "market": "vn",
-    "published_at": "2026-12-21T09:25:44+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Ngay cả khi VIC được kéo lên phút chót cũng không thể xoay chuyển cục diện.",
-    "summary_checked_at": "2026-12-23T00:00:39+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Blog chứng khoán: Nguy cơ phá đáy",
-    "url": "https://vneconomy.vn/blog-chung-khoan-nguy-co-pha-day.htm"
-  },
   "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm": {
     "market": "vn",
     "published_at": "2026-12-28T09:35:59+00:00",
@@ -817,17 +807,6 @@
     "summary_to_recheck": "Sàn TP HCM rơi vào trạng thái \"xanh vỏ, đỏ lòng\", tức chỉ số tăng nhưng mã giảm lại chiếm ưu thế.",
     "title": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
     "url": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html"
-  },
-  "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html": {
-    "market": "vn",
-    "published_at": "2026-12-21T09:06:16+00:00",
-    "publisher": "VnExpress",
-    "summary": null,
-    "summary_checked_at": "2026-12-23T00:00:39+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "summary_to_recheck": "VN-Index mất gần 25 điểm khi đóng cửa, chốt phiên tại 1.618 điểm, thấp nhất trong gần 9 tháng qua.",
-    "title": "VN-Index xuống đáy 9 tháng sau chuỗi giảm liên tục",
-    "url": "https://vnexpress.net/vn-index-xuong-day-9-thang-sau-chuoi-giam-lien-tuc-5158542.html"
   },
   "https://vnexpress.net/wall-street-mat-diem-vi-my-tap-kich-cuba-5161266.html": {
     "market": "us",
