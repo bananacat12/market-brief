@@ -519,6 +519,16 @@
     "title": "Sunshine Group vào bảng Prime Board của HoSE: Vốn hóa gần 2,3 tỷ USD, đón chu kỳ bàn giao hàng chục ngàn sản phẩm trong 3 năm tới",
     "url": "https://vneconomy.vn/sunshine-group-vao-bang-prime-board-cua-hose-von-hoa-gan-23-ty-usd-don-chu-ky-ban-giao-hang-chuc-ngan-san-pham-trong-3-nam-toi.htm"
   },
+  "https://vneconomy.vn/thanh-khoan-cai-thien-co-phieu-chung-khoan-bat-ngo-dao-chieu-ca-loat.htm": {
+    "market": "vn",
+    "published_at": "2026-12-29T05:07:23+00:00",
+    "publisher": "VnEconomy",
+    "summary": "VN-Index tạo hai đáy lúc 9h50 và 11h05 với mức giảm tối đa 13,09 điểm (-0,84%).",
+    "summary_checked_at": "2026-12-29T05:30:41+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
+    "url": "https://vneconomy.vn/thanh-khoan-cai-thien-co-phieu-chung-khoan-bat-ngo-dao-chieu-ca-loat.htm"
+  },
   "https://vneconomy.vn/thi-truong-chan-nan-vn-index-chinh-thuc-thung-moc-1600-diem.htm": {
     "market": "vn",
     "published_at": "2026-12-24T04:57:31+00:00",
@@ -698,17 +708,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền tìm đến cổ phiếu thép",
     "url": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html"
-  },
-  "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html": {
-    "market": "vn",
-    "published_at": "2026-12-21T05:02:25+00:00",
-    "publisher": "VnExpress",
-    "summary": null,
-    "summary_checked_at": "2026-12-22T13:30:40+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "summary_to_recheck": "VN-Index là chỉ số phản ánh biến động giá các cổ phiếu niêm yết trên HoSE, được tính theo phương pháp vốn hóa thị trường.",
-    "title": "Gộp cổ phiếu về HoSE có giúp VN-Index tăng điểm mạnh?",
-    "url": "https://vnexpress.net/gop-co-phieu-ve-hose-co-giup-vn-index-tang-diem-manh-5158345.html"
   },
   "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html": {
     "market": "vn",
