@@ -124,7 +124,7 @@
     "published_at": "2026-12-28T09:35:59+00:00",
     "publisher": "VnEconomy",
     "summary": "Chênh lệch rộng trên thị trường phái sinh đã tạo cơ hội Short.",
-    "summary_checked_at": "2026-12-28T22:00:42+00:00",
+    "summary_checked_at": "2026-12-29T04:30:43+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
     "url": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm"
@@ -359,6 +359,16 @@
     "title": "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay",
     "url": "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm"
   },
+  "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm": {
+    "market": "vn",
+    "published_at": "2026-12-29T04:25:36+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Rủi ro: Đồng USD mạnh hơn kỳ vọng và lợi suất trái phiếu Mỹ duy trì ở mức cao.",
+    "summary_checked_at": "2026-12-29T04:30:43+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
+    "url": "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm"
+  },
   "https://vneconomy.vn/lanh-dao-kafi-du-chi-hon-14-ty-dong-mua-co-phieu-esop.htm": {
     "market": "vn",
     "published_at": "2026-12-24T11:13:03+00:00",
@@ -474,10 +484,20 @@
     "published_at": "2026-12-25T06:20:48+00:00",
     "publisher": "VnEconomy",
     "summary": "Bởi vậy, không ngạc nhiên khi các dự báo của Phố Wall về giai đoạn tới có sự chênh lệch lớn.",
-    "summary_checked_at": "2026-12-28T22:00:42+00:00",
+    "summary_checked_at": "2026-12-29T04:30:43+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Phố Wall chia rẽ về chiến lược đầu tư 2027 sau một năm đầy cú sốc",
     "url": "https://vneconomy.vn/pho-wall-chia-re-ve-chien-luoc-dau-tu-2027-sau-mot-nam-day-cu-soc.htm"
+  },
+  "https://vneconomy.vn/quy-etf-nuoc-ngoai-bat-ngo-vao-rong-co-phieu-viet-nam-bat-chap-thua-lo-nam-2026.htm": {
+    "market": "vn",
+    "published_at": "2026-12-29T04:25:00+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Ngược lại, dòng tiền vào ròng tại VFMVN Diamond ETF và SSIAM VN30 ETF lần lượt đạt 16,8 tỷ đồng và 4,2 tỷ đồng.",
+    "summary_checked_at": "2026-12-29T04:30:43+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Quỹ ETF nước ngoài bất ngờ vào ròng cổ phiếu Việt Nam bất chấp thua lỗ năm 2026",
+    "url": "https://vneconomy.vn/quy-etf-nuoc-ngoai-bat-ngo-vao-rong-co-phieu-viet-nam-bat-chap-thua-lo-nam-2026.htm"
   },
   "https://vneconomy.vn/sac-do-tiep-tuc-lan-rong-thanh-khoan-thap-giat-minh.htm": {
     "market": "vn",
@@ -579,16 +599,6 @@
     "title": "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
     "url": "https://vneconomy.vn/vn-index-phuc-hoi-nhe-huong-toi-vung-1635-diem.htm"
   },
-  "https://vneconomy.vn/vn-index-truoc-nguy-co-lap-ky-luc-buon-lieu-co-4-thang-giam-lien-tiep-lan-dau-sau-20-nam.htm": {
-    "market": "vn",
-    "published_at": "2026-12-21T04:01:15+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Tính từ cuối tháng 8, VN-Index đã mất gần 190 điểm, tương đương hơn 10%.",
-    "summary_checked_at": "2026-12-22T11:31:01+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "VN-Index trước nguy cơ lập kỷ lục buồn: Liệu có 4 tháng giảm liên tiếp lần đầu sau 20 năm?",
-    "url": "https://vneconomy.vn/vn-index-truoc-nguy-co-lap-ky-luc-buon-lieu-co-4-thang-giam-lien-tiep-lan-dau-sau-20-nam.htm"
-  },
   "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm": {
     "market": "vn",
     "published_at": "2026-12-23T16:01:25+00:00",
@@ -598,6 +608,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Vùng 1600 điểm vẫn đứng vững, thanh khoản thấp là rủi ro",
     "url": "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm"
+  },
+  "https://vneconomy.vn/xuat-hien-du-bao-vn-index-se-cham-day-1490-diem-trong-quy-12027.htm": {
+    "market": "vn",
+    "published_at": "2026-12-29T04:26:33+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Thứ hai, triển vọng ngành phân hóa nhưng vẫn có nhiều điểm sáng.",
+    "summary_checked_at": "2026-12-29T04:30:43+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Xuất hiện dự báo VN-Index sẽ chạm đáy 1490 điểm trong quý 1/2027",
+    "url": "https://vneconomy.vn/xuat-hien-du-bao-vn-index-se-cham-day-1490-diem-trong-quy-12027.htm"
   },
   "https://vnexpress.net/bau-duc-dang-ky-mua-50-trieu-co-phieu-hagl-5161039.html": {
     "market": "vn",
@@ -705,7 +725,7 @@
     "published_at": "2026-12-28T08:54:29+00:00",
     "publisher": "VnExpress",
     "summary": "Áp lực bán dồn dập khiến hơn 70 cổ phiếu mất hết biên độ trong phiên đầu tuần, còn VN-Index xuống thấp nhất 17 tháng.",
-    "summary_checked_at": "2026-12-28T22:00:42+00:00",
+    "summary_checked_at": "2026-12-29T04:30:43+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Hơn 70 cổ phiếu chạm sàn phiên đầu tuần",
     "url": "https://vnexpress.net/hon-70-co-phieu-cham-san-phien-dau-tuan-5161109.html"

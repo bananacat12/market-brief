@@ -1,8 +1,35 @@
 {
-  "updated_at": "2026-12-29T04:00:40+00:00",
+  "updated_at": "2026-12-29T04:30:43+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Xuất hiện dự báo VN-Index sẽ chạm đáy 1490 điểm trong quý 1/2027",
+        "url": "https://vneconomy.vn/xuat-hien-du-bao-vn-index-se-cham-day-1490-diem-trong-quy-12027.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-29T04:26:33+00:00",
+        "summary": "Thứ hai, triển vọng ngành phân hóa nhưng vẫn có nhiều điểm sáng.",
+        "tickers": []
+      },
+      {
+        "title": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
+        "url": "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-29T04:25:36+00:00",
+        "summary": "Rủi ro: Đồng USD mạnh hơn kỳ vọng và lợi suất trái phiếu Mỹ duy trì ở mức cao.",
+        "tickers": []
+      },
+      {
+        "title": "Quỹ ETF nước ngoài bất ngờ vào ròng cổ phiếu Việt Nam bất chấp thua lỗ năm 2026",
+        "url": "https://vneconomy.vn/quy-etf-nuoc-ngoai-bat-ngo-vao-rong-co-phieu-viet-nam-bat-chap-thua-lo-nam-2026.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-29T04:25:00+00:00",
+        "summary": "Ngược lại, dòng tiền vào ròng tại VFMVN Diamond ETF và SSIAM VN30 ETF lần lượt đạt 16,8 tỷ đồng và 4,2 tỷ đồng.",
+        "tickers": []
+      },
       {
         "title": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
         "url": "https://vneconomy.vn/10-su-kien-chung-khoan-noi-bat-2026-buoc-ngoat-nang-hang-va-nhung-nghich-ly-thi-truong.htm",
@@ -118,33 +145,6 @@
         "market": "vn",
         "published_at": "2026-12-28T04:39:18+00:00",
         "summary": "Hồ Chí Minh (HOSE) tổ chức Lễ tiếp nhận cổ phiếu niêm yết từ Sở Giao dịch Chứng khoán Hà Nội (HNX).",
-        "tickers": []
-      },
-      {
-        "title": "Chứng khoán có thể phục hồi sau tuần giảm sâu",
-        "url": "https://vnexpress.net/chung-khoan-co-the-phuc-hoi-sau-tuan-giam-sau-5160808.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-28T02:11:40+00:00",
-        "summary": "Một số nhóm đáng lưu ý bao gồm ngân hàng, thép và bán lẻ.",
-        "tickers": []
-      },
-      {
-        "title": "DNSE góp mặt trong nhóm cổ phiếu Bảng chính của Hose",
-        "url": "https://vnexpress.net/dnse-gop-mat-trong-nhom-co-phieu-bang-chinh-cua-hose-5160736.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-28T01:00:00+00:00",
-        "summary": "Công ty cổ phần Chứng khoán DNSE (mã DSE) thuộc nhóm cổ phiếu đáp ứng các tiêu chí phân loại.",
-        "tickers": []
-      },
-      {
-        "title": "VN-Index hồi phục nhẹ, nhà đầu tư thận trọng trước áp lực giảm",
-        "url": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nha-dau-tu-than-trong-truoc-ap-luc-giam.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-27T05:01:07+00:00",
-        "summary": "Kết phiên ngày 25/12, VN-Index tăng 2,03 điểm, đóng cửa tại 1573,14 điểm.",
         "tickers": []
       }
     ],
