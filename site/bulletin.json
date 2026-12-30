@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-12-30T09:01:05+00:00",
-  "unavailable": [],
+  "updated_at": "2026-12-30T09:30:47+00:00",
+  "unavailable": [
+    "https://vneconomy.vn/kinh-te-the-gioi.rss"
+  ],
   "articles": {
     "vn": [
       {
