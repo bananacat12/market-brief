@@ -1,7 +1,8 @@
 {
-  "updated_at": "2026-12-30T10:00:42+00:00",
+  "updated_at": "2026-12-30T10:30:39+00:00",
   "unavailable": [
-    "https://vneconomy.vn/kinh-te-the-gioi.rss"
+    "https://vneconomy.vn/kinh-te-the-gioi.rss",
+    "https://vnexpress.net/rss/kinh-doanh.rss"
   ],
   "articles": {
     "vn": [

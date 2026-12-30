@@ -185,6 +185,7 @@
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
     "summary_checked_at": "2026-12-30T04:00:48+00:00",
+    "summary_recheck_error_since": "2026-12-30T10:30:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
     "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm"
@@ -624,7 +625,7 @@
     "published_at": "2026-12-29T14:43:37+00:00",
     "publisher": "VnExpress",
     "summary": "Ông Quân trực tiếp sở hữu gần 81 triệu cổ phiếu NVL, tương đương khoảng 3,36% vốn doanh nghiệp.",
-    "summary_checked_at": "2026-12-30T04:00:48+00:00",
+    "summary_checked_at": "2026-12-30T10:30:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chủ tịch Novaland có thể bị bán giải chấp hơn 5 triệu cổ phiếu",
     "url": "https://vnexpress.net/chu-tich-novaland-co-the-bi-ban-giai-chap-hon-5-trieu-co-phieu-5161597.html"
