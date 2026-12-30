@@ -126,6 +126,7 @@
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 57,23 điểm, tương đương giảm 0,11%, còn 50.481,92 điểm.",
     "summary_checked_at": "2026-12-30T15:30:39+00:00",
+    "summary_recheck_error_since": "2026-12-30T21:31:05+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm"
@@ -226,6 +227,7 @@
     "publisher": "VnEconomy",
     "summary": "Lực cầu bắt đáy hoạt động khá tích cực trong phiên hôm nay, tập trung vào nhóm cổ phiếu blue-chip, giúp giá phục hồi mạnh.",
     "summary_checked_at": "2026-12-30T15:00:43+00:00",
+    "summary_recheck_error_since": "2026-12-30T21:31:05+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại bất ngờ bắt đáy, mua ròng 550 tỷ trong phiên hôm nay",
     "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-bat-day-mua-rong-550-ty-trong-phien-hom-nay.htm"
@@ -266,6 +268,7 @@
     "publisher": "VnEconomy",
     "summary": "Khối ngoại đang giải ngân ròng liên tục, nhưng cũng không thể “kích” được thanh khoản lên.",
     "summary_checked_at": "2026-12-30T15:30:39+00:00",
+    "summary_recheck_error_since": "2026-12-30T21:31:05+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
     "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm"
@@ -286,6 +289,7 @@
     "publisher": "VnEconomy",
     "summary": "Cụ thể, tiêu chí lựa chọn cổ phiếu của MBS dựa trên hai yếu tố chính.",
     "summary_checked_at": "2026-12-30T15:30:39+00:00",
+    "summary_recheck_error_since": "2026-12-30T21:31:05+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
     "url": "https://vneconomy.vn/lai-suat-cao-diem-ten-loat-co-phieu-phong-thu-co-tuc-hai-chu-so-tien-mat-nhieu.htm"
