@@ -1,8 +1,26 @@
 {
-  "updated_at": "2026-12-30T00:30:45+00:00",
+  "updated_at": "2026-12-30T01:00:36+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
+        "url": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-30T00:33:44+00:00",
+        "summary": "Năm 2026, khối ngoại bán ròng kỷ lục cùng xu hướng rút vốn tại các thị trường mới nổi châu Á.",
+        "tickers": []
+      },
+      {
+        "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
+        "url": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-30T00:32:57+00:00",
+        "summary": "Áp lực chi phí vốn kỳ vọng hạ nhiệt từ nửa cuối năm.",
+        "tickers": []
+      },
       {
         "title": "Những tỷ phú Việt giảm tài sản trên sàn chứng khoán năm nay",
         "url": "https://vnexpress.net/nhung-ty-phu-viet-giam-tai-san-tren-san-chung-khoan-nam-nay-5161566.html",
@@ -129,24 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-28T15:13:25+00:00",
         "summary": null,
-        "tickers": []
-      },
-      {
-        "title": "Khối ngoại bất ngờ mua ròng",
-        "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-28T15:11:01+00:00",
-        "summary": "Giao dịch khối ngoại là điểm sáng hiếm hoi trong phiên hôm nay khi mua ròng 116,4 tỷ đồng.",
-        "tickers": []
-      },
-      {
-        "title": "VN-Index giảm mạnh, rủi ro điều chỉnh về 1500 điểm",
-        "url": "https://vneconomy.vn/vn-index-giam-manh-rui-ro-dieu-chinh-ve-1500-diem.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-28T15:09:46+00:00",
-        "summary": "Kết phiên ngày 28/12, VN-Index giảm 16,20 điểm, đóng cửa tại 1556,94 điểm.",
         "tickers": []
       }
     ],
