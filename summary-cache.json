@@ -134,7 +134,7 @@
     "published_at": "2026-12-30T01:42:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones giảm 25,98 điểm, tương đương giảm 0,05%, còn 50.455,94 điểm.",
-    "summary_checked_at": "2026-12-30T08:00:42+00:00",
+    "summary_checked_at": "2026-12-30T14:05:43+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm"
@@ -144,7 +144,7 @@
     "published_at": "2026-12-24T01:35:38+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones tăng 325,23 điểm, tương đương tăng 0,65%, đạt 50.106,46 điểm.",
-    "summary_checked_at": "2026-12-30T08:00:42+00:00",
+    "summary_checked_at": "2026-12-30T14:05:43+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ lấy lại đà tăng nhờ cổ phiếu Nvidia, giá dầu giảm mạnh sau tin về Iran",
     "url": "https://vneconomy.vn/chung-khoan-my-lay-lai-da-tang-nho-co-phieu-nvidia-gia-dau-giam-manh-sau-tin-ve-iran.htm"
@@ -225,6 +225,7 @@
     "publisher": "VnEconomy",
     "summary": "Lực cầu bắt đáy hoạt động khá tích cực trong phiên hôm nay, tập trung vào nhóm cổ phiếu blue-chip, giúp giá phục hồi mạnh.",
     "summary_checked_at": "2026-12-30T08:00:42+00:00",
+    "summary_recheck_error_since": "2026-12-30T14:05:43+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại bất ngờ bắt đáy, mua ròng 550 tỷ trong phiên hôm nay",
     "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-bat-day-mua-rong-550-ty-trong-phien-hom-nay.htm"
@@ -802,7 +803,7 @@
     "published_at": "2026-12-29T00:55:04+00:00",
     "publisher": "VnExpress",
     "summary": "Tính cả năm, 7 trong 11 nhóm ngành thuộc chỉ số S&P 500 diễn biến tốt hơn thị trường chung năm nay.",
-    "summary_checked_at": "2026-12-30T08:00:42+00:00",
+    "summary_checked_at": "2026-12-30T14:05:43+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Wall Street mất điểm vì Mỹ tập kích Cuba",
     "url": "https://vnexpress.net/wall-street-mat-diem-vi-my-tap-kich-cuba-5161266.html"
