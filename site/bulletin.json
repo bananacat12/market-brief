@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:30:42+00:00",
+  "updated_at": "2026-12-30T04:00:48+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -153,6 +153,15 @@
       }
     ],
     "us": [
+      {
+        "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
+        "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-30T03:34:00+00:00",
+        "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
+        "tickers": []
+      },
       {
         "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
         "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm",
