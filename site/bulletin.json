@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:30:39+00:00",
+  "updated_at": "2026-12-30T02:00:41+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -153,6 +153,15 @@
       }
     ],
     "us": [
+      {
+        "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
+        "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-30T01:42:23+00:00",
+        "summary": "Chỉ số Dow Jones giảm 25,98 điểm, tương đương giảm 0,05%, còn 50.455,94 điểm.",
+        "tickers": []
+      },
       {
         "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
         "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm",
