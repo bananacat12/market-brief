@@ -514,7 +514,9 @@
     "market": "vn",
     "published_at": "2026-12-30T15:38:55+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-30T22:30:41+00:00",
+    "summary": "VN-Index tăng 2,80 điểm, tương đương 0,18%, so với phiên trước.",
+    "summary_checked_at": "2026-12-30T23:00:44+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tự doanh và khối ngoại đồng loạt mua ròng cuối năm tổng giá trị hơn 1.000 tỷ",
     "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm"
   },
@@ -524,6 +526,7 @@
     "publisher": "VnEconomy",
     "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
     "summary_checked_at": "2026-12-30T16:30:41+00:00",
+    "summary_recheck_error_since": "2026-12-30T23:00:44+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
     "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
@@ -542,7 +545,7 @@
     "market": "vn",
     "published_at": "2026-12-30T15:38:19+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-30T22:30:41+00:00",
+    "summary_retry_at": "2026-12-31T05:00:44+00:00",
     "title": "VN-Index hồi phục nhẹ, kỳ vọng vượt 1600 điểm",
     "url": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-ky-vong-vuot-1600-diem.htm"
   },
@@ -611,7 +614,7 @@
     "published_at": "2026-12-29T14:43:37+00:00",
     "publisher": "VnExpress",
     "summary": "Ông Quân trực tiếp sở hữu gần 81 triệu cổ phiếu NVL, tương đương khoảng 3,36% vốn doanh nghiệp.",
-    "summary_checked_at": "2026-12-30T16:30:41+00:00",
+    "summary_checked_at": "2026-12-30T23:00:44+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chủ tịch Novaland có thể bị bán giải chấp hơn 5 triệu cổ phiếu",
     "url": "https://vnexpress.net/chu-tich-novaland-co-the-bi-ban-giai-chap-hon-5-trieu-co-phieu-5161597.html"

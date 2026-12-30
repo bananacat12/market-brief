@@ -1,6 +1,7 @@
 {
-  "updated_at": "2026-12-30T22:30:40+00:00",
+  "updated_at": "2026-12-30T23:00:44+00:00",
   "unavailable": [
+    "https://vneconomy.vn/chung-khoan.rss",
     "https://vneconomy.vn/kinh-te-the-gioi.rss"
   ],
   "articles": {
@@ -11,6 +12,7 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-30T15:38:55+00:00",
+        "summary": "VN-Index tăng 2,80 điểm, tương đương 0,18%, so với phiên trước.",
         "tickers": []
       },
       {
