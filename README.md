@@ -17,6 +17,10 @@ Market Brief gom tin từ RSS tiếng Việt vào một trang theo dõi 7 ngày.
 | Hỏi nhanh | Nhập **NVDA có tin gì mới?** để xem tối đa ba tin đã gắn mã trong bản tin hiện có. |
 | Tra cứu luật chứng khoán | Thử **Điều 10 khoản 2** trong mục tra cứu thử nghiệm với các điều khoản đã rà soát. |
 
+**Ví dụ trên bản tin thật.** Câu hỏi “NVDA có tin gì mới?” trả về tin đã gắn mã Nvidia, kèm ngày đăng, nguồn và liên kết bài gốc.
+
+[![Kết quả hỏi nhanh về NVDA, hiển thị một tin từ VnEconomy và liên kết bài gốc](docs/market-brief-query.png)](https://bananacat12.github.io/market-brief/)
+
 ## Kiến trúc
 
 ```mermaid
@@ -30,6 +34,19 @@ flowchart LR
 - **Thu thập.** [build.py](build.py) phân loại tin theo tiêu đề. Khi nguồn gián đoạn, bản dựng giữ tin đã lưu còn trong cửa sổ 7 ngày.
 - **Tóm tắt.** [summarize.py](summarize.py) chạy inference trên CPU cho URL mới có toàn văn và chọn một câu dài tối đa 25 từ. Câu có số phải khớp nguyên câu nguồn và có chủ thể nhận diện được. Kết quả được lưu theo URL và định kỳ đối chiếu lại với nguồn. Khi thiếu câu đạt kiểm tra, trang vẫn hiển thị tiêu đề và liên kết bài gốc.
 - **Xuất bản.** [Workflow](.github/workflows/publish.yml) kiểm tra bản dựng trước khi thay thế các tệp sinh tự động trong `site/`. Workflow chạy theo lịch 30 phút, khi push lên `main` hoặc khi kích hoạt thủ công. GitHub có thể xếp hàng các lượt chạy.
+
+## Đánh giá tóm tắt
+
+Kết quả sơ bộ trên tập phát triển gồm 55 bài. Một bài được tính là **có tóm tắt đạt yêu cầu** khi câu trích nêu đúng ý chính, có chủ thể rõ và giữ đúng số liệu. Tỷ lệ tính trên cả 55 bài, bao gồm bài không có tóm tắt.
+
+| Phương pháp | Bài có tóm tắt đạt yêu cầu |
+| --- | ---: |
+| Câu đầu tiên của bài | 6/55 (10,9%) |
+| Câu hợp lệ có độ trùng với tiêu đề cao nhất | 22/55 (40,0%) |
+| Câu hợp lệ đầu tiên | 26/55 (47,3%) |
+| BARTpho-LoRA từ cache bản tin | 26/55 (47,3%) |
+
+BARTpho-LoRA và baseline câu hợp lệ đầu tiên đạt cùng tỷ lệ trong vòng chấm này. Baseline chạy trên toàn văn đã đóng băng với tokenizer xấp xỉ, còn kết quả BARTpho-LoRA lấy từ cache của bản tin thật. So sánh trên cùng đầu vào và tập holdout là bước kiểm chứng tiếp theo. [Xem báo cáo và phương pháp chấm](eval/dev_summarization_scored.md).
 
 ## Chạy local
 
