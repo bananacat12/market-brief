@@ -7,30 +7,30 @@
     "max_records": 336
   },
   "latest": {
-    "started_at": "2026-12-30T00:00:57+00:00",
-    "finished_at": "2026-12-30T00:00:59+00:00",
+    "started_at": "2026-12-30T00:30:45+00:00",
+    "finished_at": "2026-12-30T00:31:58+00:00",
     "status": "healthy",
     "degraded_reasons": [],
     "duration_sec": {
-      "rss": 1.393,
-      "summarize": 1.228,
-      "render": 0.009,
-      "total": 2.634
+      "rss": 1.128,
+      "summarize": 71.274,
+      "render": 0.011,
+      "total": 72.418
     },
     "freshness": {
-      "updated_at": "2026-12-30T00:00:59+00:00",
-      "newest_article_at": "2026-12-29T15:42:00+00:00",
-      "newest_article_age_sec": 29939.0,
+      "updated_at": "2026-12-30T00:31:58+00:00",
+      "newest_article_at": "2026-12-29T23:30:00+00:00",
+      "newest_article_age_sec": 3718.0,
       "by_market": {
         "vn": {
           "count": 16,
-          "newest_article_at": "2026-12-29T15:42:00+00:00",
-          "newest_article_age_sec": 29939.0
+          "newest_article_at": "2026-12-29T23:30:00+00:00",
+          "newest_article_age_sec": 3718.0
         },
         "us": {
           "count": 9,
           "newest_article_at": "2026-12-29T08:36:56+00:00",
-          "newest_article_age_sec": 55443.0
+          "newest_article_age_sec": 57302.0
         }
       }
     },
@@ -56,7 +56,7 @@
         "url": "https://vnexpress.net/rss/kinh-doanh.rss",
         "section": "business",
         "ok": true,
-        "article_count": 10,
+        "article_count": 11,
         "error": null
       }
     ],
@@ -83,14 +83,14 @@
         }
       },
       "ticker_coverage": {
-        "tagged_articles": 2,
+        "tagged_articles": 3,
         "total_articles": 25,
-        "rate": 0.08,
+        "rate": 0.12,
         "by_market": {
           "vn": {
-            "tagged": 0,
+            "tagged": 1,
             "total": 16,
-            "rate": 0.0
+            "rate": 0.0625
           },
           "us": {
             "tagged": 2,
@@ -23849,6 +23849,101 @@
               "tagged": 0,
               "total": 16,
               "rate": 0.0
+            },
+            "us": {
+              "tagged": 2,
+              "total": 9,
+              "rate": 0.2222
+            }
+          }
+        }
+      }
+    },
+    {
+      "started_at": "2026-12-30T00:30:45+00:00",
+      "finished_at": "2026-12-30T00:31:58+00:00",
+      "status": "healthy",
+      "degraded_reasons": [],
+      "duration_sec": {
+        "rss": 1.128,
+        "summarize": 71.274,
+        "render": 0.011,
+        "total": 72.418
+      },
+      "freshness": {
+        "updated_at": "2026-12-30T00:31:58+00:00",
+        "newest_article_at": "2026-12-29T23:30:00+00:00",
+        "newest_article_age_sec": 3718.0,
+        "by_market": {
+          "vn": {
+            "count": 16,
+            "newest_article_at": "2026-12-29T23:30:00+00:00",
+            "newest_article_age_sec": 3718.0
+          },
+          "us": {
+            "count": 9,
+            "newest_article_at": "2026-12-29T08:36:56+00:00",
+            "newest_article_age_sec": 57302.0
+          }
+        }
+      },
+      "rss_feeds": [
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/chung-khoan.rss",
+          "section": "stocks",
+          "ok": true,
+          "article_count": 32,
+          "error": null
+        },
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/kinh-te-the-gioi.rss",
+          "section": "world",
+          "ok": true,
+          "article_count": 5,
+          "error": null
+        },
+        {
+          "publisher": "VnExpress",
+          "url": "https://vnexpress.net/rss/kinh-doanh.rss",
+          "section": "business",
+          "ok": true,
+          "article_count": 11,
+          "error": null
+        }
+      ],
+      "unavailable_feeds": [],
+      "html_fetch_errors": {
+        "total": 0,
+        "by_publisher": {},
+        "samples": []
+      },
+      "nlp": {
+        "total_articles": 25,
+        "summarized_count": 24,
+        "prior_summarized_count": 24,
+        "reader_unavailable": false,
+        "credentials_unavailable": false,
+        "inference_error": null,
+        "fallback": {
+          "total": 1,
+          "rate": 0.04,
+          "buckets": {
+            "fetch_error": 0,
+            "gate_reject": 1,
+            "runtime_error": 0
+          }
+        },
+        "ticker_coverage": {
+          "tagged_articles": 3,
+          "total_articles": 25,
+          "rate": 0.12,
+          "by_market": {
+            "vn": {
+              "tagged": 1,
+              "total": 16,
+              "rate": 0.0625
             },
             "us": {
               "tagged": 2,

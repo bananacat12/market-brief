@@ -1,8 +1,19 @@
 {
-  "updated_at": "2026-12-30T00:00:57+00:00",
+  "updated_at": "2026-12-30T00:30:45+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Những tỷ phú Việt giảm tài sản trên sàn chứng khoán năm nay",
+        "url": "https://vnexpress.net/nhung-ty-phu-viet-giam-tai-san-tren-san-chung-khoan-nam-nay-5161566.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-29T23:30:00+00:00",
+        "summary": "Ông Trần Đình Long hiện nắm giữ gần 2 tỷ cổ phiếu HPG, tương đương 25,8% vốn công ty.",
+        "tickers": [
+          "vn:HPG"
+        ]
+      },
       {
         "title": "VN-Index hồi phục tích cực, có cơ hội thử thách mốc 1600 điểm",
         "url": "https://vneconomy.vn/vn-index-hoi-phuc-tich-cuc-co-co-hoi-thu-thach-moc-1600-diem.htm",
@@ -136,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-28T15:09:46+00:00",
         "summary": "Kết phiên ngày 28/12, VN-Index giảm 16,20 điểm, đóng cửa tại 1556,94 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
-        "url": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-28T09:35:59+00:00",
-        "summary": "Chênh lệch rộng trên thị trường phái sinh đã tạo cơ hội Short.",
         "tickers": []
       }
     ],
