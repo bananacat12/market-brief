@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:30:37+00:00",
+  "updated_at": "2026-12-30T05:00:41+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -20,6 +20,17 @@
         "published_at": "2026-12-30T00:32:57+00:00",
         "summary": "Áp lực chi phí vốn kỳ vọng hạ nhiệt từ nửa cuối năm.",
         "tickers": []
+      },
+      {
+        "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt thế nào năm nay",
+        "url": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-29T23:30:00+00:00",
+        "summary": "Ông Trần Đình Long hiện nắm giữ gần 2 tỷ cổ phiếu HPG, tương đương 25,8% vốn công ty.",
+        "tickers": [
+          "vn:HPG"
+        ]
       },
       {
         "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt giảm thế nào năm nay",
@@ -140,15 +151,6 @@
         "market": "vn",
         "published_at": "2026-12-29T04:25:00+00:00",
         "summary": "Ngược lại, dòng tiền vào ròng tại VFMVN Diamond ETF và SSIAM VN30 ETF lần lượt đạt 16,8 tỷ đồng và 4,2 tỷ đồng.",
-        "tickers": []
-      },
-      {
-        "title": "10 sự kiện chứng khoán nổi bật 2026: Bước ngoặt nâng hạng và những nghịch lý thị trường",
-        "url": "https://vneconomy.vn/10-su-kien-chung-khoan-noi-bat-2026-buoc-ngoat-nang-hang-va-nhung-nghich-ly-thi-truong.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-29T02:20:07+00:00",
-        "summary": "Dấu mốc nâng hạng có ý nghĩa vượt ra ngoài một sự thay đổi về phân loại thị trường.",
         "tickers": []
       }
     ],

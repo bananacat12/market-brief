@@ -604,7 +604,7 @@
     "published_at": "2026-12-29T15:42:00+00:00",
     "publisher": "VnEconomy",
     "summary": "Kết phiên ngày 29/12, VN-Index tăng 14,72 điểm, đóng cửa tại 1571,66 điểm.",
-    "summary_checked_at": "2026-12-29T22:30:41+00:00",
+    "summary_checked_at": "2026-12-30T05:00:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index hồi phục tích cực, có cơ hội thử thách mốc 1600 điểm",
     "url": "https://vneconomy.vn/vn-index-hoi-phuc-tich-cuc-co-co-hoi-thu-thach-moc-1600-diem.htm"
@@ -826,6 +826,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt giảm thế nào năm nay",
     "url": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-giam-the-nao-nam-nay-5161566.html"
+  },
+  "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html": {
+    "market": "vn",
+    "published_at": "2026-12-29T23:30:00+00:00",
+    "publisher": "VnExpress",
+    "summary": "Ông Trần Đình Long hiện nắm giữ gần 2 tỷ cổ phiếu HPG, tương đương 25,8% vốn công ty.",
+    "summary_checked_at": "2026-12-30T05:00:41+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt thế nào năm nay",
+    "url": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html"
   },
   "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html": {
     "market": "vn",
