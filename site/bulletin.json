@@ -1,11 +1,27 @@
 {
-  "updated_at": "2026-12-30T16:22:05+00:00",
+  "updated_at": "2026-12-30T16:30:41+00:00",
   "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss",
-    "https://vneconomy.vn/kinh-te-the-gioi.rss"
+    "https://vneconomy.vn/kinh-te-the-gioi.rss",
+    "https://vnexpress.net/rss/kinh-doanh.rss"
   ],
   "articles": {
     "vn": [
+      {
+        "title": "Tự doanh và khối ngoại đồng loạt mua ròng cuối năm tổng giá trị hơn 1.000 tỷ",
+        "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-30T15:38:55+00:00",
+        "tickers": []
+      },
+      {
+        "title": "VN-Index hồi phục nhẹ, kỳ vọng vượt 1600 điểm",
+        "url": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-ky-vong-vuot-1600-diem.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-30T15:38:19+00:00",
+        "tickers": []
+      },
       {
         "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
         "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm",
@@ -136,24 +152,6 @@
         "market": "vn",
         "published_at": "2026-12-29T05:07:23+00:00",
         "summary": "VN-Index tạo hai đáy lúc 9h50 và 11h05 với mức giảm tối đa 13,09 điểm (-0,84%).",
-        "tickers": []
-      },
-      {
-        "title": "Xuất hiện dự báo VN-Index sẽ chạm đáy 1490 điểm trong quý 1/2027",
-        "url": "https://vneconomy.vn/xuat-hien-du-bao-vn-index-se-cham-day-1490-diem-trong-quy-12027.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-29T04:26:33+00:00",
-        "summary": "Thứ hai, triển vọng ngành phân hóa nhưng vẫn có nhiều điểm sáng.",
-        "tickers": []
-      },
-      {
-        "title": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
-        "url": "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-29T04:25:36+00:00",
-        "summary": "Rủi ro: Đồng USD mạnh hơn kỳ vọng và lợi suất trái phiếu Mỹ duy trì ở mức cao.",
         "tickers": []
       }
     ],

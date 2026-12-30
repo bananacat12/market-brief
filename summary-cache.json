@@ -249,16 +249,6 @@
     "title": "Khối ngoại bất ngờ mua ròng",
     "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong.htm"
   },
-  "https://vneconomy.vn/khoi-ngoai-gay-an-tuong-khi-bat-ngo-mua-rong-gan-400-ty.htm": {
-    "market": "vn",
-    "published_at": "2026-12-22T16:24:43+00:00",
-    "publisher": "VnEconomy",
-    "summary": "MBB, VPB, FPT, DMX, KLB, MWG và SSI cũng nằm trong nhóm hỗ trợ chỉ số.",
-    "summary_checked_at": "2026-12-24T06:30:50+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Khối ngoại gây ấn tượng khi bất ngờ mua ròng gần 400 tỷ",
-    "url": "https://vneconomy.vn/khoi-ngoai-gay-an-tuong-khi-bat-ngo-mua-rong-gan-400-ty.htm"
-  },
   "https://vneconomy.vn/khoi-ngoai-lai-ban-rong-gan-500-ty.htm": {
     "market": "vn",
     "published_at": "2026-12-25T13:18:59+00:00",
@@ -520,13 +510,20 @@
     "title": "Tiền bắt đáy kéo hồi, thanh khoản vẫn rất nhỏ",
     "url": "https://vneconomy.vn/tien-bat-day-keo-hoi-thanh-khoan-van-rat-nho.htm"
   },
+  "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm": {
+    "market": "vn",
+    "published_at": "2026-12-30T15:38:55+00:00",
+    "publisher": "VnEconomy",
+    "summary_retry_at": "2026-12-30T22:30:41+00:00",
+    "title": "Tự doanh và khối ngoại đồng loạt mua ròng cuối năm tổng giá trị hơn 1.000 tỷ",
+    "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm"
+  },
   "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm": {
     "market": "us",
     "published_at": "2026-12-29T08:36:56+00:00",
     "publisher": "VnEconomy",
     "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
-    "summary_checked_at": "2026-12-30T10:00:42+00:00",
-    "summary_recheck_error_since": "2026-12-30T16:00:45+00:00",
+    "summary_checked_at": "2026-12-30T16:30:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
     "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
@@ -540,6 +537,14 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index giảm mạnh, rủi ro điều chỉnh về 1500 điểm",
     "url": "https://vneconomy.vn/vn-index-giam-manh-rui-ro-dieu-chinh-ve-1500-diem.htm"
+  },
+  "https://vneconomy.vn/vn-index-hoi-phuc-nhe-ky-vong-vuot-1600-diem.htm": {
+    "market": "vn",
+    "published_at": "2026-12-30T15:38:19+00:00",
+    "publisher": "VnEconomy",
+    "summary_retry_at": "2026-12-30T22:30:41+00:00",
+    "title": "VN-Index hồi phục nhẹ, kỳ vọng vượt 1600 điểm",
+    "url": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-ky-vong-vuot-1600-diem.htm"
   },
   "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nha-dau-tu-than-trong-truoc-ap-luc-giam.htm": {
     "market": "vn",
@@ -570,16 +575,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index lại được “vớt” từ đáy 1600 điểm",
     "url": "https://vneconomy.vn/vn-index-lai-duoc-vot-tu-day-1600-diem.htm"
-  },
-  "https://vneconomy.vn/vn-index-phuc-hoi-nhe-huong-toi-vung-1635-diem.htm": {
-    "market": "vn",
-    "published_at": "2026-12-22T16:24:29+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Kết phiên ngày 22/12, VN-Index tăng 0,93 điểm, đóng cửa tại 1619,59 điểm.",
-    "summary_checked_at": "2026-12-24T06:30:50+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "VN-Index phục hồi nhẹ, hướng tới vùng 1635 điểm",
-    "url": "https://vneconomy.vn/vn-index-phuc-hoi-nhe-huong-toi-vung-1635-diem.htm"
   },
   "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm": {
     "market": "vn",
@@ -616,7 +611,7 @@
     "published_at": "2026-12-29T14:43:37+00:00",
     "publisher": "VnExpress",
     "summary": "Ông Quân trực tiếp sở hữu gần 81 triệu cổ phiếu NVL, tương đương khoảng 3,36% vốn doanh nghiệp.",
-    "summary_checked_at": "2026-12-30T10:30:39+00:00",
+    "summary_checked_at": "2026-12-30T16:30:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chủ tịch Novaland có thể bị bán giải chấp hơn 5 triệu cổ phiếu",
     "url": "https://vnexpress.net/chu-tich-novaland-co-the-bi-ban-giai-chap-hon-5-trieu-co-phieu-5161597.html"
