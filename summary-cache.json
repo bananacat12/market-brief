@@ -525,8 +525,7 @@
     "published_at": "2026-12-29T08:36:56+00:00",
     "publisher": "VnEconomy",
     "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
-    "summary_checked_at": "2026-12-30T16:30:41+00:00",
-    "summary_recheck_error_since": "2026-12-30T23:00:44+00:00",
+    "summary_checked_at": "2026-12-30T23:30:37+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
     "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
@@ -758,14 +757,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Những tỷ phú Việt giảm tài sản trên sàn chứng khoán năm nay",
     "url": "https://vnexpress.net/nhung-ty-phu-viet-giam-tai-san-tren-san-chung-khoan-nam-nay-5161566.html"
-  },
-  "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html": {
-    "market": "vn",
-    "published_at": "2026-12-22T23:05:42+00:00",
-    "publisher": "VnExpress",
-    "summary_retry_at": "2026-12-24T14:30:36+00:00",
-    "title": "Ông Lương Trí Thìn muốn mua 20 triệu cổ phiếu DXG",
-    "url": "https://vnexpress.net/ong-luong-tri-thin-muon-mua-20-trieu-co-phieu-dxg-5159084.html"
   },
   "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-giam-the-nao-nam-nay-5161566.html": {
     "market": "vn",
