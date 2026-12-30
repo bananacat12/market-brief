@@ -176,6 +176,7 @@
     "publisher": "VnEconomy",
     "summary": "Dẫn dắt thị trường đi lên chiều nay là nhóm cổ phiếu blue-chips VN30 và tâm điểm là nhóm ngân hàng.",
     "summary_checked_at": "2026-12-30T16:00:45+00:00",
+    "summary_recheck_error_since": "2026-12-30T22:17:08+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Cổ phiếu ngân hàng phục hồi ấn tượng, khối ngoại mua ròng gần 560 tỷ",
     "url": "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm"
@@ -417,6 +418,7 @@
     "publisher": "VnEconomy",
     "summary": "Khi đó, VN-Index có thể giảm về vùng 1.500–1.600 điểm, tương ứng hệ số giá trên lợi nhuận 10,2–10,9 lần.",
     "summary_checked_at": "2026-12-30T16:00:45+00:00",
+    "summary_recheck_error_since": "2026-12-30T22:17:08+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Những dự báo trái ngược về đỉnh và đáy của VN-Index năm 2027",
     "url": "https://vneconomy.vn/nhung-du-bao-trai-nguoc-ve-dinh-va-day-cua-vn-index-nam-2027.htm"
@@ -652,7 +654,7 @@
     "published_at": "2026-12-29T08:43:12+00:00",
     "publisher": "VnExpress",
     "summary": "VN-Index đóng cửa ở 1.571 điểm, gần mức cao nhất ngày và lấy lại gần hết số điểm đã mất hôm qua.",
-    "summary_checked_at": "2026-12-30T16:00:45+00:00",
+    "summary_checked_at": "2026-12-30T22:17:08+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
     "url": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html"
