@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:05:17+00:00",
+  "updated_at": "2026-12-30T01:30:39+00:00",
   "unavailable": [],
   "articles": {
     "vn": [
@@ -20,6 +20,17 @@
         "published_at": "2026-12-30T00:32:57+00:00",
         "summary": "Áp lực chi phí vốn kỳ vọng hạ nhiệt từ nửa cuối năm.",
         "tickers": []
+      },
+      {
+        "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt giảm thế nào năm nay",
+        "url": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-giam-the-nao-nam-nay-5161566.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-29T23:30:00+00:00",
+        "summary": "Ông Trần Đình Long hiện nắm giữ gần 2 tỷ cổ phiếu HPG, tương đương 25,8% vốn công ty.",
+        "tickers": [
+          "vn:HPG"
+        ]
       },
       {
         "title": "Những tỷ phú Việt giảm tài sản trên sàn chứng khoán năm nay",
@@ -139,15 +150,6 @@
         "published_at": "2026-12-29T02:20:07+00:00",
         "summary": "Dấu mốc nâng hạng có ý nghĩa vượt ra ngoài một sự thay đổi về phân loại thị trường.",
         "tickers": []
-      },
-      {
-        "title": "Sunshine Group vào bảng Prime Board của HoSE: Vốn hóa gần 2,3 tỷ USD, đón chu kỳ bàn giao hàng chục ngàn sản phẩm trong 3 năm tới",
-        "url": "https://vneconomy.vn/sunshine-group-vao-bang-prime-board-cua-hose-von-hoa-gan-23-ty-usd-don-chu-ky-ban-giao-hang-chuc-ngan-san-pham-trong-3-nam-toi.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-28T15:13:25+00:00",
-        "summary": null,
-        "tickers": []
       }
     ],
     "us": [
@@ -223,19 +225,6 @@
         "summary": "Chỉ số Dow Jones tăng 325,23 điểm, tương đương tăng 0,65%, đạt 50.106,46 điểm.",
         "tickers": [
           "us:NVDA"
-        ]
-      },
-      {
-        "title": "Chứng khoán Mỹ mất điểm vì cổ phiếu chip lại bị xả, giá dầu leo thang mạnh",
-        "url": "https://vneconomy.vn/chung-khoan-my-mat-diem-vi-co-phieu-chip-lai-bi-xa-gia-dau-leo-thang-manh.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-23T01:27:31+00:00",
-        "summary": "AMD giảm hơn 5%, Intel giảm gần 4%, Broadcom trượt 2%, Micron Technology và Qualcomm giảm tương ứng 3% và 2%.",
-        "tickers": [
-          "us:AMD",
-          "us:AVGO",
-          "us:INTC"
         ]
       }
     ]
