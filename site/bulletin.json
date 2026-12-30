@@ -1,10 +1,17 @@
 {
-  "updated_at": "2026-12-30T08:30:36+00:00",
-  "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss"
-  ],
+  "updated_at": "2026-12-30T09:01:05+00:00",
+  "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
+        "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-30T08:41:43+00:00",
+        "summary": "Khối ngoại đang giải ngân ròng liên tục, nhưng cũng không thể “kích” được thanh khoản lên.",
+        "tickers": []
+      },
       {
         "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
         "url": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm",
@@ -144,15 +151,6 @@
         "market": "vn",
         "published_at": "2026-12-29T04:25:36+00:00",
         "summary": "Rủi ro: Đồng USD mạnh hơn kỳ vọng và lợi suất trái phiếu Mỹ duy trì ở mức cao.",
-        "tickers": []
-      },
-      {
-        "title": "Quỹ ETF nước ngoài bất ngờ vào ròng cổ phiếu Việt Nam bất chấp thua lỗ năm 2026",
-        "url": "https://vneconomy.vn/quy-etf-nuoc-ngoai-bat-ngo-vao-rong-co-phieu-viet-nam-bat-chap-thua-lo-nam-2026.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-29T04:25:00+00:00",
-        "summary": "Ngược lại, dòng tiền vào ròng tại VFMVN Diamond ETF và SSIAM VN30 ETF lần lượt đạt 16,8 tỷ đồng và 4,2 tỷ đồng.",
         "tickers": []
       }
     ],

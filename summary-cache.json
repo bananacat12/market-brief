@@ -144,7 +144,7 @@
     "published_at": "2026-12-29T01:47:18+00:00",
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 57,23 điểm, tương đương giảm 0,11%, còn 50.481,92 điểm.",
-    "summary_checked_at": "2026-12-30T02:30:43+00:00",
+    "summary_checked_at": "2026-12-30T09:01:05+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm"
@@ -289,6 +289,16 @@
     "title": "Khối ngoại lại bán ròng gần 500 tỷ",
     "url": "https://vneconomy.vn/khoi-ngoai-lai-ban-rong-gan-500-ty.htm"
   },
+  "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm": {
+    "market": "vn",
+    "published_at": "2026-12-30T08:41:43+00:00",
+    "publisher": "VnEconomy",
+    "summary": "Khối ngoại đang giải ngân ròng liên tục, nhưng cũng không thể “kích” được thanh khoản lên.",
+    "summary_checked_at": "2026-12-30T09:01:05+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
+    "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm"
+  },
   "https://vneconomy.vn/khoi-ngoai-quay-lai-ban-rong.htm": {
     "market": "vn",
     "published_at": "2026-12-23T15:35:36+00:00",
@@ -304,7 +314,7 @@
     "published_at": "2026-12-29T07:40:57+00:00",
     "publisher": "VnEconomy",
     "summary": "Cụ thể, tiêu chí lựa chọn cổ phiếu của MBS dựa trên hai yếu tố chính.",
-    "summary_checked_at": "2026-12-30T02:30:43+00:00",
+    "summary_checked_at": "2026-12-30T09:01:05+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
     "url": "https://vneconomy.vn/lai-suat-cao-diem-ten-loat-co-phieu-phong-thu-co-tuc-hai-chu-so-tien-mat-nhieu.htm"
@@ -548,16 +558,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
     "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
-  },
-  "https://vneconomy.vn/vn-index-dao-chieu-hoi-tu-day-1600-diem-co-phieu-chung-khoan-dan-nhip.htm": {
-    "market": "vn",
-    "published_at": "2026-12-22T08:31:45+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Một nhịp “dúi” mạnh trong khoảng 13 phút đầu phiên chiều nay đã khiến VN-Index thủng mốc 1600 điểm, về 1593,94 điểm.",
-    "summary_checked_at": "2026-12-23T22:13:09+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "VN-Index đảo chiều hồi từ đáy 1600 điểm, cổ phiếu chứng khoán dẫn nhịp",
-    "url": "https://vneconomy.vn/vn-index-dao-chieu-hoi-tu-day-1600-diem-co-phieu-chung-khoan-dan-nhip.htm"
   },
   "https://vneconomy.vn/vn-index-giam-manh-rui-ro-dieu-chinh-ve-1500-diem.htm": {
     "market": "vn",
@@ -816,17 +816,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt thế nào năm nay",
     "url": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html"
-  },
-  "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html": {
-    "market": "vn",
-    "published_at": "2026-12-22T08:43:23+00:00",
-    "publisher": "VnExpress",
-    "summary": null,
-    "summary_checked_at": "2026-12-23T22:13:09+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "summary_to_recheck": "Sàn TP HCM rơi vào trạng thái \"xanh vỏ, đỏ lòng\", tức chỉ số tăng nhưng mã giảm lại chiếm ưu thế.",
-    "title": "VN-Index lần đầu thủng 1.600 điểm sau 9 tháng",
-    "url": "https://vnexpress.net/vn-index-lan-dau-thung-1-600-diem-sau-9-thang-5158964.html"
   },
   "https://vnexpress.net/wall-street-mat-diem-vi-my-tap-kich-cuba-5161266.html": {
     "market": "us",
