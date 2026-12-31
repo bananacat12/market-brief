@@ -1,11 +1,19 @@
 {
-  "updated_at": "2026-12-31T02:00:39+00:00",
+  "updated_at": "2026-12-31T02:30:44+00:00",
   "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss",
-    "https://vneconomy.vn/kinh-te-the-gioi.rss"
+    "https://vneconomy.vn/chung-khoan.rss"
   ],
   "articles": {
     "vn": [
+      {
+        "title": "HD Securities chốt danh sách cổ đông chia cổ tức tỷ lệ 50%",
+        "url": "https://vnexpress.net/hd-securities-chot-danh-sach-co-dong-chia-co-tuc-ty-le-50-5162093.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-31T01:40:00+00:00",
+        "summary": "Nguồn vốn bổ sung từ đợt IPO tạo thêm dư địa cho công ty phát triển hoạt động kinh doanh trong thời gian tới.",
+        "tickers": []
+      },
       {
         "title": "Tự doanh và khối ngoại đồng loạt mua ròng cuối năm tổng giá trị hơn 1.000 tỷ",
         "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm",
@@ -145,18 +153,17 @@
         "published_at": "2026-12-29T07:40:57+00:00",
         "summary": "Cụ thể, tiêu chí lựa chọn cổ phiếu của MBS dựa trên hai yếu tố chính.",
         "tickers": []
-      },
-      {
-        "title": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
-        "url": "https://vneconomy.vn/thanh-khoan-cai-thien-co-phieu-chung-khoan-bat-ngo-dao-chieu-ca-loat.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-29T05:07:23+00:00",
-        "summary": "VN-Index tạo hai đáy lúc 9h50 và 11h05 với mức giảm tối đa 13,09 điểm (-0,84%).",
-        "tickers": []
       }
     ],
     "us": [
+      {
+        "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
+        "url": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-31T01:23:24+00:00",
+        "tickers": []
+      },
       {
         "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
         "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm",
