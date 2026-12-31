@@ -171,7 +171,7 @@
     "market": "vn",
     "published_at": "2026-12-31T03:18:01+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-31T10:00:45+00:00",
+    "summary_retry_at": "2026-12-31T16:04:16+00:00",
     "title": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?",
     "url": "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm"
   },
@@ -179,7 +179,7 @@
     "market": "vn",
     "published_at": "2026-12-31T03:28:14+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-31T10:00:45+00:00",
+    "summary_retry_at": "2026-12-31T16:04:16+00:00",
     "title": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027",
     "url": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm"
   },
@@ -374,6 +374,14 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead",
     "url": "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm"
+  },
+  "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm": {
+    "market": "vn",
+    "published_at": "2026-12-31T07:19:19+00:00",
+    "publisher": "VnEconomy",
+    "summary_retry_at": "2026-12-31T16:04:16+00:00",
+    "title": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027",
+    "url": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm"
   },
   "https://vneconomy.vn/mot-nam-dau-tu-day-song-gio-103-quy-co-phieu-dong-loat-thua-lo-trong-thang-112026-ca-nam-boc-hoi-hon-13.htm": {
     "market": "vn",
@@ -582,6 +590,14 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Vùng 1600 điểm vẫn đứng vững, thanh khoản thấp là rủi ro",
     "url": "https://vneconomy.vn/vung-1600-diem-van-dung-vung-thanh-khoan-thap-la-rui-ro.htm"
+  },
+  "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm": {
+    "market": "vn",
+    "published_at": "2026-12-31T08:39:56+00:00",
+    "publisher": "VnEconomy",
+    "summary_retry_at": "2026-12-31T16:04:16+00:00",
+    "title": "“Xanh” liền 3 phiên cuối năm, VN-Index vẫn giảm 11,46% cả năm 2026",
+    "url": "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm"
   },
   "https://vneconomy.vn/xuat-hien-du-bao-vn-index-se-cham-day-1490-diem-trong-quy-12027.htm": {
     "market": "vn",
