@@ -1,10 +1,24 @@
 {
-  "updated_at": "2026-12-31T03:30:43+00:00",
-  "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss"
-  ],
+  "updated_at": "2026-12-31T04:00:45+00:00",
+  "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027",
+        "url": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-31T03:28:14+00:00",
+        "tickers": []
+      },
+      {
+        "title": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?",
+        "url": "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-31T03:18:01+00:00",
+        "tickers": []
+      },
       {
         "title": "HD Securities chốt danh sách cổ đông chia cổ tức tỷ lệ 50%",
         "url": "https://vnexpress.net/hd-securities-chot-danh-sach-co-dong-chia-co-tuc-ty-le-50-5162093.html",
@@ -134,24 +148,6 @@
         "market": "vn",
         "published_at": "2026-12-29T08:41:19+00:00",
         "summary": "Khi đó, VN-Index có thể giảm về vùng 1.500–1.600 điểm, tương ứng hệ số giá trên lợi nhuận 10,2–10,9 lần.",
-        "tickers": []
-      },
-      {
-        "title": "Cổ phiếu ngân hàng phục hồi ấn tượng, khối ngoại mua ròng gần 560 tỷ",
-        "url": "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-29T08:34:59+00:00",
-        "summary": "Dẫn dắt thị trường đi lên chiều nay là nhóm cổ phiếu blue-chips VN30 và tâm điểm là nhóm ngân hàng.",
-        "tickers": []
-      },
-      {
-        "title": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
-        "url": "https://vneconomy.vn/lai-suat-cao-diem-ten-loat-co-phieu-phong-thu-co-tuc-hai-chu-so-tien-mat-nhieu.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-29T07:40:57+00:00",
-        "summary": "Cụ thể, tiêu chí lựa chọn cổ phiếu của MBS dựa trên hai yếu tố chính.",
         "tickers": []
       }
     ],
