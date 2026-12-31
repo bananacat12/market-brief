@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-12-31T11:00:38+00:00",
-  "unavailable": [],
+  "updated_at": "2026-12-31T11:30:38+00:00",
+  "unavailable": [
+    "https://vneconomy.vn/chung-khoan.rss"
+  ],
   "articles": {
     "vn": [
       {
@@ -85,6 +87,7 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-30T15:38:19+00:00",
+        "summary": "Tương tự, UPCoM-Index tăng 0,72 điểm, đóng cửa tại 120,17 điểm.",
         "tickers": []
       },
       {

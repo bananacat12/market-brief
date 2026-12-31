@@ -278,8 +278,7 @@
     "published_at": "2026-12-30T08:41:43+00:00",
     "publisher": "VnEconomy",
     "summary": "Khối ngoại đang giải ngân ròng liên tục, nhưng cũng không thể “kích” được thanh khoản lên.",
-    "summary_checked_at": "2026-12-31T04:30:42+00:00",
-    "summary_recheck_error_since": "2026-12-31T11:00:38+00:00",
+    "summary_checked_at": "2026-12-31T11:30:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
     "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm"
@@ -556,7 +555,9 @@
     "market": "vn",
     "published_at": "2026-12-30T15:38:19+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-31T11:00:50+00:00",
+    "summary": "Tương tự, UPCoM-Index tăng 0,72 điểm, đóng cửa tại 120,17 điểm.",
+    "summary_checked_at": "2026-12-31T11:30:38+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index hồi phục nhẹ, kỳ vọng vượt 1600 điểm",
     "url": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-ky-vong-vuot-1600-diem.htm"
   },
@@ -723,7 +724,7 @@
     "published_at": "2026-12-31T04:30:00+00:00",
     "publisher": "VnExpress",
     "summary": "Hơn 1,2 tỷ cổ phiếu HDX được đưa vào giao dịch trong phiên cuối cùng của năm 2026.",
-    "summary_checked_at": "2026-12-31T05:00:50+00:00",
+    "summary_checked_at": "2026-12-31T11:30:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
     "url": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html"
