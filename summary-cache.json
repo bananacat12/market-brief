@@ -89,16 +89,6 @@
     "title": "Blog chứng khoán: Phái sinh tiếp tục hút tiền",
     "url": "https://vneconomy.vn/blog-chung-khoan-phai-sinh-tiep-tuc-hut-tien.htm"
   },
-  "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm": {
-    "market": "vn",
-    "published_at": "2026-12-23T02:58:28+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Quan điểm của quỹ về triển vọng lợi nhuận HVN tích cực hơn so với số liệu do nhóm phân tích đưa ra.",
-    "summary_checked_at": "2026-12-24T10:30:39+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "\"Cá mập\" Pyn Elite Fund: Nhiều cổ phiếu định giá rất rẻ, P/E 3-4 lần nhưng vẫn có thể giảm thêm",
-    "url": "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm"
-  },
   "https://vneconomy.vn/cac-ngan-hang-pho-wall-du-bao-gia-dau-giam-trong-nam-2027.htm": {
     "market": "us",
     "published_at": "2026-12-24T06:43:20+00:00",
@@ -134,7 +124,7 @@
     "published_at": "2026-12-30T01:42:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones giảm 25,98 điểm, tương đương giảm 0,05%, còn 50.455,94 điểm.",
-    "summary_checked_at": "2026-12-30T21:00:38+00:00",
+    "summary_checked_at": "2026-12-31T03:00:44+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm"
@@ -182,8 +172,7 @@
     "published_at": "2026-12-30T03:34:00+00:00",
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
-    "summary_checked_at": "2026-12-30T20:30:36+00:00",
-    "summary_recheck_error_since": "2026-12-31T02:30:44+00:00",
+    "summary_checked_at": "2026-12-31T03:00:44+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
     "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm"
@@ -334,6 +323,7 @@
     "publisher": "VnEconomy",
     "summary": "Năm 2026, khối ngoại bán ròng kỷ lục cùng xu hướng rút vốn tại các thị trường mới nổi châu Á.",
     "summary_checked_at": "2026-12-30T21:00:38+00:00",
+    "summary_recheck_error_since": "2026-12-31T03:00:44+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
     "url": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm"
