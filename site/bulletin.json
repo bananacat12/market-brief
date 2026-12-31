@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-12-31T20:00:41+00:00",
-  "unavailable": [],
+  "updated_at": "2026-12-31T20:30:39+00:00",
+  "unavailable": [
+    "https://vneconomy.vn/chung-khoan.rss"
+  ],
   "articles": {
     "vn": [
       {
