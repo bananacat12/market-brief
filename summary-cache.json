@@ -452,16 +452,6 @@
     "title": "Quỹ ETF nước ngoài bất ngờ vào ròng cổ phiếu Việt Nam bất chấp thua lỗ năm 2026",
     "url": "https://vneconomy.vn/quy-etf-nuoc-ngoai-bat-ngo-vao-rong-co-phieu-viet-nam-bat-chap-thua-lo-nam-2026.htm"
   },
-  "https://vneconomy.vn/sac-do-tiep-tuc-lan-rong-thanh-khoan-thap-giat-minh.htm": {
-    "market": "vn",
-    "published_at": "2026-12-23T04:57:22+00:00",
-    "publisher": "VnEconomy",
-    "summary": "VN-Index chốt phiên sáng giảm 0,77% (-12,51 điểm) và rơi xuống mức 1607,08 điểm.",
-    "summary_checked_at": "2026-12-24T19:30:38+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Sắc đỏ tiếp tục lan rộng, thanh khoản thấp “giật mình”",
-    "url": "https://vneconomy.vn/sac-do-tiep-tuc-lan-rong-thanh-khoan-thap-giat-minh.htm"
-  },
   "https://vneconomy.vn/sunshine-group-vao-bang-prime-board-cua-hose-von-hoa-gan-23-ty-usd-don-chu-ky-ban-giao-hang-chuc-ngan-san-pham-trong-3-nam-toi.htm": {
     "market": "vn",
     "published_at": "2026-12-28T15:13:25+00:00",
@@ -528,6 +518,7 @@
     "publisher": "VnEconomy",
     "summary": "VN-Index tăng 2,80 điểm, tương đương 0,18%, so với phiên trước.",
     "summary_checked_at": "2026-12-30T23:00:44+00:00",
+    "summary_recheck_error_since": "2026-12-31T05:00:50+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tự doanh và khối ngoại đồng loạt mua ròng cuối năm tổng giá trị hơn 1.000 tỷ",
     "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm"
@@ -556,7 +547,7 @@
     "market": "vn",
     "published_at": "2026-12-30T15:38:19+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-31T05:00:44+00:00",
+    "summary_retry_at": "2026-12-31T11:00:50+00:00",
     "title": "VN-Index hồi phục nhẹ, kỳ vọng vượt 1600 điểm",
     "url": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-ky-vong-vuot-1600-diem.htm"
   },
@@ -625,7 +616,7 @@
     "published_at": "2026-12-29T14:43:37+00:00",
     "publisher": "VnExpress",
     "summary": "Ông Quân trực tiếp sở hữu gần 81 triệu cổ phiếu NVL, tương đương khoảng 3,36% vốn doanh nghiệp.",
-    "summary_checked_at": "2026-12-30T23:00:44+00:00",
+    "summary_checked_at": "2026-12-31T05:00:50+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chủ tịch Novaland có thể bị bán giải chấp hơn 5 triệu cổ phiếu",
     "url": "https://vnexpress.net/chu-tich-novaland-co-the-bi-ban-giai-chap-hon-5-trieu-co-phieu-5161597.html"
@@ -719,6 +710,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "HD Securities chốt danh sách cổ đông chia cổ tức tỷ lệ 50%",
     "url": "https://vnexpress.net/hd-securities-chot-danh-sach-co-dong-chia-co-tuc-ty-le-50-5162093.html"
+  },
+  "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html": {
+    "market": "vn",
+    "published_at": "2026-12-31T04:30:00+00:00",
+    "publisher": "VnExpress",
+    "summary": "Hơn 1,2 tỷ cổ phiếu HDX được đưa vào giao dịch trong phiên cuối cùng của năm 2026.",
+    "summary_checked_at": "2026-12-31T05:00:50+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
+    "url": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html"
   },
   "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html": {
     "market": "vn",

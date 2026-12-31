@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-31T04:30:42+00:00",
+  "updated_at": "2026-12-31T05:00:50+00:00",
   "unavailable": [
     "https://vneconomy.vn/chung-khoan.rss",
     "https://vneconomy.vn/kinh-te-the-gioi.rss"
   ],
   "articles": {
     "vn": [
+      {
+        "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
+        "url": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2026-12-31T04:30:00+00:00",
+        "summary": "Hơn 1,2 tỷ cổ phiếu HDX được đưa vào giao dịch trong phiên cuối cùng của năm 2026.",
+        "tickers": []
+      },
       {
         "title": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027",
         "url": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm",
@@ -142,15 +151,6 @@
         "market": "vn",
         "published_at": "2026-12-29T08:43:12+00:00",
         "summary": "VN-Index đóng cửa ở 1.571 điểm, gần mức cao nhất ngày và lấy lại gần hết số điểm đã mất hôm qua.",
-        "tickers": []
-      },
-      {
-        "title": "Những dự báo trái ngược về đỉnh và đáy của VN-Index năm 2027",
-        "url": "https://vneconomy.vn/nhung-du-bao-trai-nguoc-ve-dinh-va-day-cua-vn-index-nam-2027.htm",
-        "publisher": "VnEconomy",
-        "market": "vn",
-        "published_at": "2026-12-29T08:41:19+00:00",
-        "summary": "Khi đó, VN-Index có thể giảm về vùng 1.500–1.600 điểm, tương ứng hệ số giá trên lợi nhuận 10,2–10,9 lần.",
         "tickers": []
       }
     ],
