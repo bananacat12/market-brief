@@ -154,8 +154,7 @@
     "published_at": "2026-12-25T01:49:57+00:00",
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones tăng 432,69 điểm, tương đương tăng 0,86%, đạt 50.539,15 điểm.",
-    "summary_checked_at": "2026-12-31T16:01:03+00:00",
-    "summary_recheck_error_since": "2026-12-31T22:30:39+00:00",
+    "summary_checked_at": "2026-12-31T23:30:47+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
     "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm"
@@ -342,6 +341,7 @@
     "publisher": "VnEconomy",
     "summary": "Năm 2026, khối ngoại bán ròng kỷ lục cùng xu hướng rút vốn tại các thị trường mới nổi châu Á.",
     "summary_checked_at": "2026-12-31T17:30:41+00:00",
+    "summary_recheck_error_since": "2026-12-31T23:30:47+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
     "url": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm"
@@ -469,8 +469,7 @@
     "published_at": "2026-12-30T00:32:57+00:00",
     "publisher": "VnEconomy",
     "summary": "Áp lực chi phí vốn kỳ vọng hạ nhiệt từ nửa cuối năm.",
-    "summary_checked_at": "2026-12-31T16:01:03+00:00",
-    "summary_recheck_error_since": "2026-12-31T22:30:39+00:00",
+    "summary_checked_at": "2026-12-31T23:30:47+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
     "url": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm"
@@ -699,7 +698,7 @@
     "published_at": "2026-12-31T04:30:00+00:00",
     "publisher": "VnExpress",
     "summary": "Hơn 1,2 tỷ cổ phiếu HDX được đưa vào giao dịch trong phiên cuối cùng của năm 2026.",
-    "summary_checked_at": "2026-12-31T17:30:41+00:00",
+    "summary_checked_at": "2026-12-31T23:30:47+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
     "url": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html"
