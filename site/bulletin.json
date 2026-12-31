@@ -1,11 +1,16 @@
 {
-  "updated_at": "2026-12-31T05:00:50+00:00",
-  "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss",
-    "https://vneconomy.vn/kinh-te-the-gioi.rss"
-  ],
+  "updated_at": "2026-12-31T05:30:40+00:00",
+  "unavailable": [],
   "articles": {
     "vn": [
+      {
+        "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
+        "url": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2026-12-31T05:02:47+00:00",
+        "tickers": []
+      },
       {
         "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
         "url": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html",
@@ -142,15 +147,6 @@
         "market": "vn",
         "published_at": "2026-12-29T13:06:15+00:00",
         "summary": "Lực cầu bắt đáy hoạt động khá tích cực trong phiên hôm nay, tập trung vào nhóm cổ phiếu blue-chip, giúp giá phục hồi mạnh.",
-        "tickers": []
-      },
-      {
-        "title": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
-        "url": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-29T08:43:12+00:00",
-        "summary": "VN-Index đóng cửa ở 1.571 điểm, gần mức cao nhất ngày và lấy lại gần hết số điểm đã mất hôm qua.",
         "tickers": []
       }
     ],
