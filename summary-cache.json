@@ -167,6 +167,14 @@
     "title": "Cổ phiếu ngân hàng phục hồi ấn tượng, khối ngoại mua ròng gần 560 tỷ",
     "url": "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm"
   },
+  "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm": {
+    "market": "us",
+    "published_at": "2026-12-31T03:15:26+00:00",
+    "publisher": "VnEconomy",
+    "summary_retry_at": "2026-12-31T09:30:43+00:00",
+    "title": "Điều gì khiến giá cổ phiếu Tesla trượt dốc trong năm 2026?",
+    "url": "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm"
+  },
   "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm": {
     "market": "us",
     "published_at": "2026-12-30T03:34:00+00:00",
@@ -322,8 +330,7 @@
     "published_at": "2026-12-30T00:33:44+00:00",
     "publisher": "VnEconomy",
     "summary": "Năm 2026, khối ngoại bán ròng kỷ lục cùng xu hướng rút vốn tại các thị trường mới nổi châu Á.",
-    "summary_checked_at": "2026-12-30T21:00:38+00:00",
-    "summary_recheck_error_since": "2026-12-31T03:00:44+00:00",
+    "summary_checked_at": "2026-12-31T03:30:43+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
     "url": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm"

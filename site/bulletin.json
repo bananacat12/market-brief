@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-12-31T03:00:44+00:00",
-  "unavailable": [],
+  "updated_at": "2026-12-31T03:30:43+00:00",
+  "unavailable": [
+    "https://vneconomy.vn/chung-khoan.rss"
+  ],
   "articles": {
     "vn": [
       {
@@ -154,6 +156,16 @@
       }
     ],
     "us": [
+      {
+        "title": "Điều gì khiến giá cổ phiếu Tesla trượt dốc trong năm 2026?",
+        "url": "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm",
+        "publisher": "VnEconomy",
+        "market": "us",
+        "published_at": "2026-12-31T03:15:26+00:00",
+        "tickers": [
+          "us:TSLA"
+        ]
+      },
       {
         "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
         "url": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm",
