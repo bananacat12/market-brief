@@ -132,7 +132,7 @@
     "published_at": "2026-12-31T01:23:24+00:00",
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 493,43 điểm, tương đương giảm 0,98%, còn 49.962,51 điểm.",
-    "summary_checked_at": "2026-12-31T09:00:42+00:00",
+    "summary_checked_at": "2026-12-31T15:00:47+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm"
@@ -153,6 +153,7 @@
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones tăng 432,69 điểm, tương đương tăng 0,86%, đạt 50.539,15 điểm.",
     "summary_checked_at": "2026-12-31T09:00:42+00:00",
+    "summary_recheck_error_since": "2026-12-31T15:00:47+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
     "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm"
@@ -446,7 +447,7 @@
     "published_at": "2026-12-25T06:20:48+00:00",
     "publisher": "VnEconomy",
     "summary": "Bởi vậy, không ngạc nhiên khi các dự báo của Phố Wall về giai đoạn tới có sự chênh lệch lớn.",
-    "summary_checked_at": "2026-12-31T09:00:42+00:00",
+    "summary_checked_at": "2026-12-31T15:00:47+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Phố Wall chia rẽ về chiến lược đầu tư 2027 sau một năm đầy cú sốc",
     "url": "https://vneconomy.vn/pho-wall-chia-re-ve-chien-luoc-dau-tu-2027-sau-mot-nam-day-cu-soc.htm"
@@ -784,7 +785,7 @@
     "published_at": "2026-12-29T23:30:00+00:00",
     "publisher": "VnExpress",
     "summary": "Ông Trần Đình Long hiện nắm giữ gần 2 tỷ cổ phiếu HPG, tương đương 25,8% vốn công ty.",
-    "summary_checked_at": "2026-12-31T09:00:42+00:00",
+    "summary_checked_at": "2026-12-31T15:00:47+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt giảm thế nào năm nay",
     "url": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-giam-the-nao-nam-nay-5161566.html"
@@ -804,7 +805,7 @@
     "published_at": "2026-12-29T00:55:04+00:00",
     "publisher": "VnExpress",
     "summary": "Tính cả năm, 7 trong 11 nhóm ngành thuộc chỉ số S&P 500 diễn biến tốt hơn thị trường chung năm nay.",
-    "summary_checked_at": "2026-12-31T09:00:42+00:00",
+    "summary_checked_at": "2026-12-31T15:00:47+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Wall Street mất điểm vì Mỹ tập kích Cuba",
     "url": "https://vnexpress.net/wall-street-mat-diem-vi-my-tap-kich-cuba-5161266.html"
