@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:30:39+00:00",
+  "updated_at": "2026-12-31T09:00:42+00:00",
   "unavailable": [
     "https://vneconomy.vn/chung-khoan.rss"
   ],
@@ -169,6 +169,7 @@
         "publisher": "VnEconomy",
         "market": "us",
         "published_at": "2026-12-31T01:23:24+00:00",
+        "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 493,43 điểm, tương đương giảm 0,98%, còn 49.962,51 điểm.",
         "tickers": []
       },
       {
