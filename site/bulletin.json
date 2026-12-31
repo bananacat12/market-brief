@@ -1,9 +1,6 @@
 {
-  "updated_at": "2026-12-31T17:59:42+00:00",
-  "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss",
-    "https://vneconomy.vn/kinh-te-the-gioi.rss"
-  ],
+  "updated_at": "2026-12-31T18:00:38+00:00",
+  "unavailable": [],
   "articles": {
     "vn": [
       {
@@ -37,6 +34,7 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-31T05:02:47+00:00",
+        "summary": "VN-Index chốt phiên sáng cuối cùng của năm 2026 ở mức 1584,04 điểm, tăng 0,61% (+9,58 điểm) so với tham chiếu.",
         "tickers": []
       },
       {
