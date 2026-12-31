@@ -198,8 +198,7 @@
     "published_at": "2026-12-30T03:34:00+00:00",
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
-    "summary_checked_at": "2026-12-31T03:00:44+00:00",
-    "summary_recheck_error_since": "2026-12-31T10:00:44+00:00",
+    "summary_checked_at": "2026-12-31T11:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
     "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm"
@@ -280,6 +279,7 @@
     "publisher": "VnEconomy",
     "summary": "Khối ngoại đang giải ngân ròng liên tục, nhưng cũng không thể “kích” được thanh khoản lên.",
     "summary_checked_at": "2026-12-31T04:30:42+00:00",
+    "summary_recheck_error_since": "2026-12-31T11:00:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
     "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm"
