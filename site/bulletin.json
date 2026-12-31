@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:30:41+00:00",
+  "updated_at": "2026-12-31T02:00:39+00:00",
   "unavailable": [
     "https://vneconomy.vn/chung-khoan.rss",
     "https://vneconomy.vn/kinh-te-the-gioi.rss"
@@ -237,17 +237,6 @@
         "published_at": "2026-12-24T06:43:20+00:00",
         "summary": "Trung Quốc, nước nhập khẩu dầu lớn nhất thế giới, đã giảm lượng dầu thô nhập khẩu trong năm nay.",
         "tickers": []
-      },
-      {
-        "title": "Chứng khoán Mỹ lấy lại đà tăng nhờ cổ phiếu Nvidia, giá dầu giảm mạnh sau tin về Iran",
-        "url": "https://vneconomy.vn/chung-khoan-my-lay-lai-da-tang-nho-co-phieu-nvidia-gia-dau-giam-manh-sau-tin-ve-iran.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-24T01:35:38+00:00",
-        "summary": "Chỉ số Dow Jones tăng 325,23 điểm, tương đương tăng 0,65%, đạt 50.106,46 điểm.",
-        "tickers": [
-          "us:NVDA"
-        ]
       }
     ]
   }
