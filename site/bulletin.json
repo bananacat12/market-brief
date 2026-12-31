@@ -1,9 +1,6 @@
 {
-  "updated_at": "2026-12-31T06:30:49+00:00",
-  "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss",
-    "https://vneconomy.vn/kinh-te-the-gioi.rss"
-  ],
+  "updated_at": "2026-12-31T07:00:46+00:00",
+  "unavailable": [],
   "articles": {
     "vn": [
       {
@@ -242,15 +239,6 @@
         "market": "us",
         "published_at": "2026-12-25T01:49:57+00:00",
         "summary": "Lúc đóng cửa, chỉ số Dow Jones tăng 432,69 điểm, tương đương tăng 0,86%, đạt 50.539,15 điểm.",
-        "tickers": []
-      },
-      {
-        "title": "Các ngân hàng Phố Wall dự báo giá dầu giảm trong năm 2027",
-        "url": "https://vneconomy.vn/cac-ngan-hang-pho-wall-du-bao-gia-dau-giam-trong-nam-2027.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-24T06:43:20+00:00",
-        "summary": "Trung Quốc, nước nhập khẩu dầu lớn nhất thế giới, đã giảm lượng dầu thô nhập khẩu trong năm nay.",
         "tickers": []
       }
     ]
