@@ -174,7 +174,7 @@
     "market": "vn",
     "published_at": "2026-12-31T03:18:01+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-31T22:30:42+00:00",
+    "summary_retry_at": "2027-01-01T05:00:57+00:00",
     "title": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?",
     "url": "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm"
   },
@@ -182,7 +182,7 @@
     "market": "vn",
     "published_at": "2026-12-31T03:28:14+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-31T22:30:42+00:00",
+    "summary_retry_at": "2027-01-01T05:00:57+00:00",
     "title": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027",
     "url": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm"
   },
@@ -203,6 +203,7 @@
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
     "summary_checked_at": "2026-12-31T17:00:41+00:00",
+    "summary_recheck_error_since": "2026-12-31T23:00:57+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
     "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm"
@@ -371,7 +372,7 @@
     "market": "vn",
     "published_at": "2026-12-31T07:19:19+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-31T22:30:42+00:00",
+    "summary_retry_at": "2027-01-01T05:00:57+00:00",
     "title": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027",
     "url": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm"
   },
@@ -581,7 +582,7 @@
     "market": "vn",
     "published_at": "2026-12-31T08:39:56+00:00",
     "publisher": "VnEconomy",
-    "summary_retry_at": "2026-12-31T22:30:42+00:00",
+    "summary_retry_at": "2027-01-01T05:00:57+00:00",
     "title": "“Xanh” liền 3 phiên cuối năm, VN-Index vẫn giảm 11,46% cả năm 2026",
     "url": "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm"
   },
