@@ -1,7 +1,8 @@
 {
-  "updated_at": "2027-01-01T17:30:37+00:00",
+  "updated_at": "2027-01-01T18:00:37+00:00",
   "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss"
+    "https://vneconomy.vn/chung-khoan.rss",
+    "https://vneconomy.vn/kinh-te-the-gioi.rss"
   ],
   "articles": {
     "vn": [
