@@ -313,16 +313,6 @@
     "title": "Lãnh đạo Kafi dự chi hơn 14 tỷ đồng mua cổ phiếu ESOP",
     "url": "https://vneconomy.vn/lanh-dao-kafi-du-chi-hon-14-ty-dong-mua-co-phieu-esop.htm"
   },
-  "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm": {
-    "market": "vn",
-    "published_at": "2026-12-24T03:13:04+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Điện than đang có nhiều lợi thế nhờ giá đầu vào chỉ tăng nhẹ và nguồn than được bảo đảm.",
-    "summary_checked_at": "2026-12-25T05:00:47+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Lợi nhuận ngành Điện: Cổ phiếu nào “sáng” nhất?",
-    "url": "https://vneconomy.vn/loi-nhuan-nganh-dien-co-phieu-nao-sang-nhat.htm"
-  },
   "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm": {
     "market": "vn",
     "published_at": "2026-12-25T03:17:51+00:00",
@@ -352,16 +342,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
     "url": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm"
-  },
-  "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm": {
-    "market": "vn",
-    "published_at": "2026-12-24T03:09:41+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Mirae Asset cho rằng NAB nhiều khả năng rời rổ.",
-    "summary_checked_at": "2026-12-25T05:00:47+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Một cổ phiếu ngân hàng nguy cơ sắp bị loại khỏi rổ VNFinLead",
-    "url": "https://vneconomy.vn/mot-co-phieu-ngan-hang-nguy-co-sap-bi-loai-khoi-ro-vnfinlead.htm"
   },
   "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm": {
     "market": "vn",
@@ -517,8 +497,7 @@
     "published_at": "2026-12-30T15:38:55+00:00",
     "publisher": "VnEconomy",
     "summary": "VN-Index tăng 2,80 điểm, tương đương 0,18%, so với phiên trước.",
-    "summary_checked_at": "2026-12-31T20:30:39+00:00",
-    "summary_recheck_error_since": "2027-01-01T02:30:58+00:00",
+    "summary_checked_at": "2027-01-01T03:30:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tự doanh và khối ngoại đồng loạt mua ròng cuối năm tổng giá trị hơn 1.000 tỷ",
     "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm"
