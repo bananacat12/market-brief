@@ -125,6 +125,7 @@
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones giảm 25,98 điểm, tương đương giảm 0,05%, còn 50.455,94 điểm.",
     "summary_checked_at": "2026-12-31T22:30:39+00:00",
+    "summary_recheck_error_since": "2027-01-01T05:00:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm"
@@ -424,8 +425,7 @@
     "published_at": "2026-12-25T06:20:48+00:00",
     "publisher": "VnEconomy",
     "summary": "Bởi vậy, không ngạc nhiên khi các dự báo của Phố Wall về giai đoạn tới có sự chênh lệch lớn.",
-    "summary_checked_at": "2026-12-31T22:00:37+00:00",
-    "summary_recheck_error_since": "2027-01-01T04:30:34+00:00",
+    "summary_checked_at": "2027-01-01T05:00:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Phố Wall chia rẽ về chiến lược đầu tư 2027 sau một năm đầy cú sốc",
     "url": "https://vneconomy.vn/pho-wall-chia-re-ve-chien-luoc-dau-tu-2027-sau-mot-nam-day-cu-soc.htm"
@@ -469,16 +469,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
     "url": "https://vneconomy.vn/thanh-khoan-cai-thien-co-phieu-chung-khoan-bat-ngo-dao-chieu-ca-loat.htm"
-  },
-  "https://vneconomy.vn/thi-truong-chan-nan-vn-index-chinh-thuc-thung-moc-1600-diem.htm": {
-    "market": "vn",
-    "published_at": "2026-12-24T04:57:31+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Không chỉ vậy, cả rổ VN30 chỉ có 5 mã xanh nhưng tới 24 mã đỏ, trong đó 17 mã giảm quá 1%.",
-    "summary_checked_at": "2026-12-25T12:30:40+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Thị trường chán nản, VN-Index chính thức thủng mốc 1600 điểm",
-    "url": "https://vneconomy.vn/thi-truong-chan-nan-vn-index-chinh-thuc-thung-moc-1600-diem.htm"
   },
   "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm": {
     "market": "vn",
@@ -633,7 +623,7 @@
     "published_at": "2026-12-31T08:55:12+00:00",
     "publisher": "VnExpress",
     "summary": "VN-Index khép lại năm 2026 thấp hơn 204,5 điểm so với cuối năm ngoái, cắt đứt chuỗi ba năm tăng liên tiếp.",
-    "summary_checked_at": "2026-12-31T22:30:39+00:00",
+    "summary_checked_at": "2027-01-01T05:00:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán giảm gần 205 điểm trong năm 2026",
     "url": "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html"
@@ -683,7 +673,7 @@
     "published_at": "2026-12-31T01:40:00+00:00",
     "publisher": "VnExpress",
     "summary": "Nguồn vốn bổ sung từ đợt IPO tạo thêm dư địa cho công ty phát triển hoạt động kinh doanh trong thời gian tới.",
-    "summary_checked_at": "2026-12-31T22:30:39+00:00",
+    "summary_checked_at": "2027-01-01T05:00:41+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "HD Securities chốt danh sách cổ đông chia cổ tức tỷ lệ 50%",
     "url": "https://vnexpress.net/hd-securities-chot-danh-sach-co-dong-chia-co-tuc-ty-le-50-5162093.html"
