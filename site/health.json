@@ -7,32 +7,32 @@
     "max_records": 336
   },
   "latest": {
-    "started_at": "2027-01-01T11:00:33+00:00",
-    "finished_at": "2027-01-01T11:00:54+00:00",
+    "started_at": "2027-01-01T11:30:57+00:00",
+    "finished_at": "2027-01-01T11:31:23+00:00",
     "status": "degraded",
     "degraded_reasons": [
-      "rss_feeds_unavailable:1/3"
+      "rss_feeds_unavailable:2/3"
     ],
     "duration_sec": {
-      "rss": 15.802,
-      "summarize": 5.53,
-      "render": 0.008,
-      "total": 21.346
+      "rss": 15.255,
+      "summarize": 10.523,
+      "render": 0.009,
+      "total": 25.793
     },
     "freshness": {
-      "updated_at": "2027-01-01T11:00:54+00:00",
+      "updated_at": "2027-01-01T11:31:23+00:00",
       "newest_article_at": "2027-01-01T03:59:15+00:00",
-      "newest_article_age_sec": 25299.0,
+      "newest_article_age_sec": 27128.0,
       "by_market": {
         "vn": {
           "count": 16,
           "newest_article_at": "2027-01-01T01:28:03+00:00",
-          "newest_article_age_sec": 34371.0
+          "newest_article_age_sec": 36200.0
         },
         "us": {
           "count": 9,
           "newest_article_at": "2027-01-01T03:59:15+00:00",
-          "newest_article_age_sec": 25299.0
+          "newest_article_age_sec": 27128.0
         }
       }
     },
@@ -41,9 +41,9 @@
         "publisher": "VnEconomy",
         "url": "https://vneconomy.vn/chung-khoan.rss",
         "section": "stocks",
-        "ok": true,
-        "article_count": 26,
-        "error": null
+        "ok": false,
+        "article_count": 0,
+        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       },
       {
         "publisher": "VnEconomy",
@@ -63,16 +63,27 @@
       }
     ],
     "unavailable_feeds": [
+      "https://vneconomy.vn/chung-khoan.rss",
       "https://vneconomy.vn/kinh-te-the-gioi.rss"
     ],
     "html_fetch_errors": {
-      "total": 1,
+      "total": 5,
       "by_publisher": {
         "VnEconomy": {
-          "timeout": 1
+          "timeout": 5
         }
       },
       "samples": [
+        {
+          "url": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm",
+          "publisher": "VnEconomy",
+          "category": "timeout",
+          "status_code": null,
+          "transient": true,
+          "error_type": "ReadTimeout",
+          "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+          "phase": "recheck"
+        },
         {
           "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm",
           "publisher": "VnEconomy",
@@ -82,6 +93,36 @@
           "error_type": "ReadTimeout",
           "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
           "phase": "recheck"
+        },
+        {
+          "url": "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm",
+          "publisher": "VnEconomy",
+          "category": "timeout",
+          "status_code": null,
+          "transient": true,
+          "error_type": "ReadTimeout",
+          "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+          "phase": "pending"
+        },
+        {
+          "url": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm",
+          "publisher": "VnEconomy",
+          "category": "timeout",
+          "status_code": null,
+          "transient": true,
+          "error_type": "ReadTimeout",
+          "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+          "phase": "pending"
+        },
+        {
+          "url": "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm",
+          "publisher": "VnEconomy",
+          "category": "timeout",
+          "status_code": null,
+          "transient": true,
+          "error_type": "ReadTimeout",
+          "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+          "phase": "pending"
         }
       ]
     },
@@ -121,101 +162,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-25T23:00:43+00:00",
-      "finished_at": "2026-12-25T23:00:45+00:00",
-      "status": "healthy",
-      "degraded_reasons": [],
-      "duration_sec": {
-        "rss": 1.962,
-        "summarize": 0.0,
-        "render": 0.013,
-        "total": 1.978
-      },
-      "freshness": {
-        "updated_at": "2026-12-25T23:00:45+00:00",
-        "newest_article_at": "2026-12-25T13:40:00+00:00",
-        "newest_article_age_sec": 33645.0,
-        "by_market": {
-          "vn": {
-            "count": 16,
-            "newest_article_at": "2026-12-25T13:40:00+00:00",
-            "newest_article_age_sec": 33645.0
-          },
-          "us": {
-            "count": 9,
-            "newest_article_at": "2026-12-25T06:20:48+00:00",
-            "newest_article_age_sec": 59997.0
-          }
-        }
-      },
-      "rss_feeds": [
-        {
-          "publisher": "VnEconomy",
-          "url": "https://vneconomy.vn/chung-khoan.rss",
-          "section": "stocks",
-          "ok": true,
-          "article_count": 30,
-          "error": null
-        },
-        {
-          "publisher": "VnEconomy",
-          "url": "https://vneconomy.vn/kinh-te-the-gioi.rss",
-          "section": "world",
-          "ok": true,
-          "article_count": 7,
-          "error": null
-        },
-        {
-          "publisher": "VnExpress",
-          "url": "https://vnexpress.net/rss/kinh-doanh.rss",
-          "section": "business",
-          "ok": true,
-          "article_count": 7,
-          "error": null
-        }
-      ],
-      "unavailable_feeds": [],
-      "html_fetch_errors": {
-        "total": 0,
-        "by_publisher": {},
-        "samples": []
-      },
-      "nlp": {
-        "total_articles": 25,
-        "summarized_count": 25,
-        "prior_summarized_count": 25,
-        "reader_unavailable": false,
-        "credentials_unavailable": false,
-        "inference_error": null,
-        "fallback": {
-          "total": 0,
-          "rate": 0.0,
-          "buckets": {
-            "fetch_error": 0,
-            "gate_reject": 0,
-            "runtime_error": 0
-          }
-        },
-        "ticker_coverage": {
-          "tagged_articles": 4,
-          "total_articles": 25,
-          "rate": 0.16,
-          "by_market": {
-            "vn": {
-              "tagged": 1,
-              "total": 16,
-              "rate": 0.0625
-            },
-            "us": {
-              "tagged": 3,
-              "total": 9,
-              "rate": 0.3333
-            }
-          }
-        }
-      }
-    },
     {
       "started_at": "2026-12-25T23:06:53+00:00",
       "finished_at": "2026-12-25T23:06:55+00:00",
@@ -34656,6 +34602,161 @@
             "error_type": "ReadTimeout",
             "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
             "phase": "recheck"
+          }
+        ]
+      },
+      "nlp": {
+        "total_articles": 25,
+        "summarized_count": 21,
+        "prior_summarized_count": 21,
+        "reader_unavailable": false,
+        "credentials_unavailable": false,
+        "inference_error": null,
+        "fallback": {
+          "total": 4,
+          "rate": 0.16,
+          "buckets": {
+            "fetch_error": 4,
+            "gate_reject": 0,
+            "runtime_error": 0
+          }
+        },
+        "ticker_coverage": {
+          "tagged_articles": 2,
+          "total_articles": 25,
+          "rate": 0.08,
+          "by_market": {
+            "vn": {
+              "tagged": 1,
+              "total": 16,
+              "rate": 0.0625
+            },
+            "us": {
+              "tagged": 1,
+              "total": 9,
+              "rate": 0.1111
+            }
+          }
+        }
+      }
+    },
+    {
+      "started_at": "2027-01-01T11:30:57+00:00",
+      "finished_at": "2027-01-01T11:31:23+00:00",
+      "status": "degraded",
+      "degraded_reasons": [
+        "rss_feeds_unavailable:2/3"
+      ],
+      "duration_sec": {
+        "rss": 15.255,
+        "summarize": 10.523,
+        "render": 0.009,
+        "total": 25.793
+      },
+      "freshness": {
+        "updated_at": "2027-01-01T11:31:23+00:00",
+        "newest_article_at": "2027-01-01T03:59:15+00:00",
+        "newest_article_age_sec": 27128.0,
+        "by_market": {
+          "vn": {
+            "count": 16,
+            "newest_article_at": "2027-01-01T01:28:03+00:00",
+            "newest_article_age_sec": 36200.0
+          },
+          "us": {
+            "count": 9,
+            "newest_article_at": "2027-01-01T03:59:15+00:00",
+            "newest_article_age_sec": 27128.0
+          }
+        }
+      },
+      "rss_feeds": [
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/chung-khoan.rss",
+          "section": "stocks",
+          "ok": false,
+          "article_count": 0,
+          "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        },
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/kinh-te-the-gioi.rss",
+          "section": "world",
+          "ok": false,
+          "article_count": 0,
+          "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        },
+        {
+          "publisher": "VnExpress",
+          "url": "https://vnexpress.net/rss/kinh-doanh.rss",
+          "section": "business",
+          "ok": true,
+          "article_count": 5,
+          "error": null
+        }
+      ],
+      "unavailable_feeds": [
+        "https://vneconomy.vn/chung-khoan.rss",
+        "https://vneconomy.vn/kinh-te-the-gioi.rss"
+      ],
+      "html_fetch_errors": {
+        "total": 5,
+        "by_publisher": {
+          "VnEconomy": {
+            "timeout": 5
+          }
+        },
+        "samples": [
+          {
+            "url": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm",
+            "publisher": "VnEconomy",
+            "category": "timeout",
+            "status_code": null,
+            "transient": true,
+            "error_type": "ReadTimeout",
+            "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+            "phase": "recheck"
+          },
+          {
+            "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm",
+            "publisher": "VnEconomy",
+            "category": "timeout",
+            "status_code": null,
+            "transient": true,
+            "error_type": "ReadTimeout",
+            "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+            "phase": "recheck"
+          },
+          {
+            "url": "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm",
+            "publisher": "VnEconomy",
+            "category": "timeout",
+            "status_code": null,
+            "transient": true,
+            "error_type": "ReadTimeout",
+            "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+            "phase": "pending"
+          },
+          {
+            "url": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm",
+            "publisher": "VnEconomy",
+            "category": "timeout",
+            "status_code": null,
+            "transient": true,
+            "error_type": "ReadTimeout",
+            "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+            "phase": "pending"
+          },
+          {
+            "url": "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm",
+            "publisher": "VnEconomy",
+            "category": "timeout",
+            "status_code": null,
+            "transient": true,
+            "error_type": "ReadTimeout",
+            "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+            "phase": "pending"
           }
         ]
       },
