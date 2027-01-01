@@ -94,7 +94,7 @@
     "published_at": "2026-12-31T01:23:24+00:00",
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 493,43 điểm, tương đương giảm 0,98%, còn 49.962,51 điểm.",
-    "summary_checked_at": "2027-01-01T17:30:37+00:00",
+    "summary_checked_at": "2027-01-01T23:30:37+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm"
@@ -105,6 +105,7 @@
     "publisher": "VnEconomy",
     "summary": "Tờ báo New York Times dẫn nguồn thạo tin nói rằng Tổng thống Trump đang cân nhắc một đợt tấn công mới nhằm vào Iran.",
     "summary_checked_at": "2027-01-01T17:30:37+00:00",
+    "summary_recheck_error_since": "2027-01-01T23:30:37+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ khép lại năm 2026 bằng chuỗi 4 phiên giảm liên tiếp",
     "url": "https://vneconomy.vn/chung-khoan-my-khep-lai-nam-2026-bang-chuoi-4-phien-giam-lien-tiep.htm"
