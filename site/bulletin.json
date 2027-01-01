@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T05:00:41+00:00",
+  "updated_at": "2027-01-01T05:30:37+00:00",
   "unavailable": [
-    "https://vneconomy.vn/kinh-te-the-gioi.rss"
+    "https://vneconomy.vn/chung-khoan.rss"
   ],
   "articles": {
     "vn": [
@@ -45,6 +45,7 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-31T07:19:19+00:00",
+        "summary": "Khi đó, đây có thể là bước ngoặt quan trọng của chu kỳ đầu tư mới.",
         "tickers": []
       },
       {
