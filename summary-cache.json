@@ -85,6 +85,7 @@
     "publisher": "VnEconomy",
     "summary": "VN-Index chốt phiên sáng cuối cùng của năm 2026 ở mức 1584,04 điểm, tăng 0,61% (+9,58 điểm) so với tham chiếu.",
     "summary_checked_at": "2026-12-31T18:00:38+00:00",
+    "summary_recheck_error_since": "2027-01-01T00:00:54+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
     "url": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm"
@@ -115,6 +116,7 @@
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 57,23 điểm, tương đương giảm 0,11%, còn 50.481,92 điểm.",
     "summary_checked_at": "2026-12-31T18:00:38+00:00",
+    "summary_recheck_error_since": "2027-01-01T00:00:54+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm"
@@ -281,6 +283,7 @@
     "publisher": "VnEconomy",
     "summary": "Khối ngoại đang giải ngân ròng liên tục, nhưng cũng không thể “kích” được thanh khoản lên.",
     "summary_checked_at": "2026-12-31T18:00:38+00:00",
+    "summary_recheck_error_since": "2027-01-01T00:00:54+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
     "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm"
@@ -530,6 +533,7 @@
     "publisher": "VnEconomy",
     "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
     "summary_checked_at": "2026-12-31T18:00:38+00:00",
+    "summary_recheck_error_since": "2027-01-01T00:00:54+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
     "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
