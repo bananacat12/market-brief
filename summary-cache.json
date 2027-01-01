@@ -75,6 +75,7 @@
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 57,23 điểm, tương đương giảm 0,11%, còn 50.481,92 điểm.",
     "summary_checked_at": "2027-01-01T13:00:35+00:00",
+    "summary_recheck_error_since": "2027-01-01T19:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm"
@@ -84,7 +85,7 @@
     "published_at": "2026-12-30T01:42:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones giảm 25,98 điểm, tương đương giảm 0,05%, còn 50.455,94 điểm.",
-    "summary_checked_at": "2027-01-01T13:00:35+00:00",
+    "summary_checked_at": "2027-01-01T19:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm"
@@ -160,7 +161,7 @@
     "published_at": "2026-12-30T03:34:00+00:00",
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
-    "summary_checked_at": "2027-01-01T13:00:35+00:00",
+    "summary_checked_at": "2027-01-01T19:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
     "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm"
@@ -301,8 +302,7 @@
     "published_at": "2026-12-31T07:19:19+00:00",
     "publisher": "VnEconomy",
     "summary": "Khi đó, đây có thể là bước ngoặt quan trọng của chu kỳ đầu tư mới.",
-    "summary_checked_at": "2027-01-01T12:03:14+00:00",
-    "summary_recheck_error_since": "2027-01-01T18:30:54+00:00",
+    "summary_checked_at": "2027-01-01T19:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027",
     "url": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm"
@@ -332,8 +332,7 @@
     "published_at": "2026-12-29T08:36:14+00:00",
     "publisher": "VnEconomy",
     "summary": "TỐC ĐỘ TĂNG TRƯỞNG LỢI NHUẬN SẼ CHẬM LẠI ĐẾN MỨC NÀO?",
-    "summary_checked_at": "2027-01-01T10:30:37+00:00",
-    "summary_recheck_error_since": "2027-01-01T16:30:37+00:00",
+    "summary_checked_at": "2027-01-01T19:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Nhà đầu tư chứng khoán Mỹ đối mặt 3 câu hỏi lớn trong năm 2027",
     "url": "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm"
