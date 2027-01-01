@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:00:35+00:00",
+  "updated_at": "2027-01-01T10:30:37+00:00",
   "unavailable": [
     "https://vneconomy.vn/chung-khoan.rss",
     "https://vneconomy.vn/kinh-te-the-gioi.rss"
@@ -156,6 +156,7 @@
         "publisher": "VnEconomy",
         "market": "us",
         "published_at": "2027-01-01T03:59:15+00:00",
+        "summary": "Tờ báo New York Times dẫn nguồn thạo tin nói rằng Tổng thống Trump đang cân nhắc một đợt tấn công mới nhằm vào Iran.",
         "tickers": []
       },
       {
