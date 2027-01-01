@@ -401,6 +401,7 @@
     "publisher": "VnEconomy",
     "summary": "Áp lực chi phí vốn kỳ vọng hạ nhiệt từ nửa cuối năm.",
     "summary_checked_at": "2027-01-01T15:30:36+00:00",
+    "summary_recheck_error_since": "2027-01-01T21:30:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
     "url": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm"
@@ -451,6 +452,7 @@
     "publisher": "VnEconomy",
     "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
     "summary_checked_at": "2027-01-01T15:30:36+00:00",
+    "summary_recheck_error_since": "2027-01-01T21:30:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
     "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
@@ -501,8 +503,7 @@
     "published_at": "2027-01-01T01:28:03+00:00",
     "publisher": "VnEconomy",
     "summary": "VN-Index tăng 5,49 điểm, tương đương 0,35%, lên mức cao hơn so với phiên trước.",
-    "summary_checked_at": "2027-01-01T15:00:37+00:00",
-    "summary_recheck_error_since": "2027-01-01T21:00:59+00:00",
+    "summary_checked_at": "2027-01-01T21:30:38+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
     "url": "https://vneconomy.vn/vn-index-ket-nam-tai-157995-diem-giam-115-so-voi-nam-2025-khoi-ngoai-mua-rong-phien-thu-tu-lien-tiep.htm"
