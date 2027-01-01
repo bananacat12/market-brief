@@ -1,10 +1,27 @@
 {
-  "updated_at": "2027-01-01T01:30:39+00:00",
+  "updated_at": "2027-01-01T02:00:35+00:00",
   "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss"
+    "https://vneconomy.vn/kinh-te-the-gioi.rss"
   ],
   "articles": {
     "vn": [
+      {
+        "title": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
+        "url": "https://vneconomy.vn/vn-index-ket-nam-tai-157995-diem-giam-115-so-voi-nam-2025-khoi-ngoai-mua-rong-phien-thu-tu-lien-tiep.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2027-01-01T01:28:03+00:00",
+        "summary": "VN-Index tăng 5,49 điểm, tương đương 0,35%, lên mức cao hơn so với phiên trước.",
+        "tickers": []
+      },
+      {
+        "title": "HOSE công bố chỉ số VNPrime và VNStandard",
+        "url": "https://vneconomy.vn/hose-cong-bo-chi-so-vnprime-va-vnstandard.htm",
+        "publisher": "VnEconomy",
+        "market": "vn",
+        "published_at": "2027-01-01T01:27:45+00:00",
+        "tickers": []
+      },
       {
         "title": "Chứng khoán giảm gần 205 điểm trong năm 2026",
         "url": "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html",
@@ -128,28 +145,6 @@
         "tickers": [
           "vn:HPG"
         ]
-      },
-      {
-        "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt giảm thế nào năm nay",
-        "url": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-giam-the-nao-nam-nay-5161566.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-29T23:30:00+00:00",
-        "summary": "Ông Trần Đình Long hiện nắm giữ gần 2 tỷ cổ phiếu HPG, tương đương 25,8% vốn công ty.",
-        "tickers": [
-          "vn:HPG"
-        ]
-      },
-      {
-        "title": "Những tỷ phú Việt giảm tài sản trên sàn chứng khoán năm nay",
-        "url": "https://vnexpress.net/nhung-ty-phu-viet-giam-tai-san-tren-san-chung-khoan-nam-nay-5161566.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-29T23:30:00+00:00",
-        "summary": "Ông Trần Đình Long hiện nắm giữ gần 2 tỷ cổ phiếu HPG, tương đương 25,8% vốn công ty.",
-        "tickers": [
-          "vn:HPG"
-        ]
       }
     ],
     "us": [
@@ -234,15 +229,6 @@
         "market": "us",
         "published_at": "2026-12-25T06:20:48+00:00",
         "summary": "Bởi vậy, không ngạc nhiên khi các dự báo của Phố Wall về giai đoạn tới có sự chênh lệch lớn.",
-        "tickers": []
-      },
-      {
-        "title": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
-        "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-25T01:49:57+00:00",
-        "summary": "Lúc đóng cửa, chỉ số Dow Jones tăng 432,69 điểm, tương đương tăng 0,86%, đạt 50.539,15 điểm.",
         "tickers": []
       }
     ]

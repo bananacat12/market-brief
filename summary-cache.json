@@ -139,16 +139,6 @@
     "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm"
   },
-  "https://vneconomy.vn/chung-khoan-my-lay-lai-da-tang-nho-co-phieu-nvidia-gia-dau-giam-manh-sau-tin-ve-iran.htm": {
-    "market": "us",
-    "published_at": "2026-12-24T01:35:38+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Chỉ số Dow Jones tăng 325,23 điểm, tương đương tăng 0,65%, đạt 50.106,46 điểm.",
-    "summary_checked_at": "2026-12-30T21:00:38+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Chứng khoán Mỹ lấy lại đà tăng nhờ cổ phiếu Nvidia, giá dầu giảm mạnh sau tin về Iran",
-    "url": "https://vneconomy.vn/chung-khoan-my-lay-lai-da-tang-nho-co-phieu-nvidia-gia-dau-giam-manh-sau-tin-ve-iran.htm"
-  },
   "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm": {
     "market": "us",
     "published_at": "2026-12-25T01:49:57+00:00",
@@ -234,6 +224,14 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
     "url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm"
+  },
+  "https://vneconomy.vn/hose-cong-bo-chi-so-vnprime-va-vnstandard.htm": {
+    "market": "vn",
+    "published_at": "2027-01-01T01:27:45+00:00",
+    "publisher": "VnEconomy",
+    "summary_retry_at": "2027-01-01T08:00:35+00:00",
+    "title": "HOSE công bố chỉ số VNPrime và VNStandard",
+    "url": "https://vneconomy.vn/hose-cong-bo-chi-so-vnprime-va-vnstandard.htm"
   },
   "https://vneconomy.vn/khoi-ngoai-bat-ngo-bat-day-mua-rong-550-ty-trong-phien-hom-nay.htm": {
     "market": "vn",
@@ -573,6 +571,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index hồi phục tích cực, có cơ hội thử thách mốc 1600 điểm",
     "url": "https://vneconomy.vn/vn-index-hoi-phuc-tich-cuc-co-co-hoi-thu-thach-moc-1600-diem.htm"
+  },
+  "https://vneconomy.vn/vn-index-ket-nam-tai-157995-diem-giam-115-so-voi-nam-2025-khoi-ngoai-mua-rong-phien-thu-tu-lien-tiep.htm": {
+    "market": "vn",
+    "published_at": "2027-01-01T01:28:03+00:00",
+    "publisher": "VnEconomy",
+    "summary": "VN-Index tăng 5,49 điểm, tương đương 0,35%, lên mức cao hơn so với phiên trước.",
+    "summary_checked_at": "2027-01-01T02:00:35+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
+    "url": "https://vneconomy.vn/vn-index-ket-nam-tai-157995-diem-giam-115-so-voi-nam-2025-khoi-ngoai-mua-rong-phien-thu-tu-lien-tiep.htm"
   },
   "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm": {
     "market": "vn",
