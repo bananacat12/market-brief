@@ -1,8 +1,6 @@
 {
-  "updated_at": "2027-01-01T06:00:36+00:00",
-  "unavailable": [
-    "https://vneconomy.vn/chung-khoan.rss"
-  ],
+  "updated_at": "2027-01-01T06:30:40+00:00",
+  "unavailable": [],
   "articles": {
     "vn": [
       {
@@ -229,15 +227,6 @@
         "market": "us",
         "published_at": "2026-12-29T00:55:04+00:00",
         "summary": "Tính cả năm, 7 trong 11 nhóm ngành thuộc chỉ số S&P 500 diễn biến tốt hơn thị trường chung năm nay.",
-        "tickers": []
-      },
-      {
-        "title": "Phố Wall chia rẽ về chiến lược đầu tư 2027 sau một năm đầy cú sốc",
-        "url": "https://vneconomy.vn/pho-wall-chia-re-ve-chien-luoc-dau-tu-2027-sau-mot-nam-day-cu-soc.htm",
-        "publisher": "VnEconomy",
-        "market": "us",
-        "published_at": "2026-12-25T06:20:48+00:00",
-        "summary": "Bởi vậy, không ngạc nhiên khi các dự báo của Phố Wall về giai đoạn tới có sự chênh lệch lớn.",
         "tickers": []
       }
     ]
