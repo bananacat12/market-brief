@@ -134,7 +134,7 @@
     "published_at": "2026-12-31T01:23:24+00:00",
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 493,43 điểm, tương đương giảm 0,98%, còn 49.962,51 điểm.",
-    "summary_checked_at": "2026-12-31T22:00:37+00:00",
+    "summary_checked_at": "2027-01-01T04:30:34+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm"
@@ -425,6 +425,7 @@
     "publisher": "VnEconomy",
     "summary": "Bởi vậy, không ngạc nhiên khi các dự báo của Phố Wall về giai đoạn tới có sự chênh lệch lớn.",
     "summary_checked_at": "2026-12-31T22:00:37+00:00",
+    "summary_recheck_error_since": "2027-01-01T04:30:34+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Phố Wall chia rẽ về chiến lược đầu tư 2027 sau một năm đầy cú sốc",
     "url": "https://vneconomy.vn/pho-wall-chia-re-ve-chien-luoc-dau-tu-2027-sau-mot-nam-day-cu-soc.htm"
