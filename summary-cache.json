@@ -29,16 +29,6 @@
     "title": "299 mã cổ phiếu HNX chính thức chuyển sang HOSE",
     "url": "https://vneconomy.vn/299-ma-co-phieu-hnx-chinh-thuc-chuyen-sang-hose.htm"
   },
-  "https://vneconomy.vn/blog-chung-khoan-bang-dien-do-loe-noel-qua-buot.htm": {
-    "market": "vn",
-    "published_at": "2026-12-24T09:18:35+00:00",
-    "publisher": "VnEconomy",
-    "summary": "An ủi duy nhất là phái sinh vẫn có thể kiếm được trong xu hướng giảm của thị trường cơ sở.",
-    "summary_checked_at": "2026-12-27T00:00:40+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Blog chứng khoán: Bảng điện đỏ lòe, Noel quá “buốt”",
-    "url": "https://vneconomy.vn/blog-chung-khoan-bang-dien-do-loe-noel-qua-buot.htm"
-  },
   "https://vneconomy.vn/blog-chung-khoan-lieu-co-nhip-nay-chot-nav.htm": {
     "market": "vn",
     "published_at": "2026-12-25T09:25:17+00:00",
@@ -193,16 +183,6 @@
     "title": "Dragon Capital: “Cú sốc” lãi suất đã phản ánh vào định giá, cổ phiếu đang có sức hấp dẫn riêng",
     "url": "https://vneconomy.vn/dragon-capital-cu-soc-lai-suat-da-phan-anh-vao-dinh-gia-co-phieu-dang-co-suc-hap-dan-rieng.htm"
   },
-  "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm": {
-    "market": "vn",
-    "published_at": "2026-12-24T09:27:13+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Trước giao dịch, ông Kiệt sở hữu hơn 623.000 cổ phiếu KDH.",
-    "summary_checked_at": "2026-12-27T00:00:40+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Giá cổ phiếu giảm sâu liên tục, lãnh đạo doanh nghiệp cũng bắt đáy thất bại",
-    "url": "https://vneconomy.vn/gia-co-phieu-giam-sau-lien-tuc-lanh-dao-doanh-nghiep-cung-bat-day-that-bai.htm"
-  },
   "https://vneconomy.vn/hose-cong-bo-chi-so-vnprime-va-vnstandard.htm": {
     "market": "vn",
     "published_at": "2027-01-01T01:27:45+00:00",
@@ -257,6 +237,7 @@
     "publisher": "VnEconomy",
     "summary": "Khối ngoại đang giải ngân ròng liên tục, nhưng cũng không thể “kích” được thanh khoản lên.",
     "summary_checked_at": "2027-01-01T03:00:41+00:00",
+    "summary_recheck_error_since": "2027-01-01T10:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
     "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm"
@@ -466,7 +447,7 @@
     "published_at": "2026-12-30T15:38:55+00:00",
     "publisher": "VnEconomy",
     "summary": "VN-Index tăng 2,80 điểm, tương đương 0,18%, so với phiên trước.",
-    "summary_checked_at": "2027-01-01T03:30:35+00:00",
+    "summary_checked_at": "2027-01-01T10:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tự doanh và khối ngoại đồng loạt mua ròng cuối năm tổng giá trị hơn 1.000 tỷ",
     "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm"
