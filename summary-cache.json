@@ -29,16 +29,6 @@
     "title": "299 mã cổ phiếu HNX chính thức chuyển sang HOSE",
     "url": "https://vneconomy.vn/299-ma-co-phieu-hnx-chinh-thuc-chuyen-sang-hose.htm"
   },
-  "https://vneconomy.vn/ap-luc-tra-no-goc-va-cac-khoan-vay-ky-quy-dang-khien-nha-dau-tu-phai-ban-co-phieu-du-thi-gia-da-giam-sau.htm": {
-    "market": "vn",
-    "published_at": "2026-12-24T06:45:25+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Thanh khoản thấp có thể khiến giá cổ phiếu diễn biến bất thường, thậm chí thiếu hợp lý.",
-    "summary_checked_at": "2026-12-25T08:00:42+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Áp lực trả nợ gốc và các khoản vay ký quỹ đang khiến nhà đầu tư phải bán cổ phiếu dù thị giá đã giảm sâu",
-    "url": "https://vneconomy.vn/ap-luc-tra-no-goc-va-cac-khoan-vay-ky-quy-dang-khien-nha-dau-tu-phai-ban-co-phieu-du-thi-gia-da-giam-sau.htm"
-  },
   "https://vneconomy.vn/ban-thao-o-at-vn-index-xuong-thap-nhat-17-thang.htm": {
     "market": "vn",
     "published_at": "2026-12-24T08:27:50+00:00",
@@ -89,16 +79,6 @@
     "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
     "url": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm"
   },
-  "https://vneconomy.vn/cac-ngan-hang-pho-wall-du-bao-gia-dau-giam-trong-nam-2027.htm": {
-    "market": "us",
-    "published_at": "2026-12-24T06:43:20+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Trung Quốc, nước nhập khẩu dầu lớn nhất thế giới, đã giảm lượng dầu thô nhập khẩu trong năm nay.",
-    "summary_checked_at": "2026-12-31T04:30:42+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Các ngân hàng Phố Wall dự báo giá dầu giảm trong năm 2027",
-    "url": "https://vneconomy.vn/cac-ngan-hang-pho-wall-du-bao-gia-dau-giam-trong-nam-2027.htm"
-  },
   "https://vneconomy.vn/chung-khoan-kafi-lanh-dao-dang-ky-mua-15-trieu-co-phieu-esop.htm": {
     "market": "vn",
     "published_at": "2026-12-25T11:24:50+00:00",
@@ -124,8 +104,7 @@
     "published_at": "2026-12-30T01:42:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones giảm 25,98 điểm, tương đương giảm 0,05%, còn 50.455,94 điểm.",
-    "summary_checked_at": "2026-12-31T22:30:39+00:00",
-    "summary_recheck_error_since": "2027-01-01T05:00:41+00:00",
+    "summary_checked_at": "2027-01-01T07:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm"
@@ -508,8 +487,7 @@
     "published_at": "2026-12-29T08:36:56+00:00",
     "publisher": "VnEconomy",
     "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
-    "summary_checked_at": "2027-01-01T00:30:36+00:00",
-    "summary_recheck_error_since": "2027-01-01T06:30:40+00:00",
+    "summary_checked_at": "2027-01-01T07:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
     "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
