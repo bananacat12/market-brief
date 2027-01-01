@@ -55,6 +55,7 @@
     "publisher": "VnEconomy",
     "summary": "VN-Index chốt phiên sáng cuối cùng của năm 2026 ở mức 1584,04 điểm, tăng 0,61% (+9,58 điểm) so với tham chiếu.",
     "summary_checked_at": "2027-01-01T06:30:40+00:00",
+    "summary_recheck_error_since": "2027-01-01T13:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
     "url": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm"
@@ -74,7 +75,7 @@
     "published_at": "2026-12-29T01:47:18+00:00",
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 57,23 điểm, tương đương giảm 0,11%, còn 50.481,92 điểm.",
-    "summary_checked_at": "2027-01-01T06:30:40+00:00",
+    "summary_checked_at": "2027-01-01T13:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm"
@@ -84,7 +85,7 @@
     "published_at": "2026-12-30T01:42:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones giảm 25,98 điểm, tương đương giảm 0,05%, còn 50.455,94 điểm.",
-    "summary_checked_at": "2027-01-01T07:00:35+00:00",
+    "summary_checked_at": "2027-01-01T13:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm"
@@ -151,6 +152,7 @@
     "publisher": "VnEconomy",
     "summary": "Kế hoạch sáp nhập Tesla với SpaceX không trở thành hiện thực cũng gây nhiều thất vọng - hãng tin Bloomberg cho hay.",
     "summary_checked_at": "2027-01-01T06:30:40+00:00",
+    "summary_recheck_error_since": "2027-01-01T13:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Điều gì khiến giá cổ phiếu Tesla trượt dốc trong năm 2026?",
     "url": "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm"
@@ -160,8 +162,7 @@
     "published_at": "2026-12-30T03:34:00+00:00",
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
-    "summary_checked_at": "2027-01-01T06:00:36+00:00",
-    "summary_recheck_error_since": "2027-01-01T12:00:36+00:00",
+    "summary_checked_at": "2027-01-01T13:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
     "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm"
@@ -400,6 +401,7 @@
     "publisher": "VnEconomy",
     "summary": "Áp lực chi phí vốn kỳ vọng hạ nhiệt từ nửa cuối năm.",
     "summary_checked_at": "2027-01-01T06:30:40+00:00",
+    "summary_recheck_error_since": "2027-01-01T13:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
     "url": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm"
@@ -450,6 +452,7 @@
     "publisher": "VnEconomy",
     "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
     "summary_checked_at": "2027-01-01T07:00:35+00:00",
+    "summary_recheck_error_since": "2027-01-01T13:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
     "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
@@ -470,6 +473,7 @@
     "publisher": "VnEconomy",
     "summary": "Tương tự, UPCoM-Index tăng 0,72 điểm, đóng cửa tại 120,17 điểm.",
     "summary_checked_at": "2027-01-01T06:30:40+00:00",
+    "summary_recheck_error_since": "2027-01-01T13:00:35+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index hồi phục nhẹ, kỳ vọng vượt 1600 điểm",
     "url": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-ky-vong-vuot-1600-diem.htm"
