@@ -200,8 +200,7 @@
     "published_at": "2026-12-30T03:34:00+00:00",
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
-    "summary_checked_at": "2026-12-31T23:20:50+00:00",
-    "summary_recheck_error_since": "2027-01-01T05:30:37+00:00",
+    "summary_checked_at": "2027-01-01T06:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
     "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm"
@@ -460,6 +459,7 @@
     "publisher": "VnEconomy",
     "summary": "Áp lực chi phí vốn kỳ vọng hạ nhiệt từ nửa cuối năm.",
     "summary_checked_at": "2026-12-31T23:30:47+00:00",
+    "summary_recheck_error_since": "2027-01-01T06:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
     "url": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm"
@@ -687,7 +687,7 @@
     "published_at": "2026-12-31T04:30:00+00:00",
     "publisher": "VnExpress",
     "summary": "Hơn 1,2 tỷ cổ phiếu HDX được đưa vào giao dịch trong phiên cuối cùng của năm 2026.",
-    "summary_checked_at": "2026-12-31T23:30:47+00:00",
+    "summary_checked_at": "2027-01-01T06:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
     "url": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html"
