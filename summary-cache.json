@@ -54,7 +54,7 @@
     "published_at": "2026-12-31T05:02:47+00:00",
     "publisher": "VnEconomy",
     "summary": "VN-Index chốt phiên sáng cuối cùng của năm 2026 ở mức 1584,04 điểm, tăng 0,61% (+9,58 điểm) so với tham chiếu.",
-    "summary_checked_at": "2027-01-02T02:30:35+00:00",
+    "summary_checked_at": "2027-01-02T08:30:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
     "url": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm"
@@ -145,6 +145,7 @@
     "publisher": "VnEconomy",
     "summary": "Kế hoạch sáp nhập Tesla với SpaceX không trở thành hiện thực cũng gây nhiều thất vọng - hãng tin Bloomberg cho hay.",
     "summary_checked_at": "2027-01-02T02:30:35+00:00",
+    "summary_recheck_error_since": "2027-01-02T08:30:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Điều gì khiến giá cổ phiếu Tesla trượt dốc trong năm 2026?",
     "url": "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm"
@@ -215,6 +216,7 @@
     "publisher": "VnEconomy",
     "summary": "Khối ngoại đang giải ngân ròng liên tục, nhưng cũng không thể “kích” được thanh khoản lên.",
     "summary_checked_at": "2027-01-02T02:30:35+00:00",
+    "summary_recheck_error_since": "2027-01-02T08:30:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
     "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm"
@@ -254,8 +256,7 @@
     "published_at": "2026-12-31T07:19:19+00:00",
     "publisher": "VnEconomy",
     "summary": "Khi đó, đây có thể là bước ngoặt quan trọng của chu kỳ đầu tư mới.",
-    "summary_checked_at": "2027-01-02T01:00:36+00:00",
-    "summary_recheck_error_since": "2027-01-02T07:00:39+00:00",
+    "summary_checked_at": "2027-01-02T08:30:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027",
     "url": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm"
