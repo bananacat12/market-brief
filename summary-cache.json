@@ -361,23 +361,12 @@
     "title": "Thị trường thiếu động lực dẫn dắt, thanh khoản vẫn èo uột, khối ngoại tiếp tục bán ròng tuần qua",
     "url": "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm"
   },
-  "https://vneconomy.vn/tien-bat-day-keo-hoi-thanh-khoan-van-rat-nho.htm": {
-    "market": "vn",
-    "published_at": "2026-12-25T08:38:01+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Thanh khoản khớp lệnh HoSE chiều nay tăng 41% so với buổi sáng và VN-Index được các trụ đẩy vượt tham chiếu.",
-    "summary_checked_at": "2026-12-28T06:00:53+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Tiền bắt đáy kéo hồi, thanh khoản vẫn rất nhỏ",
-    "url": "https://vneconomy.vn/tien-bat-day-keo-hoi-thanh-khoan-van-rat-nho.htm"
-  },
   "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm": {
     "market": "vn",
     "published_at": "2026-12-30T15:38:55+00:00",
     "publisher": "VnEconomy",
     "summary": "VN-Index tăng 2,80 điểm, tương đương 0,18%, so với phiên trước.",
-    "summary_checked_at": "2027-01-01T22:00:46+00:00",
-    "summary_recheck_error_since": "2027-01-02T04:31:01+00:00",
+    "summary_checked_at": "2027-01-02T09:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Tự doanh và khối ngoại đồng loạt mua ròng cuối năm tổng giá trị hơn 1.000 tỷ",
     "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm"
@@ -531,16 +520,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "DNSE góp mặt trong nhóm cổ phiếu Bảng chính của Hose",
     "url": "https://vnexpress.net/dnse-gop-mat-trong-nhom-co-phieu-bang-chinh-cua-hose-5160736.html"
-  },
-  "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html": {
-    "market": "vn",
-    "published_at": "2026-12-25T08:45:42+00:00",
-    "publisher": "VnExpress",
-    "summary": "Lực mua dồn vào nhóm thép trong phiên chiều, đẩy NKG lên trần, HSG và HPG đảo chiều tăng khi VN-Index chỉ nhích 2 điểm.",
-    "summary_checked_at": "2026-12-28T06:30:41+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Dòng tiền tìm đến cổ phiếu thép",
-    "url": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html"
   },
   "https://vnexpress.net/hd-securities-chot-danh-sach-co-dong-chia-co-tuc-ty-le-50-5162093.html": {
     "market": "vn",

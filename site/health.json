@@ -7,32 +7,30 @@
     "max_records": 336
   },
   "latest": {
-    "started_at": "2027-01-02T08:30:36+00:00",
-    "finished_at": "2027-01-02T08:30:57+00:00",
-    "status": "degraded",
-    "degraded_reasons": [
-      "rss_feeds_unavailable:1/3"
-    ],
+    "started_at": "2027-01-02T09:00:36+00:00",
+    "finished_at": "2027-01-02T09:00:43+00:00",
+    "status": "healthy",
+    "degraded_reasons": [],
     "duration_sec": {
-      "rss": 15.416,
-      "summarize": 5.52,
+      "rss": 1.985,
+      "summarize": 5.908,
       "render": 0.012,
-      "total": 20.956
+      "total": 7.912
     },
     "freshness": {
-      "updated_at": "2027-01-02T08:30:57+00:00",
+      "updated_at": "2027-01-02T09:00:43+00:00",
       "newest_article_at": "2027-01-02T00:00:00+00:00",
-      "newest_article_age_sec": 30657.0,
+      "newest_article_age_sec": 32443.0,
       "by_market": {
         "vn": {
           "count": 16,
           "newest_article_at": "2027-01-02T00:00:00+00:00",
-          "newest_article_age_sec": 30657.0
+          "newest_article_age_sec": 32443.0
         },
         "us": {
           "count": 9,
           "newest_article_at": "2027-01-01T03:59:15+00:00",
-          "newest_article_age_sec": 102702.0
+          "newest_article_age_sec": 104488.0
         }
       }
     },
@@ -49,9 +47,9 @@
         "publisher": "VnEconomy",
         "url": "https://vneconomy.vn/kinh-te-the-gioi.rss",
         "section": "world",
-        "ok": false,
-        "article_count": 0,
-        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "ok": true,
+        "article_count": 4,
+        "error": null
       },
       {
         "publisher": "VnExpress",
@@ -62,27 +60,15 @@
         "error": null
       }
     ],
-    "unavailable_feeds": [
-      "https://vneconomy.vn/kinh-te-the-gioi.rss"
-    ],
+    "unavailable_feeds": [],
     "html_fetch_errors": {
-      "total": 3,
+      "total": 2,
       "by_publisher": {
         "VnEconomy": {
-          "timeout": 3
+          "timeout": 2
         }
       },
       "samples": [
-        {
-          "url": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm",
-          "publisher": "VnEconomy",
-          "category": "timeout",
-          "status_code": null,
-          "transient": true,
-          "error_type": "ReadTimeout",
-          "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
-          "phase": "recheck"
-        },
         {
           "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm",
           "publisher": "VnEconomy",
@@ -141,101 +127,6 @@
     }
   },
   "runs": [
-    {
-      "started_at": "2026-12-26T20:30:40+00:00",
-      "finished_at": "2026-12-26T20:30:42+00:00",
-      "status": "healthy",
-      "degraded_reasons": [],
-      "duration_sec": {
-        "rss": 2.116,
-        "summarize": 0.0,
-        "render": 0.013,
-        "total": 2.132
-      },
-      "freshness": {
-        "updated_at": "2026-12-26T20:30:42+00:00",
-        "newest_article_at": "2026-12-26T17:05:00+00:00",
-        "newest_article_age_sec": 12342.0,
-        "by_market": {
-          "vn": {
-            "count": 16,
-            "newest_article_at": "2026-12-26T17:05:00+00:00",
-            "newest_article_age_sec": 12342.0
-          },
-          "us": {
-            "count": 7,
-            "newest_article_at": "2026-12-25T06:20:48+00:00",
-            "newest_article_age_sec": 137394.0
-          }
-        }
-      },
-      "rss_feeds": [
-        {
-          "publisher": "VnEconomy",
-          "url": "https://vneconomy.vn/chung-khoan.rss",
-          "section": "stocks",
-          "ok": true,
-          "article_count": 28,
-          "error": null
-        },
-        {
-          "publisher": "VnEconomy",
-          "url": "https://vneconomy.vn/kinh-te-the-gioi.rss",
-          "section": "world",
-          "ok": true,
-          "article_count": 5,
-          "error": null
-        },
-        {
-          "publisher": "VnExpress",
-          "url": "https://vnexpress.net/rss/kinh-doanh.rss",
-          "section": "business",
-          "ok": true,
-          "article_count": 6,
-          "error": null
-        }
-      ],
-      "unavailable_feeds": [],
-      "html_fetch_errors": {
-        "total": 0,
-        "by_publisher": {},
-        "samples": []
-      },
-      "nlp": {
-        "total_articles": 23,
-        "summarized_count": 23,
-        "prior_summarized_count": 23,
-        "reader_unavailable": false,
-        "credentials_unavailable": false,
-        "inference_error": null,
-        "fallback": {
-          "total": 0,
-          "rate": 0.0,
-          "buckets": {
-            "fetch_error": 0,
-            "gate_reject": 0,
-            "runtime_error": 0
-          }
-        },
-        "ticker_coverage": {
-          "tagged_articles": 3,
-          "total_articles": 23,
-          "rate": 0.1304,
-          "by_market": {
-            "vn": {
-              "tagged": 1,
-              "total": 16,
-              "rate": 0.0625
-            },
-            "us": {
-              "tagged": 2,
-              "total": 7,
-              "rate": 0.2857
-            }
-          }
-        }
-      }
-    },
     {
       "started_at": "2026-12-26T20:36:52+00:00",
       "finished_at": "2026-12-26T20:36:54+00:00",
@@ -36006,6 +35897,126 @@
             "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
             "phase": "recheck"
           },
+          {
+            "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm",
+            "publisher": "VnEconomy",
+            "category": "timeout",
+            "status_code": null,
+            "transient": true,
+            "error_type": "ReadTimeout",
+            "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+            "phase": "recheck"
+          },
+          {
+            "url": "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm",
+            "publisher": "VnEconomy",
+            "category": "timeout",
+            "status_code": null,
+            "transient": true,
+            "error_type": "ReadTimeout",
+            "detail": "HTTPSConnectionPool(host='vneconomy.vn', port=443): Read timed out. (read timeout=5)",
+            "phase": "recheck"
+          }
+        ]
+      },
+      "nlp": {
+        "total_articles": 25,
+        "summarized_count": 25,
+        "prior_summarized_count": 25,
+        "reader_unavailable": false,
+        "credentials_unavailable": false,
+        "inference_error": null,
+        "fallback": {
+          "total": 0,
+          "rate": 0.0,
+          "buckets": {
+            "fetch_error": 0,
+            "gate_reject": 0,
+            "runtime_error": 0
+          }
+        },
+        "ticker_coverage": {
+          "tagged_articles": 1,
+          "total_articles": 25,
+          "rate": 0.04,
+          "by_market": {
+            "vn": {
+              "tagged": 0,
+              "total": 16,
+              "rate": 0.0
+            },
+            "us": {
+              "tagged": 1,
+              "total": 9,
+              "rate": 0.1111
+            }
+          }
+        }
+      }
+    },
+    {
+      "started_at": "2027-01-02T09:00:36+00:00",
+      "finished_at": "2027-01-02T09:00:43+00:00",
+      "status": "healthy",
+      "degraded_reasons": [],
+      "duration_sec": {
+        "rss": 1.985,
+        "summarize": 5.908,
+        "render": 0.012,
+        "total": 7.912
+      },
+      "freshness": {
+        "updated_at": "2027-01-02T09:00:43+00:00",
+        "newest_article_at": "2027-01-02T00:00:00+00:00",
+        "newest_article_age_sec": 32443.0,
+        "by_market": {
+          "vn": {
+            "count": 16,
+            "newest_article_at": "2027-01-02T00:00:00+00:00",
+            "newest_article_age_sec": 32443.0
+          },
+          "us": {
+            "count": 9,
+            "newest_article_at": "2027-01-01T03:59:15+00:00",
+            "newest_article_age_sec": 104488.0
+          }
+        }
+      },
+      "rss_feeds": [
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/chung-khoan.rss",
+          "section": "stocks",
+          "ok": true,
+          "article_count": 21,
+          "error": null
+        },
+        {
+          "publisher": "VnEconomy",
+          "url": "https://vneconomy.vn/kinh-te-the-gioi.rss",
+          "section": "world",
+          "ok": true,
+          "article_count": 4,
+          "error": null
+        },
+        {
+          "publisher": "VnExpress",
+          "url": "https://vnexpress.net/rss/kinh-doanh.rss",
+          "section": "business",
+          "ok": true,
+          "article_count": 5,
+          "error": null
+        }
+      ],
+      "unavailable_feeds": [],
+      "html_fetch_errors": {
+        "total": 2,
+        "by_publisher": {
+          "VnEconomy": {
+            "timeout": 2
+          }
+        },
+        "samples": [
           {
             "url": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm",
             "publisher": "VnEconomy",
