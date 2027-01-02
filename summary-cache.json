@@ -247,16 +247,6 @@
     "title": "Lãi suất cao định hình lại thị trường 2027: Vàng, trái phiếu lên ngôi, bất động sản và cổ phiếu chờ thời",
     "url": "https://vneconomy.vn/lai-suat-cao-dinh-hinh-lai-thi-truong-2027-vang-trai-phieu-len-ngoi-bat-dong-san-va-co-phieu-cho-thoi.htm"
   },
-  "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm": {
-    "market": "vn",
-    "published_at": "2026-12-25T03:17:51+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Bên cạnh đó, biên lợi nhuận gộp toàn ngành có thể cải thiện trong các quý tới khi giá nguyên vật liệu hạ nhiệt.",
-    "summary_checked_at": "2026-12-28T00:30:41+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Lợi nhuận ngành xây dựng: Cổ phiếu nào dẫn đầu tăng trưởng?",
-    "url": "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm"
-  },
   "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm": {
     "market": "vn",
     "published_at": "2026-12-30T00:33:44+00:00",
@@ -474,6 +464,7 @@
     "publisher": "VnEconomy",
     "summary": "VN-Index tăng 5,49 điểm, tương đương 0,35%, lên mức cao hơn so với phiên trước.",
     "summary_checked_at": "2027-01-01T21:30:38+00:00",
+    "summary_recheck_error_since": "2027-01-02T03:30:50+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
     "url": "https://vneconomy.vn/vn-index-ket-nam-tai-157995-diem-giam-115-so-voi-nam-2025-khoi-ngoai-mua-rong-phien-thu-tu-lien-tiep.htm"
