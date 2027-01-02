@@ -105,6 +105,7 @@
     "publisher": "VnEconomy",
     "summary": "Tính tới cuối tháng 11/2026, chỉ số ngành ngân hàng giảm 5,5% từ đầu năm, thấp hơn mức giảm 7,4% của VN-Index.",
     "summary_checked_at": "2027-01-02T06:30:37+00:00",
+    "summary_recheck_error_since": "2027-01-02T12:30:55+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?",
     "url": "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm"
@@ -115,6 +116,7 @@
     "publisher": "VnEconomy",
     "summary": "Khi đó, dòng vốn quốc tế có xu hướng thận trọng hơn với các thị trường mới nổi, gây áp lực mất giá lên VND.",
     "summary_checked_at": "2027-01-02T06:30:37+00:00",
+    "summary_recheck_error_since": "2027-01-02T12:30:55+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027",
     "url": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm"
@@ -466,7 +468,7 @@
     "published_at": "2026-12-31T08:55:12+00:00",
     "publisher": "VnExpress",
     "summary": "VN-Index khép lại năm 2026 thấp hơn 204,5 điểm so với cuối năm ngoái, cắt đứt chuỗi ba năm tăng liên tiếp.",
-    "summary_checked_at": "2027-01-02T06:30:37+00:00",
+    "summary_checked_at": "2027-01-02T12:30:55+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán giảm gần 205 điểm trong năm 2026",
     "url": "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html"
@@ -506,7 +508,7 @@
     "published_at": "2026-12-31T01:40:00+00:00",
     "publisher": "VnExpress",
     "summary": "Nguồn vốn bổ sung từ đợt IPO tạo thêm dư địa cho công ty phát triển hoạt động kinh doanh trong thời gian tới.",
-    "summary_checked_at": "2027-01-02T06:30:37+00:00",
+    "summary_checked_at": "2027-01-02T12:30:55+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "HD Securities chốt danh sách cổ đông chia cổ tức tỷ lệ 50%",
     "url": "https://vnexpress.net/hd-securities-chot-danh-sach-co-dong-chia-co-tuc-ty-le-50-5162093.html"
@@ -516,7 +518,7 @@
     "published_at": "2026-12-31T04:30:00+00:00",
     "publisher": "VnExpress",
     "summary": "Hơn 1,2 tỷ cổ phiếu HDX được đưa vào giao dịch trong phiên cuối cùng của năm 2026.",
-    "summary_checked_at": "2027-01-02T06:30:37+00:00",
+    "summary_checked_at": "2027-01-02T12:30:55+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Hơn 1,2 tỷ cổ phiếu HDX lên sàn HoSE",
     "url": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html"
@@ -566,7 +568,7 @@
     "published_at": "2027-01-02T00:00:00+00:00",
     "publisher": "VnExpress",
     "summary": "Chi phí vốn tăng khiến doanh nghiệp gặp khó khăn, đồng thời tác động đến triển vọng kinh doanh và định giá cổ phiếu.",
-    "summary_checked_at": "2027-01-02T06:30:37+00:00",
+    "summary_checked_at": "2027-01-02T12:30:55+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Nhiều cổ phiếu bất động sản mất một nửa thị giá năm 2026",
     "url": "https://vnexpress.net/nhieu-co-phieu-bat-dong-san-mat-mot-nua-thi-gia-nam-2026-5162005.html"
