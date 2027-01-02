@@ -1,6 +1,8 @@
 {
-  "updated_at": "2027-01-01T23:30:37+00:00",
-  "unavailable": [],
+  "updated_at": "2027-01-02T00:00:42+00:00",
+  "unavailable": [
+    "https://vneconomy.vn/kinh-te-the-gioi.rss"
+  ],
   "articles": {
     "vn": [
       {
@@ -36,6 +38,7 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-31T08:39:56+00:00",
+        "summary": "VN-Index đóng cửa tại 1579,95 điểm, tăng 0,35%.",
         "tickers": []
       },
       {
@@ -79,6 +82,7 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-31T03:18:01+00:00",
+        "summary": "Tính tới cuối tháng 11/2026, chỉ số ngành ngân hàng giảm 5,5% từ đầu năm, thấp hơn mức giảm 7,4% của VN-Index.",
         "tickers": []
       },
       {
