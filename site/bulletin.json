@@ -1,10 +1,19 @@
 {
-  "updated_at": "2027-01-02T00:00:42+00:00",
+  "updated_at": "2027-01-02T00:30:36+00:00",
   "unavailable": [
     "https://vneconomy.vn/kinh-te-the-gioi.rss"
   ],
   "articles": {
     "vn": [
+      {
+        "title": "Nhiều cổ phiếu bất động sản mất một nửa thị giá năm 2026",
+        "url": "https://vnexpress.net/nhieu-co-phieu-bat-dong-san-mat-mot-nua-thi-gia-nam-2026-5162005.html",
+        "publisher": "VnExpress",
+        "market": "vn",
+        "published_at": "2027-01-02T00:00:00+00:00",
+        "summary": "Chi phí vốn tăng khiến doanh nghiệp gặp khó khăn, đồng thời tác động đến triển vọng kinh doanh và định giá cổ phiếu.",
+        "tickers": []
+      },
       {
         "title": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
         "url": "https://vneconomy.vn/vn-index-ket-nam-tai-157995-diem-giam-115-so-voi-nam-2025-khoi-ngoai-mua-rong-phien-thu-tu-lien-tiep.htm",
@@ -138,17 +147,6 @@
         "published_at": "2026-12-30T00:32:57+00:00",
         "summary": "Áp lực chi phí vốn kỳ vọng hạ nhiệt từ nửa cuối năm.",
         "tickers": []
-      },
-      {
-        "title": "Tài sản trên sàn chứng khoán của các tỷ phú Việt thế nào năm nay",
-        "url": "https://vnexpress.net/tai-san-tren-san-chung-khoan-cua-cac-ty-phu-viet-the-nao-nam-nay-5161566.html",
-        "publisher": "VnExpress",
-        "market": "vn",
-        "published_at": "2026-12-29T23:30:00+00:00",
-        "summary": "Ông Trần Đình Long hiện nắm giữ gần 2 tỷ cổ phiếu HPG, tương đương 25,8% vốn công ty.",
-        "tickers": [
-          "vn:HPG"
-        ]
       }
     ],
     "us": [

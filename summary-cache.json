@@ -104,8 +104,7 @@
     "published_at": "2027-01-01T03:59:15+00:00",
     "publisher": "VnEconomy",
     "summary": "Tờ báo New York Times dẫn nguồn thạo tin nói rằng Tổng thống Trump đang cân nhắc một đợt tấn công mới nhằm vào Iran.",
-    "summary_checked_at": "2027-01-01T17:30:37+00:00",
-    "summary_recheck_error_since": "2027-01-01T23:30:37+00:00",
+    "summary_checked_at": "2027-01-02T00:30:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ khép lại năm 2026 bằng chuỗi 4 phiên giảm liên tiếp",
     "url": "https://vneconomy.vn/chung-khoan-my-khep-lai-nam-2026-bang-chuoi-4-phien-giam-lien-tiep.htm"
@@ -667,6 +666,16 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "HoSE bổ sung 22 cổ phiếu HNX vào bảng chính từ 28/12",
     "url": "https://vnexpress.net/hose-bo-sung-22-co-phieu-hnx-vao-bang-chinh-tu-28-12-5160559.html"
+  },
+  "https://vnexpress.net/nhieu-co-phieu-bat-dong-san-mat-mot-nua-thi-gia-nam-2026-5162005.html": {
+    "market": "vn",
+    "published_at": "2027-01-02T00:00:00+00:00",
+    "publisher": "VnExpress",
+    "summary": "Chi phí vốn tăng khiến doanh nghiệp gặp khó khăn, đồng thời tác động đến triển vọng kinh doanh và định giá cổ phiếu.",
+    "summary_checked_at": "2027-01-02T00:30:36+00:00",
+    "summary_revision": "bartpho-lora-evidence-v2",
+    "title": "Nhiều cổ phiếu bất động sản mất một nửa thị giá năm 2026",
+    "url": "https://vnexpress.net/nhieu-co-phieu-bat-dong-san-mat-mot-nua-thi-gia-nam-2026-5162005.html"
   },
   "https://vnexpress.net/nhung-ty-phu-viet-giam-tai-san-tren-san-chung-khoan-nam-nay-5161566.html": {
     "market": "vn",
