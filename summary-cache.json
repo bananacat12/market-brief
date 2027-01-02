@@ -85,6 +85,7 @@
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones giảm 25,98 điểm, tương đương giảm 0,05%, còn 50.455,94 điểm.",
     "summary_checked_at": "2027-01-01T19:00:36+00:00",
+    "summary_recheck_error_since": "2027-01-02T01:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm"
@@ -162,7 +163,7 @@
     "published_at": "2026-12-30T03:34:00+00:00",
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
-    "summary_checked_at": "2027-01-01T19:00:36+00:00",
+    "summary_checked_at": "2027-01-02T01:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
     "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm"
@@ -206,16 +207,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại bất ngờ bắt đáy, mua ròng 550 tỷ trong phiên hôm nay",
     "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-bat-day-mua-rong-550-ty-trong-phien-hom-nay.htm"
-  },
-  "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm": {
-    "market": "vn",
-    "published_at": "2026-12-25T00:37:10+00:00",
-    "publisher": "VnEconomy",
-    "summary": "CTG, GVR và HPG cũng nằm trong nhóm kéo giảm chỉ số.",
-    "summary_checked_at": "2026-12-27T22:00:48+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Khối ngoại bất ngờ gom hàng",
-    "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm"
   },
   "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong.htm": {
     "market": "vn",
@@ -287,22 +278,12 @@
     "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
     "url": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm"
   },
-  "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm": {
-    "market": "vn",
-    "published_at": "2026-12-25T00:37:32+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Kết phiên ngày 24/12, VN-Index giảm mạnh 34,48 điểm, tương ứng giảm 2,15% về 1571,11 điểm.",
-    "summary_checked_at": "2026-12-27T22:00:48+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
-    "url": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm"
-  },
   "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm": {
     "market": "vn",
     "published_at": "2026-12-31T07:19:19+00:00",
     "publisher": "VnEconomy",
     "summary": "Khi đó, đây có thể là bước ngoặt quan trọng của chu kỳ đầu tư mới.",
-    "summary_checked_at": "2027-01-01T19:00:36+00:00",
+    "summary_checked_at": "2027-01-02T01:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027",
     "url": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm"
@@ -332,7 +313,7 @@
     "published_at": "2026-12-29T08:36:14+00:00",
     "publisher": "VnEconomy",
     "summary": "TỐC ĐỘ TĂNG TRƯỞNG LỢI NHUẬN SẼ CHẬM LẠI ĐẾN MỨC NÀO?",
-    "summary_checked_at": "2027-01-01T19:00:36+00:00",
+    "summary_checked_at": "2027-01-02T01:00:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Nhà đầu tư chứng khoán Mỹ đối mặt 3 câu hỏi lớn trong năm 2027",
     "url": "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm"
