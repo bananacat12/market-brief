@@ -64,7 +64,7 @@
     "published_at": "2026-12-30T01:42:23+00:00",
     "publisher": "VnEconomy",
     "summary": "Chỉ số Dow Jones giảm 25,98 điểm, tương đương giảm 0,05%, còn 50.455,94 điểm.",
-    "summary_checked_at": "2027-01-02T07:30:46+00:00",
+    "summary_checked_at": "2027-01-02T14:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm"
@@ -74,7 +74,7 @@
     "published_at": "2026-12-31T01:23:24+00:00",
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 493,43 điểm, tương đương giảm 0,98%, còn 49.962,51 điểm.",
-    "summary_checked_at": "2027-01-02T07:30:46+00:00",
+    "summary_checked_at": "2027-01-02T14:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm"
@@ -115,8 +115,7 @@
     "published_at": "2026-12-31T03:28:14+00:00",
     "publisher": "VnEconomy",
     "summary": "Khi đó, dòng vốn quốc tế có xu hướng thận trọng hơn với các thị trường mới nổi, gây áp lực mất giá lên VND.",
-    "summary_checked_at": "2027-01-02T06:30:37+00:00",
-    "summary_recheck_error_since": "2027-01-02T12:30:55+00:00",
+    "summary_checked_at": "2027-01-02T14:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027",
     "url": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm"
@@ -346,8 +345,7 @@
     "published_at": "2026-12-29T08:36:56+00:00",
     "publisher": "VnEconomy",
     "summary": "Khẩu vị rủi ro của nhà đầu tư cũng thể hiện rõ trên thị trường phát hành cổ phiếu lần đầu ra công chúng (IPO).",
-    "summary_checked_at": "2027-01-02T06:00:34+00:00",
-    "summary_recheck_error_since": "2027-01-02T12:00:37+00:00",
+    "summary_checked_at": "2027-01-02T14:00:39+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
     "url": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm"
@@ -472,16 +470,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
     "url": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html"
-  },
-  "https://vnexpress.net/cong-ty-lien-quan-ong-bui-thanh-nhon-bi-ban-giai-chap-co-phieu-novaland-5160320.html": {
-    "market": "vn",
-    "published_at": "2026-12-25T13:40:00+00:00",
-    "publisher": "VnExpress",
-    "summary": "Diamond Properties là một doanh nghiệp trong hệ sinh thái của nhà sáng lập Bùi Thành Nhơn .",
-    "summary_checked_at": "2026-12-28T04:30:40+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Công ty liên quan ông Bùi Thành Nhơn bị bán giải chấp cổ phiếu Novaland",
-    "url": "https://vnexpress.net/cong-ty-lien-quan-ong-bui-thanh-nhon-bi-ban-giai-chap-co-phieu-novaland-5160320.html"
   },
   "https://vnexpress.net/dnse-gop-mat-trong-nhom-co-phieu-bang-chinh-cua-hose-5160736.html": {
     "market": "vn",
