@@ -85,6 +85,7 @@
     "publisher": "VnEconomy",
     "summary": "Tờ báo New York Times dẫn nguồn thạo tin nói rằng Tổng thống Trump đang cân nhắc một đợt tấn công mới nhằm vào Iran.",
     "summary_checked_at": "2027-01-02T07:00:39+00:00",
+    "summary_recheck_error_since": "2027-01-02T13:30:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ khép lại năm 2026 bằng chuỗi 4 phiên giảm liên tiếp",
     "url": "https://vneconomy.vn/chung-khoan-my-khep-lai-nam-2026-bang-chuoi-4-phien-giam-lien-tiep.htm"
@@ -135,7 +136,7 @@
     "published_at": "2026-12-30T03:34:00+00:00",
     "publisher": "VnEconomy",
     "summary": "Dow Jones tăng 1,9% so với tuần trước, S&P 500 tăng 1,8% và Nasdaq tăng 1,2%.",
-    "summary_checked_at": "2027-01-02T07:00:39+00:00",
+    "summary_checked_at": "2027-01-02T13:30:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
     "url": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm"
@@ -179,16 +180,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Khối ngoại bất ngờ mua ròng",
     "url": "https://vneconomy.vn/khoi-ngoai-bat-ngo-mua-rong.htm"
-  },
-  "https://vneconomy.vn/khoi-ngoai-lai-ban-rong-gan-500-ty.htm": {
-    "market": "vn",
-    "published_at": "2026-12-25T13:18:59+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Sau khi sụt giảm mạnh trong phiên giao dịch hôm qua, tâm lý nhà đầu tư phần nào được cải thiện trong phiên hôm nay.",
-    "summary_checked_at": "2026-12-28T04:30:40+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Khối ngoại lại bán ròng gần 500 tỷ",
-    "url": "https://vneconomy.vn/khoi-ngoai-lai-ban-rong-gan-500-ty.htm"
   },
   "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm": {
     "market": "vn",
@@ -265,7 +256,7 @@
     "published_at": "2026-12-29T08:36:14+00:00",
     "publisher": "VnEconomy",
     "summary": "TỐC ĐỘ TĂNG TRƯỞNG LỢI NHUẬN SẼ CHẬM LẠI ĐẾN MỨC NÀO?",
-    "summary_checked_at": "2027-01-02T07:00:39+00:00",
+    "summary_checked_at": "2027-01-02T13:30:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Nhà đầu tư chứng khoán Mỹ đối mặt 3 câu hỏi lớn trong năm 2027",
     "url": "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm"
@@ -417,6 +408,7 @@
     "publisher": "VnEconomy",
     "summary": "VN-Index đóng cửa tại 1579,95 điểm, tăng 0,35%.",
     "summary_checked_at": "2027-01-02T07:00:39+00:00",
+    "summary_recheck_error_since": "2027-01-02T13:30:36+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "“Xanh” liền 3 phiên cuối năm, VN-Index vẫn giảm 11,46% cả năm 2026",
     "url": "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm"
