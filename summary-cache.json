@@ -75,6 +75,7 @@
     "publisher": "VnEconomy",
     "summary": "Lúc đóng cửa, chỉ số Dow Jones mất 57,23 điểm, tương đương giảm 0,11%, còn 50.481,92 điểm.",
     "summary_checked_at": "2027-01-01T19:30:36+00:00",
+    "summary_recheck_error_since": "2027-01-02T02:00:37+00:00",
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ giảm điểm vì cổ phiếu công nghệ bị bán, giá dầu đi xuống",
     "url": "https://vneconomy.vn/chung-khoan-my-giam-diem-vi-co-phieu-cong-nghe-bi-ban-gia-dau-di-xuong.htm"
@@ -108,16 +109,6 @@
     "summary_revision": "bartpho-lora-evidence-v2",
     "title": "Chứng khoán Mỹ khép lại năm 2026 bằng chuỗi 4 phiên giảm liên tiếp",
     "url": "https://vneconomy.vn/chung-khoan-my-khep-lai-nam-2026-bang-chuoi-4-phien-giam-lien-tiep.htm"
-  },
-  "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm": {
-    "market": "us",
-    "published_at": "2026-12-25T01:49:57+00:00",
-    "publisher": "VnEconomy",
-    "summary": "Lúc đóng cửa, chỉ số Dow Jones tăng 432,69 điểm, tương đương tăng 0,86%, đạt 50.539,15 điểm.",
-    "summary_checked_at": "2026-12-31T23:30:47+00:00",
-    "summary_revision": "bartpho-lora-evidence-v2",
-    "title": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
-    "url": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm"
   },
   "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm": {
     "market": "vn",
