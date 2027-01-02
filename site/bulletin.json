@@ -1,6 +1,8 @@
 {
-  "updated_at": "2027-01-02T06:00:34+00:00",
-  "unavailable": [],
+  "updated_at": "2027-01-02T06:30:37+00:00",
+  "unavailable": [
+    "https://vneconomy.vn/chung-khoan.rss"
+  ],
   "articles": {
     "vn": [
       {
@@ -81,6 +83,7 @@
         "publisher": "VnEconomy",
         "market": "vn",
         "published_at": "2026-12-31T03:28:14+00:00",
+        "summary": "Khi đó, dòng vốn quốc tế có xu hướng thận trọng hơn với các thị trường mới nổi, gây áp lực mất giá lên VND.",
         "tickers": []
       },
       {
